@@ -1,3 +1,5 @@
+# Project Description #
+
 # Meeting Notes
 
 ## CMPE 352 Meeting Notes
