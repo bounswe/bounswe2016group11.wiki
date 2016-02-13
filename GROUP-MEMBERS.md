@@ -3,6 +3,8 @@
 * [Mehmet Özdemir|Mehmet Özdemir]
 * [Melih Barsbey|Melih Barsbey]
 * [Merve Cerit|Merve Cerit]
-* [Mustafa Doğukan Ocak](https://github.com/bounswe/bounswe2016group11/wiki/Mustafa-Do%C4%9Fukan-Ocak)
+* [Mustafa Doğukan Ocak](Mustafa)
 * [Mustafa Erdoğan|Mustafa Erdoğan]
 * [Özgür Akyazı|Özgür Akyazı]
+
+* [asdsads](Büşra Öziş)
