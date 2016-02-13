@@ -4,6 +4,7 @@
 ## Meeting Notes ##
 ### CMPE 352 Meetings ###
 1. [12.02.2016](12.02.2016)
+
 ## Group members ##
 * [Büşra Öziş](Büşra Öziş)
 * [Deniz Çelik](Deniz Çelik)
