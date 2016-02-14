@@ -1,3 +1,5 @@
+This is a 352/451 course project for semesters 15/16-2 and 16/17-1 at CMPE@BOUN.
+
 # Project Name #
 
 ## Project Description ##
