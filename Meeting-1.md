@@ -775,12 +775,13 @@ mso-list:none;tab-stops:3.5in'><o:p>&nbsp;</o:p></p>
 </div>
 
 </body>
+## Team 11!
+![First Meeting](https://github.com/bounswe/bounswe2016group11/wiki/Photo.jpg)
 
 </html>
 
 
-## Team 11!
-![First Meeting](https://cloud.githubusercontent.com/assets/8809217/13027654/c47cc4f4-d25f-11e5-83df-af4522115192.jpg)
+
 
 
   
