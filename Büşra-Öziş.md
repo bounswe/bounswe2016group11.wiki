@@ -1,1 +1,2 @@
 Hi, I am an undergraduate student at Boğaziçi University and I am studying Computer Engineering. I haven't had any working experience yet other than summer training. Reading, listening to music and singing are my favorite leisure time activities. I may be interested in learning new languages and I'm practicing Spanish right now at a basic level. 
+Contact address: busraozis1994@hotmail.com
