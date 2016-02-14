@@ -1,1 +1,3 @@
-#TODO
+My name is Melih Barsbey and I am a PhD student in the Boğaziçi University Department of Computer Science, with a focus on complex systems. I have a bachelor and master's degree in Psychology (both acquired from Boğaziçi University Department of Psychology). I also work as an instructor in Acıbadem University, where I teach introductory courses on psychology and statistics for behavioral sciences.
+
+Contact: melih.barsbey@gmail.com
