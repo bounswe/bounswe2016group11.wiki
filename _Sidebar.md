@@ -19,3 +19,6 @@
 * [Mustafa Doğukan Ocak](Mustafa Doğukan Ocak)
 * [Mustafa Erdoğan](Mustafa Erdoğan)
 * [Özgür Akyazı](Özgür Akyazı)
+
+# Issue System Documentation
+* [Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)
