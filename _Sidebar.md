@@ -4,7 +4,7 @@
 
 ## CMPE 352 Meeting Notes
 
-* [12.02.16](12.02.2016)
+* [12.02.16](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
 
 ## Customer Meeting Notes
 
