@@ -1,7 +1,6 @@
 This is a 352/451 course project for semesters 15/16-2 and 16/17-1 at CMPE@BOUN.
 
 # Project Name #
-
 ## Project Description ##
 ## Meeting Notes ##
 ### CMPE 352 Meetings ###
@@ -16,3 +15,5 @@ This is a 352/451 course project for semesters 15/16-2 and 16/17-1 at CMPE@BOUN.
 * [Mustafa Doğukan Ocak](Mustafa Doğukan Ocak)
 * [Mustafa Erdoğan](Mustafa Erdoğan)
 * [Özgür Akyazı](Özgür Akyazı)
+## Other documentation ##
+[A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)
