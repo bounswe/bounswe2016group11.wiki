@@ -1,11 +1,13 @@
 ### Hi!
 
 ***
-I'm Merve Cerit. I am studying Industrial Engineering at Boğaziçi University, my second major is Computer Engineering. I have just returned from University of Toronto, after I finished my exchange program. 
 
-My biggest interest is singing which I am practicing as a choir member,as a soprano, since 2012. Currently, I am not involved any choir. I am gonna try different things, it's kinda my resolution for this year.
+I'm Merve Cerit. I am studying Industrial Engineering at _Boğaziçi University_, my second major is Computer Engineering. I have just returned from _University of Toronto_, after I finished my exchange program. 
 
-That's all. Please check out my social accounts below to get more info about me. 
+My biggest interest is singing. I am practicing it as a choir member,as a soprano, since 2012. Currently, I am not involved any choir. I am gonna try different things, it's kinda my resolution for this year.
 
-https://www.facebook.com/mmervecerit
-# Url paste
+That's all for now. I'll be updating my bio as well as our group Wiki. By then, please check out my social accounts below to get more info about me. 
+
+* [My Linkedin Profile](https://tr.linkedin.com/in/mmervecerit)
+* [My Facebook Page](https://www.facebook.com/mmervecerit)
+* [For iglovers](https://www.instagram.com/mmervecerit)
