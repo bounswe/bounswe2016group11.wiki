@@ -6,9 +6,6 @@
 
 * [12.02.16](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
 
-## Customer Meeting Notes
-
-
 # Group members
 
 * [Büşra Öziş](Büşra Öziş)
