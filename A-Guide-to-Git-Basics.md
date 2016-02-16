@@ -52,12 +52,12 @@ Please see the websites provided in the references for more information on Git v
 
 ## References
 
-Dudler, Roger. “git – the simple guide”. GitHub Pages. GitHub, Inc, 2016. Web. 14 February 2016. \<http://rogerdudler.github.io/git-guide/\>
+[Dudler, Roger. “git – the simple guide”. GitHub Pages. GitHub, Inc, 2016. Web. 14 February 2016.](http://rogerdudler.github.io/git-guide)
 
-Git. n.p., n.d. Web. 14 February 2016. \<https://git-scm.com/\>
+[Git. n.p., n.d. Web. 14 February 2016.](https://git-scm.com)
 
-“Git Beginner’s Guide for Dummies | Backlog”. Backlog – Online project management software and collaboration tool. Nulab, Inc., 2016. Web. 14 February 2016. \<http://backlogtool.com/git-guide/en/\>
+[“Git Beginner’s Guide for Dummies | Backlog”. Backlog – Online project management software and collaboration tool. Nulab, Inc., 2016. Web. 14 February 2016.](http://backlogtool.com/git-guide/en)
 
-GitHub – Where software is built. GitHub, Inc, 2016. Web. 14 February 2016. \<https://github.com/\>
+[GitHub – Where software is built. GitHub, Inc, 2016. Web. 14 February 2016.](https://github.com)
 
-“GitTutorials and Training | Atlassian Git Tutorial” Software Development and Colloboration Tools | Atlassian. Atlassian, 2016. 14 February 2016. \<https://www.atlassian.com/git/tutorials/\>
+[“GitTutorials and Training | Atlassian Git Tutorial” Software Development and Colloboration Tools | Atlassian. Atlassian, 2016. 14 February 2016. ](https://www.atlassian.com/git/tutorials)
