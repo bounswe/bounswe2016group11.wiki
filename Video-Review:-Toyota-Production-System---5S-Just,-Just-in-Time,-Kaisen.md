@@ -1,4 +1,5 @@
 ## 5 Core Values of TPS
+ dfkvfıuh
 ## Just in Time
 ## Jidoka
 ## Kaizen 
