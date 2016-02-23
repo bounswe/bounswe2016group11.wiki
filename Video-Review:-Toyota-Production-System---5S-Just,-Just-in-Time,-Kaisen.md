@@ -1,4 +1,4 @@
-Toyota is a name associated with qualitive products and considered to be one of the world's greatest manifacturers. The reason behind this reputation is that a specific way of a production system: TPS. Clients, employees and products benefit this system. Just like any other systems, there lies a philosophy under TPS which paves the way to success. This philosophy consists of 5 core values.
+Toyota is a name associated with qualitive products and considered to be one of the world's greatest manifacturers. The reason behind this reputation is that a specific way of a production system "TPS" is used. Clients, employees and products benefit this system. Just like any other systems, there lies a philosophy under TPS which paves the way to success. This philosophy consists of 5 core values.
 
 ## 5 Core Values of TPS
  1. [Genchi Genbutsu](https://en.wikipedia.org/wiki/Genchi_Genbutsu)
