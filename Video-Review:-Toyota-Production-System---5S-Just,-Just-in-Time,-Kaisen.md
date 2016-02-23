@@ -18,6 +18,13 @@ You may have realized that in a supermarket, the shells are hardly ever empty. T
 ## Jidoka
 
 Jidoka is "making abnormalities visible". Every team member has the power to stop the process when a deficiency is detected. If a deficiency is detected, every member is encouraged to examine its origins and to solve this problem, in other words apply "Genchi Genbutsu".
-## Kaizen 
-## Ust kisimdaki 5 sey
+Jidoka enables Toyota to provide their customers with reliable, durable, high quality products. Those products offer customers better productivity and provide a greater return of investment.
 
+## Kaizen 
+
+Kaizen means continuous improvements. In a regular meetings in Toyota, each member are invited to give their opinions and share the suggestions for any improvements. These meetings encourage teamwork. 3000 proposals are made in a year in Toyota. That's why TPS is called as the thinking people system as it relies on total commitment that everyone involved.
+
+## Environment,Health and Safety.
+
+TPS is willing to adhere more than government standards. All 3 factories in Europe are ISO 4001 certified and uses the latest technologies to have the minimum impact on environment. 
+Health and safety is another important issue for Toyota. Most Toyota manufacturing sites have OHSAS 18001 certification so the whole team members work within respected standards.
