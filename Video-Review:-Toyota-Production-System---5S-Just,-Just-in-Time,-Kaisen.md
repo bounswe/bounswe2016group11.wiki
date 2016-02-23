@@ -1,1 +1,6 @@
-#TPS - Toyota Production System
+# 5 Core Values of TPS:
+## Genchi Genbutsu
+## Kaizen
+## Challenge
+## Teamwork
+## Respect
