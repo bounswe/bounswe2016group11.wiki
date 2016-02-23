@@ -1,4 +1,4 @@
-## 5 Core Values of TPS:
+## 5 Core Values of TPS
 ## Just in Time
 ## Jidoka
 ## Kaizen 
