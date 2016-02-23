@@ -11,6 +11,9 @@ In all stages of production processes, these core values are kept in mind.
 
 
 ## Just in Time
+
+You may have realized that in a supermarket, the shells are hardly ever empty. That is because they are refilled so quickly so that the customers can choose the exact products they want in exact quantities they want.
+ 
 ## Jidoka
 ## Kaizen 
 ## Ust kisimdaki 5 sey
