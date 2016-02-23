@@ -17,7 +17,7 @@ You may have realized that in a supermarket, the shells are hardly ever empty. T
  
 ## Jidoka
 
-Jidoka is "making abnormailities visible". Every team member has the power to stop the process when a deficiency is detected.
+Jidoka is "making abnormailities visible". Every team member has the power to stop the process when a deficiency is detected. If a deficiency is detected, every member is encouraged to examine its origins and to solve this problem in other words apply "Genchi Genbutsu".
 ## Kaizen 
 ## Ust kisimdaki 5 sey
 
