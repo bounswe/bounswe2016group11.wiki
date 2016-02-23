@@ -3,9 +3,9 @@ Toyota is a name associated with qualitive products and considered to be one of 
 ## 5 Core Values of TPS
  1. [Genchi Genbutsu](https://en.wikipedia.org/wiki/Genchi_Genbutsu)
  2. [Kaizen](https://en.wikipedia.org/wiki/Kaizen)
- 3. Challenge
- 4. [Teamwork]()
- 5. Respect
+ 3. [Challenge]
+ 4. [Teamwork](https://github.com/bounswe/bounswe2016group11/wiki/Team-Work,-Communication-and-Lifecycles)
+ 5. [Respect]
 
 
 ## Just in Time
