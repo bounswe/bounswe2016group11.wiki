@@ -37,6 +37,8 @@ In this particular video, only [onTime](www.axosoft.com) is mentioned as impleme
 
 [targetprocess](www.targetprocess.com)
 
+![](https://s-media-cache-ak0.pinimg.com/736x/a6/64/bf/a664bfae939ac4da62d6783442e560ee.jpg)
+
 **References:**
 * [Scrum in Under 10 Minutes: What is Scrum?](https://www.youtube.com/watch?v=XU0llRltyFM)
 * [Wikipedia, What is Scrum?](https://en.wikipedia.org/wiki/Scrum_(software_development))
