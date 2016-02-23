@@ -16,6 +16,8 @@ You may have realized that in a supermarket, the shells are hardly ever empty. T
   And also, there exists a program called Heijunka which coordinates and monitors takt-times which are the times that takes to produce a component. Heijunka ensures production lines run smoothly without interruption. 
  
 ## Jidoka
+
+Jidoka is "making abnormailities visible". Every team member has the power to stop the process when a deficiency is detected.
 ## Kaizen 
 ## Ust kisimdaki 5 sey
 
