@@ -12,7 +12,7 @@ In all stages of production processes, these core values are kept in mind.
 
 ## Just in Time
 
-You may have realized that in a supermarket, the shells are hardly ever empty. That is because they are refilled so quickly so that the customers can choose the exact products they want in exact quantities they want. TPS also takes this into account and to achieve this, when the production commences, parts arrive just in time at the factory and supplies are regulated in accordance with the exact production requirements.
+You may have realized that in a supermarket, the shells are hardly ever empty. That is because they are refilled so quickly so that the customers can choose the exact products they want in exact quantities they want. Just-in-time plays a key role supporting the Toyota Production System. To achieve this, when the production commences, parts arrive just in time at the factory and supplies are regulated in accordance with the exact production requirements. 
  
 ## Jidoka
 ## Kaizen 
