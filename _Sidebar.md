@@ -19,3 +19,8 @@
 
 # Issue System Documentation
 * [Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)
+
+# Video Reviews
+* [Video Review: Agile Scrum in Under 10 minutes](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-Agile-Scrum-in-Under-10-minutes)
+* [Video Review: Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-Five-Dysfunctions-of-a-Team)
+* [Video Review: The Puzzle of Motivation](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-The-Puzzle-of-Motivation)
