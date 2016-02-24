@@ -29,13 +29,13 @@ Burndown Chart is the chart representing the day-by-day progress of a given spri
 Daily meetings are terribly important to make sure that everything is on track. In 15 minutes, team members share their status, decisions are made for upcoming 24 hours and all process is checked. At the end of every sprint, team members discuss on what went right, what are the problems encountered and what can be improved.
 
 ## Which Tools?
-In this particular video, only [onTime](www.axosoft.com) is mentioned as implementation tool. However, there are lots of tools both online and offline. You can check links below to see some other scrum tools.
+In this particular video, only [onTime](https://www.axosoft.com) is mentioned as implementation tool. However, there are lots of tools both online and offline. You can check links below to see some other scrum tools.
 
-[Scrumdo](www.scrumdo.com)
+[Scrumdo](https://www.scrumdo.com)
 
-[Scrumwise](www.scrumwise.com)
+[Scrumwise](https://www.scrumwise.com)
 
-[targetprocess](www.targetprocess.com)
+[targetprocess](https://www.targetprocess.com)
 
 ![](https://s-media-cache-ak0.pinimg.com/736x/a6/64/bf/a664bfae939ac4da62d6783442e560ee.jpg)
 
