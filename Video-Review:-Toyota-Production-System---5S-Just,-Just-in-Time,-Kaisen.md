@@ -7,7 +7,7 @@ Toyota is a name associated with qualitive products and considered to be one of 
  4. [Teamwork](https://github.com/bounswe/bounswe2016group11/wiki/Team-Work,-Communication-and-Lifecycles)
  5. [Respect]()
 
-##Principles of Toyota
+##Principles of Toyota Production System
 
 ### Just in Time
 
