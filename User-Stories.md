@@ -30,6 +30,8 @@
 
 * As a typical user, I want to be able to search for a user to reach her profile.
 
+* As a typical user, I want to be to search some potentially confusing points in a topic and return the topic with ease so that I can save time when surfing.
+
 ##Trending and Recommended Topics
 * As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
 
