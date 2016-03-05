@@ -14,3 +14,7 @@ He is a defender of human and animal rights. He wants to be able to be aware of 
 ##An advertiser: Emre Kızıl
 (Resim 4)
 He would appreciate a platform which he could observe people's reactions. He would like to share some subjects related to his projects and develop his projects according to the way people react to these subjects.
+
+##An idealist and modern teacher: Zuhal Konaklı
+(Resim 5)
+She likes to draw her students' attention to the topics which she finds educative and hear their opinions about these topics. She would appreciate a platform where she can gather information, news, tweets, blogs, posts on these topics and open up discussions and move her relationship with her students to another level. She wants her students to be aware of what is going on around the world.
