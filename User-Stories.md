@@ -1,3 +1,6 @@
+##Introduce and Contribute to a Topic
+As a typical user, I should be able to introduce new topics with some tags and relate them to maybe a previous one so that there becomes an information network to trace easily.
+
 ##Location
 As a typical user, I want to be able to share my location in entries via a good looking map so that other users will know that I am not lying about my location, which will promote reliability of the users.
 
@@ -13,7 +16,7 @@ As a user, I want to be able to grade the accuracy of a post and if I had graded
 ##Search
 As a typical user, I should be able to search for a keyword and get some related content as a result so that I would not lose the track of some related topics.
 
-##Recommendation
+##Trending and Recommending Topics
 As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
 
 
