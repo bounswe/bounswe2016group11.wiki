@@ -2,8 +2,7 @@ This is a 352/451 course project for semesters 15/16-2 and 16/17-1 at CMPE@BOUN.
 
 # Project Name #
 ## Project Description ##
-## Meeting Notes ##
-### CMPE 352 Meetings ###
+## Group Meetings ##
 1. [Meeting 1 - 12.02.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
 
 ## Group members ##
