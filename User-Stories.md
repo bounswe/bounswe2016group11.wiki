@@ -21,6 +21,7 @@
 * As a typical user, I want to see the location of a topic(for example an incident) to learn where it occurs and how it is related to me.
 
 * As a typical user, I want to be able to add the location information of the topic which I contribute to so that I can inform other users where it will happen.
+   * I should be able to pin the location on a map and attach this on the topic page.
 
 * As a typical user, I want to be able to spot topics that are popular within my location so that I can follow topics that are geographically relevant to me. Acceptance criteria:
    * I should be able to choose the granularity of the geographical limit: district or country.
