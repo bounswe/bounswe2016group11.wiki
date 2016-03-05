@@ -7,4 +7,6 @@ Working as an officer for 9 years and 33 years old. Loves tasting and enjoying n
 (Ergen resmi)
 He is 15 years old. Studying at high school. He is totally a game-addict.He also loves football and death metal. In order for being the most popular kid in school, he should know all trends in gaming, and sports. In addition, he will follow lots of girls, ask, answer and rate their posts.
 
-    
+##An activist: Özgür Gezmiş
+(Resim-3)
+He is a defender of human and animal rights. He wants to be able to be aware of the news all around the world which contains the info of violation of these rights and animate awareness of other people for these incidents.    
