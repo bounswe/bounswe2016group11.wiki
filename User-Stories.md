@@ -5,6 +5,16 @@
 
 * As a typical user, I want to be able to add some related tweets, news etc on the page of this topic so that this topic is fed with various resources which will increase reliability and profundity.
 
+* As a typical user, I want to be able to specify relationships between two or more topics so that other users looking at these topics become informed about the other topics as well.
+   * I should be able to click somewhere on my current page to specify another topic or topics that are related to the current one.
+   * I should be able to see the past relationships I specified in my user history.
+   * When I am examining a topic, I need to be able to see other topics that are related to it, ordered according to the number of people that pointed out the relation.
+
+* As a typical user, I want to be able to post a question or answer an already posted question regarding a topic so that I can ask for information and provide information to people who ask for them.
+   * I should be able to post a question regarding to a topic or regarding a post within the topic.
+   * I should be able to answer people's questions regarding a topic by clicking somewhere on the post.
+   * I should be able to search for questions within a topic.
+
 ##Location
 * As a typical user, I want to be able to share my location in entries via a good looking map so that other users will know that I am not lying about my location, which will promote reliability of the users.
 
@@ -13,11 +23,8 @@
 * As a typical user, I want to be able to add the location information of the topic which I contribute to so that I can inform other users where it will happen.
 
 * As a typical user, I want to be able to spot topics that are popular within my location so that I can follow topics that are geographically relevant to me. Acceptance criteria:
-
    * I should be able to choose the granularity of the geographical limit: district or country.
-
    * I should be able to switch back to my usual way of following the topics after I finished scanning through the news using the geographical filter.
-
    * I should be able to use this geographical filter easily (with one or two clicks)
 
 
@@ -48,6 +55,8 @@
 * As a typical user, I want to be able to search for a user to reach her profile.
 
 * As a typical user, I want to be to search some potentially confusing points in a topic and return the topic with ease so that I can save time when surfing.
+
+
 
 ##Trending and Recommended Topics
 * As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
