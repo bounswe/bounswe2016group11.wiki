@@ -1,30 +1,30 @@
 ##Introduce and Contribute to a Topic
-As a typical user, I should be able to introduce new topics with some tags and relate them to maybe a previous one so that there becomes an information network to trace easily.
-    As a typical user, I want to be able to ask and answer questions related to the topic.
+*As a typical user, I should be able to introduce new topics with some tags and relate them to maybe a previous one so that there becomes an information network to trace easily.
+*As a typical user, I want to be able to ask and answer questions related to the topic.
 
 ##Location
-As a typical user, I want to be able to share my location in entries via a good looking map so that other users will know that I am not lying about my location, which will promote reliability of the users.
-As a typical user, I want to see the location of a topic(for example an incident) to learn where it occurs and how it is related to me.
+*As a typical user, I want to be able to share my location in entries via a good looking map so that other users will know that I am not lying about my location, which will promote reliability of the users.
+*As a typical user, I want to see the location of a topic(for example an incident) to learn where it occurs and how it is related to me.
 
 ##User
-As a user, I want to be able to see the related entries mostly, in home page so that I will not spend extra effort to find and search what is going on around my interest areas.
-As a typical user, I want to be able to create a profile so that people can learn about by means of my photo, my short bio, my entries, and my rating according to accuracy. 
+*As a user, I want to be able to see the related entries mostly, in home page so that I will not spend extra effort to find and search what is going on around my interest areas.
+*As a typical user, I want to be able to create a profile so that people can learn about by means of my photo, my short bio, my entries, and my rating according to accuracy. 
 
 
 ##Grading and Reactions(summarize)(Contribute topic e koyabiliriz bunu grading dışında)
-As a user, I want to be able to grade the accuracy of a post and if I had graded higher by other users, then the system should count my feedback on more than the ones graded lower  so that the probability of spreading fake information would get lower.
+*As a user, I want to be able to grade the accuracy of a post and if I had graded higher by other users, then the system should count my feedback on more than the ones graded lower  so that the probability of spreading fake information would get lower.
 
-As a typical user, I want to be able to summarize one's post for ease of understanding.(contribute topic?)
+*As a typical user, I want to be able to summarize one's post for ease of understanding.(contribute topic?)
 
 ##Searching
-As a typical user, I should be able to search for a keyword and get some related content as a result so that I would not lose the track of some related topics.
+*As a typical user, I should be able to search for a keyword and get some related content as a result so that I would not lose the track of some related topics.
 
-As a typical user, I want to be able to search for a user to reach her profile.
+*As a typical user, I want to be able to search for a user to reach her profile.
 
 ##Trending and Recommended Topics
-As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
+*As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
 
-As a typical user, I want to be able to see trending topics, and posts according to their popularity, so that I won't miss anything popular.
+*As a typical user, I want to be able to see trending topics, and posts according to their popularity, so that I won't miss anything popular.
 
 
 
