@@ -1,7 +1,5 @@
 ##Introduce and Contribute to a Topic
-    As a typical user, I should be able to introduce new topics with 
-some tags and relate them to maybe a previous one so that 
-there becomes an information network to trace easily.
+    As a typical user, I should be able to introduce new topics with some tags and relate them to maybe a previous one so that there becomes an information network to trace easily.
     As a typical user, I want to be able to ask and answer questions related to the topic.
 
 ##Location
