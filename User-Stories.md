@@ -14,11 +14,11 @@
 
 * As a typical user, I want to be able to spot topics that are popular within my location so that I can follow topics that are geographically relevant to me. Acceptance criteria:
 
-1 I should be able to choose the granularity of the geographical limit: district or country.
+   * I should be able to choose the granularity of the geographical limit: district or country.
 
-2 I should be able to switch back to my usual way of following the topics after I finished scanning through the news using the geographical filter.
+   * I should be able to switch back to my usual way of following the topics after I finished scanning through the news using the geographical filter.
 
-3 I should be able to use this geographical filter easily (with one or two clicks)
+   * I should be able to use this geographical filter easily (with one or two clicks)
 
 
 ##User
