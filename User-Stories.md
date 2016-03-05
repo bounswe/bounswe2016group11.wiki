@@ -4,6 +4,8 @@
 * As a typical user, I want to be able to ask and answer questions related to the topic.
 
 * As a typical user, I want to be able to add some related tweets, news etc on the page of this topic so that this topic is fed with various resources which will increase reliability and profundity.
+   * I should be able to give the links of these related resources.
+   * I should be able to see those resources readable on the page.
 
 * As a typical user, I want to be able to specify relationships between two or more topics so that other users looking at these topics become informed about the other topics as well.
    * I should be able to click somewhere on my current page to specify another topic or topics that are related to the current one.
