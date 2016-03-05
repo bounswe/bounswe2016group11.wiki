@@ -56,13 +56,16 @@
 
 * As a typical user, I want to be to search some potentially confusing points in a topic and return the topic with ease so that I can save time when surfing.
 
-
-
 ##Trending and Recommended Topics
 * As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
 
 * As a typical user, I want to be able to see trending topics, and posts according to their popularity, so that I won't miss anything popular.
 
 * As a typical user, I want to be recommended about the topics that may interest me according to the topics which previously interested me so that I can get more profound acknowledgement about the topic.
+
+* As a typical user, given my history and preferences, I want to receive recommendations about other users who I can be interested in following so that I can benefit from following their activities as well.
+   * I should be seeing recommendations spontaneously after each login.
+   * I should be able to ask for recommendations myself.
+   * I should be able to turn off the spontaneous recommendation feature.
 
 
