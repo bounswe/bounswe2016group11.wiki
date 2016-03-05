@@ -18,3 +18,7 @@ He would appreciate a platform which he could observe people's reactions. He wou
 ##An idealist and modern teacher: Zuhal Konaklı
 (Resim 5)
 She likes to draw her students' attention to the topics which she finds educative and hear their opinions about these topics. She would appreciate a platform where she can gather information, news, tweets, blogs, posts on these topics and open up discussions and move her relationship with her students to another level. She wants her students to be aware of what is going on around the world.
+
+##A highschool girl: Çağla
+(Resim 6)
+She has lots of favorite artists and singers she would like to hear from. She likes to have the information of the location of the concerts of her favorite singers, but especially Enrique Iglesias. She also likes to get some news related to them. And also she likes to be able to comment about them. 
