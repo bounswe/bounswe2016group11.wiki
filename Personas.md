@@ -9,4 +9,4 @@ He is 15 years old. Studying at high school. He is totally a game-addict.He also
 
 ##An activist: Özgür Gezmiş
 (Resim-3)
-He is a defender of human and animal rights. He wants to be able to be aware of the news all around the world which contains the info of violation of these rights and animate awareness of other people for these incidents.    
+He is a defender of human and animal rights. He wants to be able to be aware of the news all around the world which contains the info of violation of these rights and animate awareness of other people for these incidents. He also wants to be able to follow information about social movements (i.e. where will it happen..) and announce about these movements. And also he likes to hear of some important lawsuits and open discussions on the results of them.
