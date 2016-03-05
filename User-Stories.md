@@ -50,6 +50,7 @@
 * As a typical user, I want to be able to summarize one's post for ease of understanding.(contribute topic?)
 
 * As a typical user, I want my highest graded posts to be seen in my profile page so that I can make a good impression on other users.
+   * I should be seeing a section that contains my top 10 highest graded posts and of course they should link to those posts.
 
 * As a typical user, I want to be able to react to posts with a list of emotions (e.g. Happy, Sad, Excited, Angry, Anxious) so that I can express how I feel with regard to a post within a topic.
    * I should be able to find the reaction buttons close to the original post.
