@@ -44,11 +44,17 @@
 * As a user, I want to be able to see the related entries mostly, in home page so that I will not spend extra effort to find and search what is going on around my interest areas.
 
 * As a typical user, I want to be able to create a profile so that people can learn about by checking my photo, my short bio, my entries, and my rating according to accuracy.
- 
+   * I should have a unique username which is determined by myself.
+   * I should upload my profile photo from my computer.
+   * I should have a short space to introduce myself to viewers.
+   * I should be able to change and customize my profile.
+   * I should be able to delete my past entries.
+   * I should be able to see my rating. Rating myself should not be possible. 
+
 * As a typical user, I want a conversation and discussion part surrounding the subjects so that I can share my opinions and learn other users' opinions.
    * I should be seeing these conversation and discussion part when I like to. There should be a "see discussions" kind of button which enables the actual posts and discussions to be separate on the page.
 
-* As a typical user, I want to be able to create an account for the site so that I can store my preferences and personal history.
+* As a typical user, I want to be able to create an account for the site so that I can store my preferences and personal history. ( 2.ye benziyor)
 
 * As a sensitive user, I want to be able to block entries from users whose thoughts I do not like or from users who spams a lot so that I do not be disturbed by them.
 
@@ -69,8 +75,8 @@
 ##Searching
 * As a typical user, I should be able to search for a keyword and get some related content as a result so that I would not lose the track of some related topics.
 
-* As a typical user, I want to be able to search for a user to reach her profile.
-
+* As a typical user, I want to be able to search for a user to see her profile.
+  
 * As a typical user, I want to be to search some potentially confusing points in a topic and return the topic with ease so that I can save time when surfing.
    * I should be able to find search bar on the current page I'm at.
    * I should be able to click links which will take me to those topics given that such links exist.
@@ -84,6 +90,9 @@
 * As a typical user, I want to be able to share some topics or entries to other platforms such as Facebook or Twitter so that I can inform my friends who uses those platforms.
 
 * As a typical user, I want to be able to see trending topics, and posts according to their popularity, so that I won't miss anything popular.
+   * I should be able to see trending topics at my homepage or at the section called trending topics.
+   * I should be able to see trending topics based on location.
+   * I should be able to see up-to-date trending topics.
 
 * As a typical user, I want to be recommended about the topics that may interest me according to the topics which previously interested me so that I can get more profound acknowledgement about the topic.
 
