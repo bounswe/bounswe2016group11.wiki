@@ -25,6 +25,9 @@ This is a 352/451 course project for semesters 15/16-2 and 16/17-1 at CMPE@BOUN.
 [Team Work, Communication and Lifecycles](https://github.com/bounswe/bounswe2016group11/wiki/Team-Work,-Communication-and-Lifecycles)
 
 ##Project##
-### Assignment 2: Themes/features, Personas, User Stories, Domain Analysis 
+ 
+**Assignment 2: Themes/features, Personas, User Stories, Domain Analysis** 
+
 [User Stories](https://github.com/bounswe/bounswe2016group11/wiki/User-stories) 
+
 [Personas](https://github.com/bounswe/bounswe2016group11/wiki/Personas)
