@@ -24,7 +24,7 @@ As a typical user, I want to be able to search for a user to reach her profile.
 ##Trending and Recommended Topics
 As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
 
-As a typical user, I want to be able to see trending topics, and posts according to their popularity, so that I would not miss anything popular.
+As a typical user, I want to be able to see trending topics, and posts according to their popularity, so that I won't miss anything popular.
 
 
 
