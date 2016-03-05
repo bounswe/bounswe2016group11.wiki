@@ -9,14 +9,14 @@ As a typical user, I want to be able to share my location in entries via a good 
 As a user, I want to be able to see the related entries mostly, in home page so that I will not spend extra effort to find and search what is going on around my interest areas.
 
 
-##Grading and ?
+##Grading and Reactions(ask, answer, summarize)
 As a user, I want to be able to grade the accuracy of a post and if I had graded higher by other users, then the system should count my feedback on more than the ones graded lower  so that the probability of spreading fake information would get lower.
 
 
-##Search
+##Searching
 As a typical user, I should be able to search for a keyword and get some related content as a result so that I would not lose the track of some related topics.
 
-##Trending and Recommending Topics
+##Trending and Recommended Topics
 As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
 
 
