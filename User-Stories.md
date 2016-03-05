@@ -15,6 +15,8 @@
    * I should be able to answer people's questions regarding a topic by clicking somewhere on the post.
    * I should be able to search for questions within a topic.
 
+* As a typical user, I want to be able to report entries have inappropriate content so that the administrators can take appropriate action as needed.
+
 ##Location
 * As a typical user, I want to be able to share my location in entries via a good looking map so that other users will know that I am not lying about my location, which will promote reliability of the users.
 
