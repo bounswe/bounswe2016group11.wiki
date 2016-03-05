@@ -1,6 +1,6 @@
 ##Introduce and Contribute to a Topic
-As a typical user, I should be able to introduce new topics with some tags and relate them to maybe a previous one so that there becomes an information network to trace easily.
-As a typical user, I want to be able to ask and answer questions related to the topic.
+    As a typical user, I should be able to introduce new topics with some tags and relate them to maybe a previous one so that there becomes an information network to trace easily.
+    As a typical user, I want to be able to ask and answer questions related to the topic.
 
 ##Location
 As a typical user, I want to be able to share my location in entries via a good looking map so that other users will know that I am not lying about my location, which will promote reliability of the users.
