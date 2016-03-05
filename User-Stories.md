@@ -37,6 +37,8 @@
 
 * As a typical user, I want to be able to create an account for the site so that I can store my preferences and personal history.
 
+* As a sensitive user I want to be able to block posts from users whose thoughts I do not like or from users who spams a lot so that I do not be disturbed by them.
+
 ##Grading and Reactions(summarize)(Contribute topic e koyabiliriz bunu grading dışında)
 * As a user, I want to be able to grade the accuracy of a post and if I had graded higher by other users, then the system should count my feedback on more than the ones graded lower  so that the probability of spreading fake information would get lower.
 
@@ -67,5 +69,4 @@
    * I should be seeing recommendations spontaneously after each login.
    * I should be able to ask for recommendations myself.
    * I should be able to turn off the spontaneous recommendation feature.
-
 
