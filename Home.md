@@ -27,6 +27,7 @@ This is a 352/451 course project for semesters 15/16-2 and 16/17-1 at CMPE@BOUN.
 ##Project##
  
 **Assignment 2: Themes/features, Personas, User Stories, Domain Analysis** 
+[Themes](https://github.com/bounswe/bounswe2016group11/wiki/Themes)
 
 [User Stories](https://github.com/bounswe/bounswe2016group11/wiki/User-stories) 
 
