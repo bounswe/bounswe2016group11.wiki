@@ -37,7 +37,7 @@
 
 * As a typical user, I want to be able to create an account for the site so that I can store my preferences and personal history.
 
-* As a sensitive user, I want to be able to block posts from users whose thoughts I do not like or from users who spams a lot so that I do not be disturbed by them.
+* As a sensitive user, I want to be able to block entries from users whose thoughts I do not like or from users who spams a lot so that I do not be disturbed by them.
 
 ##Grading and Reactions(summarize)(Contribute topic e koyabiliriz bunu grading dışında)
 * As a user, I want to be able to grade the accuracy of a post and if I had graded higher by other users, then the system should count my feedback on more than the ones graded lower  so that the probability of spreading fake information would get lower.
@@ -60,6 +60,8 @@
 
 ##Trending and Recommended Topics
 * As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
+
+* As a typical user, I want to be able to share some topics or entries by using other platforms such as Facebook or Twitter so that I can inform my friends who uses those platforms.
 
 * As a typical user, I want to be able to see trending topics, and posts according to their popularity, so that I won't miss anything popular.
 
