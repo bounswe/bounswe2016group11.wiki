@@ -21,7 +21,7 @@ He would appreciate a platform which he could observe people's reactions. He wou
 She likes to draw her students' attention to the topics which she finds educative and hear their opinions about these topics. She would appreciate a platform where she can gather information, news, tweets, blogs, posts on these topics and open up discussions and move her relationship with her students to another level. She wants her students to be aware of what is going on around the world.
 
 ##A highschool girl: Çağla Çancı
-(Resim 6)
+![](https://www.google.com.tr/search?q=bahar+%C5%9Fahin&safe=strict&biw=1252&bih=572&tbm=isch&imgil=vJd1zfMGfmZFOM%253A%253Bx1BtqRFrtK8OPM%253Bhttp%25253A%25252F%25252Faragec.org%25252Fbahar%2525252B%25252525C5%252525259Fahin.html&source=iu&pf=m&fir=vJd1zfMGfmZFOM%253A%252Cx1BtqRFrtK8OPM%252C_&usg=__O8r_dZ4Gv_xKrs-m0PL0-QRUqiU%3D&ved=0ahUKEwiB3cmqrqrLAhWB_XIKHQBaCoUQyjcIJw&ei=bT7bVsHyHoH7ywOAtKmoCA#imgrc=vJd1zfMGfmZFOM%3A)
 She has lots of favorite artists and singers she would like to hear from. She likes to have the information of the location of the concerts of her favorite singers, but especially Enrique Iglesias. She also likes to get some news related to them. And also she likes to be able to comment about them. 
 
 ##A columnist: Selin Batı
