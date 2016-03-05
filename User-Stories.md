@@ -25,6 +25,8 @@
 
 * As a typical user, I want to be able to summarize one's post for ease of understanding.(contribute topic?)
 
+* As a typical user, I want my highest graded posts to be seen in my profile page so that I can make a good impression on other users.
+
 ##Searching
 * As a typical user, I should be able to search for a keyword and get some related content as a result so that I would not lose the track of some related topics.
 
