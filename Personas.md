@@ -1,4 +1,4 @@
-##Gourmet Officer Büşra
+##Gourmet Officer: Büşra
 ![Picture Büşra](https://cloud.githubusercontent.com/assets/8809217/13547194/59245ab0-e2d0-11e5-8e47-2c85b661c6fe.png) 
 
 Working as an officer for 9 years and 33 years old. Loves tasting and enjoying new delicious. Especially at weekends, gathers with some friends to discover new foods around the city.  To find new places which prepares awesome food and meet new friends to enlarge the gourmet group, needs a medium where can have some suggestions and make some friends.
@@ -25,4 +25,11 @@ She likes to draw her students' attention to the topics which she finds educativ
 She has lots of favorite artists and singers she would like to hear from. She likes to have the information of the location of the concerts of her favorite singers, but especially Enrique Iglesias. She also likes to get some news related to them. And also she likes to be able to comment about them. 
 
 ##A columnist: Selin Batı
-![](http://oi64.tinypic.com/iwr9uf.jpg) In her late 30's, she writes a column for an online newspaper four times a week and for a magazine twice a month. She wants to be aware of the hottest discussion topics within her district and her country, and she wants to be able to see different people's perspectives regarding these topics, and how they react to the news regarding these. She also wants to see the most frequently asked and hotly debated aspects of these issues, so that she can carry these to her writing and contribute to the discussion. (Image source: http://www.wikihow.com/Become-a-TV-Reporter-or-News-Anchor#/Image:Become-a-TV-Reporter-or-News-Anchor-Step-2-Version-2.jpg)
+![](http://oi64.tinypic.com/iwr9uf.jpg)
+
+In her late 30's, she writes a column for an online newspaper four times a week and for a magazine twice a month. She wants to be aware of the hottest discussion topics within her district and her country, and she wants to be able to see different people's perspectives regarding these topics, and how they react to the news regarding these. She also wants to see the most frequently asked and hotly debated aspects of these issues, so that she can carry these to her writing and contribute to the discussion. (Image source: http://www.wikihow.com/Become-a-TV-Reporter-or-News-Anchor#/Image:Become-a-TV-Reporter-or-News-Anchor-Step-2-Version-2.jpg)
+
+##An Accountant: Burakcan Yilmaz
+![Burakcan Yilmaz](http://www.how-to-draw-funny-cartoons.com/image-files/cartoon-man-008.jpg)
+
+He is 43 years old, an accountant. He is married and have 3 sons. He lives in Atakoy with his family. He uses metrobus everyday in order to reach his job to Mecidiyekoy. He likes to talk political issues about his country. He wants to see news and tweets about his country when the time spent at metrobus. He also wants to share his own ideas and respond to whom have disrespectful thoughts about politicians.
