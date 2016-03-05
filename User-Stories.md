@@ -1,7 +1,10 @@
 ##Introduce and Contribute to a Topic
 * As a typical user, I should be able to introduce new topics with some tags and relate them to maybe a previous one so that there becomes an information network to trace easily.
 
-* As a typical user, I want to be able to ask and answer questions related to the topic.
+* As a typical user, I want to be able to contribute to a topic so that I can express myself while giving further information or questions about the topic.
+   * I should be able to ask questions under a topic.
+   * I should be able to see all questions related to the topic, and answer questions that other users asked.
+   * I should be able to summarize one's post for ease of understanding.
 
 * As a typical user, I want to be able to add some related tweets, news etc on the page of this topic so that this topic is fed with various resources which will increase reliability and profundity.
    * I should be able to give the links of these related resources.
@@ -23,6 +26,10 @@
 * As a typical user, I want to be able to share my location in entries via a good looking map so that other users will know that I am not lying about my location, which will promote reliability of the users.
 
 * As a typical user, I want to see the location of a topic(for example an incident) to learn where it occurs and how it is related to me.
+   * I should be able to see the location on the map.
+   * I should be able to see the location on the post.
+
+*As a typical user, I want to be able to click to location so that I can see other topics, questions, answers and summaries related to that particular location.
 
 * As a typical user, I want to be able to add the location information of the topic which I contribute to so that I can inform other users where it will happen.
    * I should be able to pin the location on a map and attach this on the topic page.
@@ -48,10 +55,8 @@
 * As a typical user, I want to be able to delete my posts so that I don't want them to be there anymore.
    * I should be able to have a "remove post" button close to the post.
 
-##Grading and Reactions(summarize)(Contribute topic e koyabiliriz bunu grading dışında)
+##Grading and Emotional Reactions
 * As a user, I want to be able to grade the accuracy of a post and if I had graded higher by other users, then the system should count my feedback on more than the ones graded lower  so that the probability of spreading fake information would get lower.
-
-* As a typical user, I want to be able to summarize one's post for ease of understanding.(contribute topic?)
 
 * As a typical user, I want my highest graded posts to be seen in my profile page so that I can make a good impression on other users.
    * I should be seeing a section that contains my top 10 highest graded posts and of course they should link to those posts.
