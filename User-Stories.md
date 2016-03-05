@@ -39,6 +39,7 @@
 * As a typical user, I want to be able to create a profile so that people can learn about by checking my photo, my short bio, my entries, and my rating according to accuracy.
  
 * As a typical user, I want a conversation and discussion part surrounding the subjects so that I can share my opinions and learn other users' opinions.
+   * I should be seeing these conversation and discussion part when I like to. There should be a "see discussions" kind of button which enables the actual posts and discussions to be separate on the page.
 
 * As a typical user, I want to be able to create an account for the site so that I can store my preferences and personal history.
 
