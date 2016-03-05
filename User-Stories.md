@@ -61,7 +61,7 @@
 ##Trending and Recommended Topics
 * As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
 
-* As a typical user, I want to be able to share some topics or entries by using other platforms such as Facebook or Twitter so that I can inform my friends who uses those platforms.
+* As a typical user, I want to be able to share some topics or entries to other platforms such as Facebook or Twitter so that I can inform my friends who uses those platforms.
 
 * As a typical user, I want to be able to see trending topics, and posts according to their popularity, so that I won't miss anything popular.
 
