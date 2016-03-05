@@ -4,7 +4,7 @@
 Working as an officer for 9 years and 33 years old. Loves tasting and enjoying new delicious. Especially at weekends, gathers with some friends to discover new foods around the city.  To find new places which prepares awesome food and meet new friends to enlarge the gourmet group, needs a medium where can have some suggestions and make some friends.
 
 ##A Teenage Boy: Müezzincan
-![Müezzincan](https://www.google.com.tr/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwj5krPxvqnLAhXCKZQKHQCpDIkQjRwIBw&url=https%3A%2F%2Fwww.uludagsozluk.com%2Fk%2F%25C5%259Fi%25C5%259Fman-metalci-k%25C4%25B1z%2F&bvm=bv.116274245,d.dGo&psig=AFQjCNEYjERgX9VZE9ewttWs8bApdFdz-w&ust=1457264857531892) 
+![Müezzincan]() 
 He is 15 years old. Studying at high school. He is totally a game-addict.He also loves football and death metal. In order for being the most popular kid in school, he should know all trends in gaming, and sports. In addition, he will follow lots of girls, ask, answer and rate their posts.
 
 ##An activist: Özgür Gezmiş
