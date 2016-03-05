@@ -11,6 +11,7 @@
 ##User
 * As a user, I want to be able to see the related entries mostly, in home page so that I will not spend extra effort to find and search what is going on around my interest areas.
 * As a typical user, I want to be able to create a profile so that people can learn about by means of my photo, my short bio, my entries, and my rating according to accuracy. 
+* As a typical user, I want a conversation and discussion part surrounding the subjects so that I can share my opinions and learn other users' opinions.
 
 
 ##Grading and Reactions(summarize)(Contribute topic e koyabiliriz bunu grading dışında)
