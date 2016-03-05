@@ -13,4 +13,4 @@ He is a defender of human and animal rights. He wants to be able to be aware of 
 
 ##An advertiser: Emre Kızıl
 (Resim 4)
-He would appreciate a platform which he could observe people's reactions. He would like to share some posts related to his projects and develop his projects according to the way people react to these posts.
+He would appreciate a platform which he could observe people's reactions. He would like to share some subjects related to his projects and develop his projects according to the way people react to these subjects.
