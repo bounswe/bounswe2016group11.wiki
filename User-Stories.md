@@ -57,6 +57,9 @@
 * As a typical user, I want to be able to search for a user to reach her profile.
 
 * As a typical user, I want to be to search some potentially confusing points in a topic and return the topic with ease so that I can save time when surfing.
+   * I should be able to find search bar on the current page I'm at.
+   * I should be able to click links which will take me to those topics given that such links exist.
+
 
 * As a typical user, I want to be able to search keywords by filtering its creation time interval so that I can find entries or topics that I want to find easier.
 
