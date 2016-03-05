@@ -28,6 +28,7 @@
  
 * As a typical user, I want a conversation and discussion part surrounding the subjects so that I can share my opinions and learn other users' opinions.
 
+* As a typical user, I want to be able to create an account for the site so that I can store my preferences and personal history.
 
 ##Grading and Reactions(summarize)(Contribute topic e koyabiliriz bunu grading dışında)
 * As a user, I want to be able to grade the accuracy of a post and if I had graded higher by other users, then the system should count my feedback on more than the ones graded lower  so that the probability of spreading fake information would get lower.
@@ -35,6 +36,11 @@
 * As a typical user, I want to be able to summarize one's post for ease of understanding.(contribute topic?)
 
 * As a typical user, I want my highest graded posts to be seen in my profile page so that I can make a good impression on other users.
+
+* As a typical user, I want to be able to react to posts with a list of emotions (e.g. Happy, Sad, Excited, Angry, Anxious) so that I can express how I feel with regard to a post within a topic.
+   * I should be able to find the reaction buttons close to the original post.
+   * I should be able to see how others reacted to the same post.
+   * I should be able to undo my reaction to the post.
 
 ##Searching
 * As a typical user, I should be able to search for a keyword and get some related content as a result so that I would not lose the track of some related topics.
