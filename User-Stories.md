@@ -12,6 +12,12 @@
 
 * As a typical user, I want to be able to add the location information of the topic which I contribute to so that I can inform other users where it will happen.
 
+* As a typical user, I want to be able to spot topics that are popular within my location so that I can follow topics that are geographically relevant to me. Acceptance criteria:
+** I should be able to choose the granularity of the geographical limit: district or country.
+** I should be able to switch back to my usual way of following the topics after I finished scanning through the news using the geographical filter.
+** I should be able to use this geographical filter easily (with one or two clicks)
+
+
 ##User
 * As a user, I want to be able to see the related entries mostly, in home page so that I will not spend extra effort to find and search what is going on around my interest areas.
 
