@@ -39,6 +39,6 @@
 
 * As a typical user, I want to be able to see trending topics, and posts according to their popularity, so that I won't miss anything popular.
 
-
+* As a typical user, I want to be recommended about the topics that may interest me according to the topics which previously interested me so that I can get more profound acknowledgement about the topic.
 
 
