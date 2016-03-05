@@ -58,6 +58,8 @@
 
 * As a typical user, I want to be to search some potentially confusing points in a topic and return the topic with ease so that I can save time when surfing.
 
+* As a typical user, I want to be able to search keywords by filtering its creation time interval so that I can find entries or topics that I want to find easier.
+
 ##Trending and Recommended Topics
 * As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
 
@@ -71,4 +73,3 @@
    * I should be seeing recommendations spontaneously after each login.
    * I should be able to ask for recommendations myself.
    * I should be able to turn off the spontaneous recommendation feature.
-
