@@ -18,3 +18,17 @@ profile based, there are so many side functions, but there is location,recommend
 * Eksi Sozluk:
 no location. Only text-based entries.
 * Stackoverflow
+
+
+##WIKIPEDIA##
+
+Wikipedia is a free-content, collaborative internet medium which seeks to create a summary of all human knowledge in the form of online encyclopedia. Those who can access and have permission to change can edit most of its articles. Thanks to its variability of knowledge, it is the most popular medium that is referenced highly by Internet users. It is estimated that 38 million articles exist in over 250 languages. 
+
+
+It started almost entirely open. Anyone could create articles and even a person with no Wikipedia account could edit these. But then to decrease inaccuracies in the content, only registered users became authorized to do these. Thus contents became more protected so that vandalism would not occur.
+
+
+One interesting property of Wikipedia is that contributors does not have to provide identification. Concerns have been raised regarding the lack of accountability that results from users' anonymity.
+
+
+Each user and article is associated with a "Talk" page that provides primary communication channel for editors to discuss, coordinate and debate. In the page of articles, besides the written information, audio and images can be served as media.
