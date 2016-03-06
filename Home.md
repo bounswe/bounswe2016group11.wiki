@@ -1,5 +1,6 @@
 This is a 352/451 course project for semesters 15/16-2 and 16/17-1 at CMPE@BOUN.
 
+
 # Project Name #
 Collaborative Concept Mapping and Discovery
 
@@ -32,21 +33,6 @@ The application must have a web and mobile client (android).
 
 Localization must be handled for alternative languages.
 
-
-## Group Meetings ##
-1. [Meeting 1 - 12.02.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
-2. [Meeting 2 - 04.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-2)
-
-## Group members ##
-* [Büşra Öziş](Büşra Öziş)
-* [Deniz Çelik](Deniz Çelik)
-* [Mehmet Özdemir](Mehmet Özdemir)
-* [Melih Barsbey](Melih Barsbey)
-* [Merve Cerit](Merve Cerit)
-* [Mustafa Doğukan Ocak](Mustafa Doğukan Ocak)
-* [Mustafa Erdoğan](Mustafa Erdoğan)
-* [Özgür Akyazı](Özgür Akyazı)
-
 ##Project Assignments##
  
 **Assignment 2: Themes/features, Personas, User Stories, Domain Analysis** 
@@ -58,6 +44,20 @@ Localization must be handled for alternative languages.
 [Personas](https://github.com/bounswe/bounswe2016group11/wiki/Personas)
 
 [Domain Analysis](https://github.com/bounswe/bounswe2016group11/wiki/Domain-Analysis)
+
+## Group members ##
+* [Büşra Öziş](Büşra Öziş)
+* [Deniz Çelik](Deniz Çelik)
+* [Mehmet Özdemir](Mehmet Özdemir)
+* [Melih Barsbey](Melih Barsbey)
+* [Merve Cerit](Merve Cerit)
+* [Mustafa Doğukan Ocak](Mustafa Doğukan Ocak)
+* [Mustafa Erdoğan](Mustafa Erdoğan)
+* [Özgür Akyazı](Özgür Akyazı)
+
+## Group Meetings ##
+1. [Meeting 1 - 12.02.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
+2. [Meeting 2 - 04.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-2)
 
 ## Documentation ##
 [A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)  
