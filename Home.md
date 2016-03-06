@@ -53,9 +53,11 @@ Localization must be handled for alternative languages.
 
 [Themes](https://github.com/bounswe/bounswe2016group11/wiki/Themes)
 
-[User Stories](https://github.com/bounswe/bounswe2016group11/wiki/User-stories) 
+[User Stories with Acceptance Criteria](https://github.com/bounswe/bounswe2016group11/wiki/User-stories) 
 
 [Personas](https://github.com/bounswe/bounswe2016group11/wiki/Personas)
+
+[Domain Analysis](https://github.com/bounswe/bounswe2016group11/wiki/Domain-Analysis)
 
 ## Documentation ##
 [A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)  
