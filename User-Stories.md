@@ -20,7 +20,12 @@
    * I should be able to answer people's questions regarding a topic by clicking somewhere on the post.
    * I should be able to search for questions within a topic.
 
-* As a typical user, I want to be able to report entries have inappropriate content so that the administrators can take appropriate action as needed.
+* As a typical user, I want to be able to report entries that have inappropriate content so that the administrators can take appropriate action as needed.
+
+* As a typical user, I want to be able to suggest edits or improvements for grammar and content in entries.
+   * I should be able to highlight and comment sections that need editing.
+   * I should be able to accept or reject edits that other people suggest.
+   * I should be able to see the name/reputation of the person suggesting edits.
 
 ##Location
 * As a typical user, I want to be able to share my location in entries via a good looking map so that other users will know that I am not lying about my location, which will promote reliability of the users.
@@ -39,6 +44,10 @@
    * I should be able to switch back to my usual way of following the topics after I finished scanning through the news using the geographical filter.
    * I should be able to use this geographical filter easily (with one or two clicks)
 
+* As a typical user, I want to be able to search for topics by location so I can learn about topics popular in a certain location.
+   * I should be able to change the distance resolution for "location": city -> district -> country -> continent
+   * I should be able to get auto-completed results for locations.
+   * I should be able to see the top X topics in the location I choose.
 
 ##User
 * As a user, I want to be able to see the related entries mostly, in home page so that I will not spend extra effort to find and search what is going on around my interest areas.
@@ -60,9 +69,10 @@
 
 * As a typical user, I want to be able to delete my posts so that I don't want them to be there anymore.
    * I should be able to have a "remove post" button close to the post.
+   * I should be asked to confirm that I would like to delete the post.
 
 ##Grading and Emotional Reactions
-* As a user, I want to be able to grade the accuracy of a post and if I had graded higher by other users, then the system should count my feedback on more than the ones graded lower  so that the probability of spreading fake information would get lower.
+* As a user, I want to be able to grade the accuracy of a post and if I had graded higher by other users, then the system should count my feedback on more than the ones graded lower so that the probability of spreading fake information would get lower.
 
 * As a typical user, I want my highest graded posts to be seen in my profile page so that I can make a good impression on other users.
    * I should be seeing a section that contains my top 10 highest graded posts and of course they should link to those posts.
@@ -72,6 +82,10 @@
    * I should be able to see how others reacted to the same post.
    * I should be able to undo my reaction to the post.
 
+* As a typical user, I want to be able to change my grade or emotion for a post at anytime so that I can reflect any changes in information or opinion on a topic.
+   * I should be able to modify my grade using an "edit grade" button.
+   * I should be able to modify my emotion by selecting a different emotion from the standard list
+
 ##Searching
 * As a typical user, I should be able to search for a keyword and get some related content as a result so that I would not lose the track of some related topics.
 
@@ -80,7 +94,6 @@
 * As a typical user, I want to be to search some potentially confusing points in a topic and return the topic with ease so that I can save time when surfing.
    * I should be able to find search bar on the current page I'm at.
    * I should be able to click links which will take me to those topics given that such links exist.
-
 
 * As a typical user, I want to be able to search keywords by filtering its creation time interval so that I can find entries or topics that I want to find easier.
 
