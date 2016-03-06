@@ -45,13 +45,13 @@
 
 * As a typical user, I want to see the location of a topic or post so that I know the particular locations that are relevant to the post.
    * Verify that the user is able to see the location on a map.
-   * Verify that users who post without a location has some placeholder.
+   * Verify that users who post without a location have some placeholder.
    * Verify that the location information is easily accessible from the topic or the post itself.
 
 * As a frequently mobile user, I want to be able to use the platform from any location using a smartphone as well as a computer so that I can observe and make contributions on the road.
    * Verify that the user can use an application to access the platform.
    * Verify that the user can login using the mobile app.
-   * Verify that that the application works with mobile data.
+   * Verify that the application works with mobile data.
 
 * As a non-English speaking user, I want to be able to use the platform in my native language as well so that I can make more meaningful contributions.
    * Verify that the user can switch between languages.
@@ -59,6 +59,8 @@
    * Verify that the user get recommended language for the platform based on their location.
 
 * As a typical user, I want to be able to click to the location so that I can see other topics, questions, answers and related to that particular location.
+
+* As a typical user, I want the mobile application to be able to automatically use the GPS service to detect my location so that I do not have to make this arrangement manually.
 
 * As a careful person, I want to be able to restrict who can see my location so that I do not share this information indiscriminately.
 
@@ -116,6 +118,8 @@
    * Verify that the users are able to tag multiple people to ask for their contribution.
 
 * As a typical user, I want to be able to report entries that have inappropriate content so that the administrators can take appropriate action as needed.
+
+* As a typical user, I want to be able to deactivate and/or delete my account and all my previous contributions so that I can stop being a user when I want to stop using the platform.
 
 ##Searching
 * As a typical user, I should be able to search for a keyword and get related content as a result so that I can find topics of my choosing.
