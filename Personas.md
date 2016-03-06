@@ -37,3 +37,8 @@ In her late 30's, she writes a column for an online newspaper four times a week 
 <img src="http://www.how-to-draw-funny-cartoons.com/image-files/cartoon-man-008.jpg" height=250 />
 
 He is 43 years old, an accountant. He is married and have 3 sons. He lives in Atakoy with his family. He uses metrobus everyday in order to reach his job to Mecidiyekoy. He likes to talk political issues about his country. He wants to see news and tweets about his country when the time spent at metrobus. He also wants to share his own ideas and respond to whom have disrespectful thoughts about politicians.
+
+##A Jobless Man: Muhittin Caliskan
+<img src="https://i.ytimg.com/vi/bImy8hhC_8I/maxresdefault.jpg" height=250 />
+
+Alaattin is 35 years old. He is jobless for 6 years. He is single and lives in Bağcılar with his mother. He spends his days hanging out with the barber of neighbourhood and playing some card games with his retired friends. He likes watching the working of caterpillars. Alaattin is wise about politics, sports especially football and conspiracy theories. He loves sharing his opinions and arguing about anything. But his friends aren’t sufficient for him to argue and he wants to share his opinions and argue in a world wide platform.
