@@ -99,3 +99,11 @@ It is a programming-based website to asking a question or answering one. Users c
 
 ##newsvine.com##
 newsvine is a community based news media, and also people could release their own articles whose subject is decided by themselves, and they could share links with newsvine button. Users are able to create their own "Nations" and to join an existing one.
+###Similarities:
+	*Decide the content of the site and post
+	*Commenting on the posts shared.
+	*Sharing links
+###Differences:
+	*Locations are of special topic in our project, for newsvine it is not that special.
+	*Concepts (i.e. keywords for the subjects and posts) are used all the time, to keep track of the related topics.
+
