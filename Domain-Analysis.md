@@ -32,3 +32,7 @@ One interesting property of Wikipedia is that contributors does not have to prov
 
 
 Each user and article is associated with a "Talk" page that provides primary communication channel for editors to discuss, coordinate and debate. In the page of articles, besides the written information, audio and images can be served as media.
+
+Now that, we briefly described Wikipedia, we can point out the similarities and differences of our project to it.
+
+
