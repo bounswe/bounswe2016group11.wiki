@@ -1,7 +1,7 @@
 ##Introduce and Contribute to a Topic
 
 * As a typical user, I should be able to introduce new topics with some tags and relate them to maybe a previous one so that there becomes an information network to trace easily.
-ADD ACCEPTANCE CRITERIA
+ADD ACCEPTANCE CRITERIA HERE
 
 * As a typical user, I want to be able to introduce new topics with tags and relate them to any previous topics
 
