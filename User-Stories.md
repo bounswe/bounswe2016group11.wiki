@@ -54,35 +54,35 @@
 * As a careful person, I want to be able to restrict who can see my location so that I do not share this information indiscriminately.
 
 ##User
-* As a user, I want to be able to see the related entries mostly, in home page so that I will not spend extra effort to find and search what is going on around my interest areas.
-WORDING
+* As a user, I want to be able to see related topics and posts in a suggested area of the home page so that I will not spend extra effort to find and search what is going on around my interest areas.
+   * Verify that topics and posts are relevant
+   * Verify that topics use location as criteria for relevance
+   * Verify that user can modify preferences for suggested material.
+   * Verify that user history is utilized for suggestions
 
-* As a typical user, I want to be able to create a profile so that people can learn about by checking my photo, my short bio, my entries, and my rating according to accuracy.
-   * I should have a unique username which is determined by myself.
-   * I should upload my profile photo from my computer.
-   * I should have a short space to introduce myself to viewers.
-   * I should be able to change and customize my profile.
-   * I should be able to delete my past entries.
-   * I should be able to see my rating. Rating myself should not be possible. 
+* As a typical user, I want to be able to create a profile so that people can learn about me and my contributions, both in popularity and accuracy.
+   * Verify that users can view other users' profile pages
+   * Verify that users have a unique usernames which are self-determined.
+   * Verify that .jpg, .png, and .gif can be uploaded as a profile picture.
+   * Verify that an introduction exists in profile page.
+   * Verify that users can delete past entries.
+   * Verify that rating correctly incorporates all contributions.
 
-CLARIFY ACCEPTANCE CRITERIA
+* As a site administrator, I want to be able to ban users who contribute meaningless content to topics or spam topics.
+   * Verify that all users can be banned/suspended
+   * Verify that users can be banned via IP and/or username
+   * Verify that IP's can be banned/suspended
+   * Verify that users can be unbanned/unsuspended
 
-* As a typical user, I want a conversation and discussion part surrounding the subjects so that I can share my opinions and learn other users' opinions.
-   * I should be seeing these conversation and discussion part when I like to. There should be a "see discussions" kind of button which enables the actual posts and discussions to be separate on the page.
-
-MIGHT BE REDUNDANT
-
-* As a typical user, I want to be able to create an account for the site so that I can store my preferences and personal history. ( 2.ye benziyor)
-
-* As a sensitive user, I want to be able to block entries from users whose thoughts I do not like or from users who spams a lot so that I do not be disturbed by them.
-REWORD
-
-* As a typical user, I want to be able to delete my posts so that I don't want them to be there anymore.
-   * I should be able to have a "remove post" button close to the post.
-   * I should be asked to confirm that I would like to delete the post.
+* As a typical user, I want to be able to delete my posts so that I can remove unwanted content.
+   * Verify that user have a "remove post" button close to the post.
+   * Verify that user is asked to confirm that he/she would like to delete the post.
+   * Verify that users can only delete their own posts
 
 * As a typical user, I want to see a grades of a user so that I can decide whether I should trust his/her entries or not
-
+   * Verify that the grade is shown at the top of the user profile
+   * Verify that users cannot hide their grade
+   * Verify that users cannot modify their own grades.
 
 ##Grading and Emotional Reactions
 * As a user, I want to be able to grade the accuracy of a post and if I had graded higher by other users, then the system should count my feedback on more than the ones graded lower so that the probability of spreading fake information would get lower.
