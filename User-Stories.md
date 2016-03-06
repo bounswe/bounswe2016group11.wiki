@@ -34,7 +34,7 @@
    * I should be able to see the location on the map.
    * I should be able to see the location on the post.
 
-*As a typical user, I want to be able to click to location so that I can see other topics, questions, answers and summaries related to that particular location.
+* As a typical user, I want to be able to click to location so that I can see other topics, questions, answers and summaries related to that particular location.
 
 * As a typical user, I want to be able to add the location information of the topic which I contribute to so that I can inform other users where it will happen.
    * I should be able to pin the location on a map and attach this on the topic page.
