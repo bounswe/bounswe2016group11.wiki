@@ -89,7 +89,7 @@ MIGHT BE REDUNDANT
 
 * As a typical user, I want to be able to create an account for the site so that I can store my preferences and personal history. ( 2.ye benziyor)
 
-* As a sensitive user, I want to be able to block users whose thoughts are annoying or users who spam a lot, so that I will not be disturbed by them.
+* As a sensitive user, I want to be able to block users whose entries are annoying or users who spam a lot, so that I will not be disturbed by them.
 REWORD
 
 * As a typical user, I want to be able to delete my posts so that I don't want them to be there anymore.
