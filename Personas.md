@@ -14,13 +14,11 @@ He is 15 years old, studying at high school. He is totally a game-addict. He als
 He is a defender of human and animal rights. He wants to be able to be aware of the news all around the world which contains the info of violation of these rights and animate awareness of other people for these incidents. He also wants to be able to follow information about social movements (i.e. where will it happen..) and announce about these movements. And also he likes to hear of some important lawsuits and open discussions on the results of them.
 
 ##An advertiser: Emre Kızıl
-
 <img src="https://s3-media3.fl.yelpcdn.com/buphoto/nMm_0OssCjBINUYCx2NohQ/o.jpg" height=250 />
 
 He would appreciate a platform which he could observe people's reactions. He would like to share some subjects related to his projects and develop his projects according to the way people react to these subjects.
 
 ##An idealist and modern teacher: Zuhal Konaklı
-
 <img src="https://d13pix9kaak6wt.cloudfront.net/avatar/users/m/a/c/macrina.busato_1379199419_9.jpg" height=250 />
 
 She likes to draw her students' attention to the topics which she finds educative and hear their opinions about these topics. She would appreciate a platform where she can gather information, news, tweets, blogs, posts on these topics and open up discussions and move her relationship with her students to another level. She wants her students to be aware of what is going on around the world.
@@ -30,12 +28,11 @@ She likes to draw her students' attention to the topics which she finds educativ
 She has lots of favorite artists and singers she would like to hear from. She likes to have the information of the location of the concerts of her favorite singers, but especially Enrique Iglesias. She also likes to get some news related to them. And also she likes to be able to comment about them. 
 
 ##A columnist: Selin Batı
-![](http://oi64.tinypic.com/iwr9uf.jpg)
+<img src="http://oi64.tinypic.com/iwr9uf.jpg" height=250 />
 
 In her late 30's, she writes a column for an online newspaper four times a week and for a magazine twice a month. She wants to be aware of the hottest discussion topics within her district and her country, and she wants to be able to see different people's perspectives regarding these topics, and how they react to the news regarding these. She also wants to see the most frequently asked and hotly debated aspects of these issues, so that she can carry these to her writing and contribute to the discussion. (Image source: http://www.wikihow.com/Become-a-TV-Reporter-or-News-Anchor#/Image:Become-a-TV-Reporter-or-News-Anchor-Step-2-Version-2.jpg)
 
 ##An Accountant: Burakcan Yilmaz
-
 <img src="http://www.how-to-draw-funny-cartoons.com/image-files/cartoon-man-008.jpg" height=250 />
 
 He is 43 years old, an accountant. He is married and have 3 sons. He lives in Atakoy with his family. He uses metrobus everyday in order to reach his job to Mecidiyekoy. He likes to talk political issues about his country. He wants to see news and tweets about his country when the time spent at metrobus. He also wants to share his own ideas and respond to whom have disrespectful thoughts about politicians.
