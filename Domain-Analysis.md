@@ -20,7 +20,7 @@ no location. Only text-based entries.
 * Stackoverflow
 
 
-##WIKIPEDIA##
+##Wikipedia##
 
 Wikipedia is a free-content, collaborative internet medium which seeks to create a summary of all human knowledge in the form of online encyclopedia. Those who can access and have permission to change can edit most of its articles. Thanks to its variability of knowledge, it is the most popular medium that is referenced highly by Internet users. It is estimated that 38 million articles exist in over 250 languages. 
 
@@ -126,4 +126,26 @@ As one might suspect from its name, it is centered around the Question & Answer 
    * Location is one of the key parts of our site, for some locality and reliability purposes.
    * Suggesting is not limited to the purposing edits, users could suggest new topics, entries to the users itself, too.
    * We are not centered around Q&A concept, the project consists of it also, but users could share some links,tweets, articles, too, without waiting for some answer.
+
+##Twitter##
+
+Twitter is a social networking service that enables users to send and read 140-character messages called tweets. It is described as "the SMS o the Internet". Registered users post and read tweets while the unregistered can only read them. A user can follow another user or a topic, reply to and mention another user, re-post some other users' tweets by a function called "retweet" and can group posts together by topic or type using "hashtags". Main contents are 140-character long messages and multimedia.
+
+###Similarities:###
+
+   * Trending topics
+   * Tagging
+   * Searching
+   * Ease of communication among users
+   * The ability to weave relationships between posts
+   * Expressing emotions
+   * Recommendation of users and topics
+   * User profile
+
+###Differences:###
+
+   * The length of the posts
+   * Main purpose of Twitter is more like providing communication among users rather than collaborative filtering of information.
+   * Grading a post for reliability
+
         
