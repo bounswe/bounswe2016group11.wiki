@@ -1,5 +1,9 @@
 ##Introduce and Contribute to a Topic
+
 * As a typical user, I should be able to introduce new topics with some tags and relate them to maybe a previous one so that there becomes an information network to trace easily.
+ADD ACCEPTANCE CRITERIA
+
+* As a typical user, I want to be able to introduce new topics with tags and relate them to any previous topics
 
 * As a typical user, I want to be able to contribute to a topic so that I can express myself while giving further information or questions about the topic.
    * I should be able to ask questions under a topic.
@@ -27,8 +31,12 @@
    * I should be able to accept or reject edits that other people suggest.
    * I should be able to see the name/reputation of the person suggesting edits.
 
+Add clarity to suggestions
+
 ##Location
 * As a typical user, I want to be able to share my location in entries via a good looking map so that other users will know that I am not lying about my location, which will promote reliability of the users.
+
+REWORD FOR GENERALITY
 
 * As a typical user, I want to see the location of a topic(for example an incident) to learn where it occurs and how it is related to me.
    * I should be able to see the location on the map.
@@ -38,6 +46,7 @@
 
 * As a typical user, I want to be able to add the location information of the topic which I contribute to so that I can inform other users where it will happen.
    * I should be able to pin the location on a map and attach this on the topic page.
+MORE CRITERIA
 
 * As a typical user, I want to be able to spot topics that are popular within my location so that I can follow topics that are geographically relevant to me. Acceptance criteria:
    * I should be able to choose the granularity of the geographical limit: district or country.
@@ -49,8 +58,11 @@
    * I should be able to get auto-completed results for locations.
    * I should be able to see the top X topics in the location I choose.
 
+MERGE/MOVE TO SEARCH
+
 ##User
 * As a user, I want to be able to see the related entries mostly, in home page so that I will not spend extra effort to find and search what is going on around my interest areas.
+WORDING
 
 * As a typical user, I want to be able to create a profile so that people can learn about by checking my photo, my short bio, my entries, and my rating according to accuracy.
    * I should have a unique username which is determined by myself.
@@ -60,12 +72,17 @@
    * I should be able to delete my past entries.
    * I should be able to see my rating. Rating myself should not be possible. 
 
+CLARIFY ACCEPTANCE CRITERIA
+
 * As a typical user, I want a conversation and discussion part surrounding the subjects so that I can share my opinions and learn other users' opinions.
    * I should be seeing these conversation and discussion part when I like to. There should be a "see discussions" kind of button which enables the actual posts and discussions to be separate on the page.
+
+MIGHT BE REDUNDANT
 
 * As a typical user, I want to be able to create an account for the site so that I can store my preferences and personal history. ( 2.ye benziyor)
 
 * As a sensitive user, I want to be able to block entries from users whose thoughts I do not like or from users who spams a lot so that I do not be disturbed by them.
+REWORD
 
 * As a typical user, I want to be able to delete my posts so that I don't want them to be there anymore.
    * I should be able to have a "remove post" button close to the post.
@@ -74,8 +91,12 @@
 ##Grading and Emotional Reactions
 * As a user, I want to be able to grade the accuracy of a post and if I had graded higher by other users, then the system should count my feedback on more than the ones graded lower so that the probability of spreading fake information would get lower.
 
+TAKE A LOOK AT FOR GRAMMAR
+
 * As a typical user, I want my highest graded posts to be seen in my profile page so that I can make a good impression on other users.
    * I should be seeing a section that contains my top 10 highest graded posts and of course they should link to those posts.
+
+COULD GO IN USER SECTION
 
 * As a typical user, I want to be able to react to posts with a list of emotions (e.g. Happy, Sad, Excited, Angry, Anxious) so that I can express how I feel with regard to a post within a topic.
    * I should be able to find the reaction buttons close to the original post.
@@ -95,7 +116,13 @@
    * I should be able to find search bar on the current page I'm at.
    * I should be able to click links which will take me to those topics given that such links exist.
 
+TO BE MERGED
+
 * As a typical user, I want to be able to search keywords by filtering its creation time interval so that I can find entries or topics that I want to find easier.
+
+MERGE?
+
+ADD LOCATION OR PEOPLE SERACH HERE
 
 ##Trending and Recommended Topics
 * As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
@@ -113,3 +140,7 @@
    * I should be seeing recommendations spontaneously after each login.
    * I should be able to ask for recommendations myself.
    * I should be able to turn off the spontaneous recommendation feature.
+
+FOLLOWING TOPICS/PEOPLE
+
+EASILY SEE ORIGINAL POSTER, LOCATION, TOP CONTRIBUTORS, TAGS OF POST
