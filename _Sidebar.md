@@ -13,7 +13,7 @@ We are aiming to build a crowdsourcing application to create a collaborative fil
 * [Themes](https://github.com/bounswe/bounswe2016group11/wiki/Themes)
 * [User Stories and Acceptance Criteria](https://github.com/bounswe/bounswe2016group11/wiki/User-stories)
 * [Personas](https://github.com/bounswe/bounswe2016group11/wiki/Personas)
-* [Domain Analysis](https://github.com/bounswe/bounswe2016group11/wiki/https://github.com/bounswe/bounswe2016group11/wiki/Domain-Analysis)
+* [Domain Analysis](https://github.com/bounswe/bounswe2016group11/wiki/Domain-Analysis)
 
 # Video Reviews
 * [Agile Scrum in Under 10 minutes](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-Agile-Scrum-in-Under-10-minutes)
