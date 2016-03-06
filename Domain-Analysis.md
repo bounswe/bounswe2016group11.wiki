@@ -56,4 +56,4 @@ Now that, we briefly described Wikipedia, we can point out the similarities and 
 
 ###Why Our Project?###
 
-The platform that our project offers is more interactive than Wikipedia. The reliability of a content may be greater than of Wikipedia because people will have the chance to grade a post and check the reliability of the user who has posted it in her profile. 
+The platform that our project offers is more interactive than Wikipedia. People will get more social and have the chance to access the contents of other social media platforms. The reliability of a content may be greater than of Wikipedia because people will have the chance to grade a post and check the reliability of the user who has posted it in her profile. 
