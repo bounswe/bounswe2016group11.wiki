@@ -129,7 +129,7 @@ As one might suspect from its name, it is centered around the Question & Answer 
 
 ##Twitter##
 
-Twitter is a social networking service that enables users to send and read 140-character messages called tweets. It is described as "the SMS o the Internet". Registered users post and read tweets while the unregistered can only read them. A user can follow another user or a topic, reply to and mention another user, re-post some other users' tweets by a function called "retweet" and can group posts together by topic or type using "hashtags". Main contents are 140-character long messages and multimedia.
+Twitter is a social networking service that enables users to send and read 140-character messages called tweets. It is described as "the SMS of the Internet". Registered users post and read tweets while the unregistered can only read them. A user can follow another user or a topic, reply to and mention another user, re-post some other users' tweets by a function called "retweet" and can group posts together by topic or type using "hashtags". Main contents are 140-character long messages and multimedia.
 
 ###Similarities:###
 
