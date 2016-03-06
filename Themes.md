@@ -8,3 +8,5 @@
 * As a typical user, I want to search topics and people according to their semantics, tags or locations so that I can easily find information that I searched.
 
 * As a typical user, I want to have a profile and to see the others so that I can get to know other writers.
+
+* As a typical user, I want entries and people to have locations so that I can establish relationships between topics, entries and people.
