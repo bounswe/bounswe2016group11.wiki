@@ -35,4 +35,19 @@ Each user and article is associated with a "Talk" page that provides primary com
 
 Now that, we briefly described Wikipedia, we can point out the similarities and differences of our project to it.
 
+###Similarities###
 
+   * The property of constructing content/filtering information collaboratively   
+   * The property of supporting resources
+   * The ease of typing relationships between related topics
+   * The existence of discussion platforms 
+   * The ease of search
+   * Variability of topics
+   * Recommendation of topics (i.e."see also" of Wikipedia)
+###Differences###
+
+   * User profile is an important feature in our project whereas in wikipedia users don't have to provide their identities, there does't exist a property of reaching a user's profile and social interaction properties between users.
+   * Location is also one of our main themes whereas it is not provided by wikipedia.
+   * In our project, people will be able to access other internet media whereas in wikipedia, it is only its content that matters.
+   * In wikipedia, there is no visible discussion platform for asking/answering question under the articles.
+   * In wikipedia, there doesn't exist a property of showing emotional reactions to a post.
