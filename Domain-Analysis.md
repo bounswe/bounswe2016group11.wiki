@@ -104,6 +104,7 @@ newsvine is a community based news media, and also people could release their ow
    * Decide the content of the site and post
    * Commenting on the posts shared.
    * Sharing links
+
 ###Differences:###
 
    * Locations are of special topic in our project, for newsvine it is not that special.
