@@ -1,18 +1,25 @@
 ##Introduce and Contribute to a Topic
 
-* As a typical user, I should be able to introduce new topics with some tags and relate them to maybe a previous one so that there becomes an information network to trace easily.
-ADD ACCEPTANCE CRITERIA HERE
-
-* As a typical user, I want to be able to introduce new topics with tags and relate them to any previous topics
+* As a typical user, I should be able to introduce new topics and relate them to any existing topic so that we can create new discussions and relationships.
+   * I should be able to create a new topic from anywhere on the website
+   * I should be able to introduce my topic with supporting evidence (tweet, blog, article, etc.).
+   * I should be notified when creating a topic if it matches closely with pre-existing topics so that I don't create duplicate or competing discussions.
 
 * As a typical user, I want to be able to contribute to a topic so that I can express myself while giving further information or questions about the topic.
    * I should be able to ask questions under a topic.
    * I should be able to see all questions related to the topic, and answer questions that other users asked.
    * I should be able to summarize one's post for ease of understanding.
 
-* As a typical user, I want to be able to add some related tweets, news etc on the page of this topic so that this topic is fed with various resources which will increase reliability and profundity.
-   * I should be able to give the links of these related resources.
-   * I should be able to see the contents of those resources readable on the page.
+* As a typical user, I should be able to tag topics and see topic tags so that others can search and see important keywords for the topic.
+   * I should be able to see others tags without additional clicks
+   * I should be able to suggest new tags without additional navigation
+   * I should be able to search for topics using tags.
+
+* As a typical user, I want to be able to add related tweets, news etc. on the page of a topic so that a topic is fed with various resources which will increase reliability and profundity.
+   * I should be able to embed resources with only a link
+   * Every user should be able to see the contents of those resources, readable on the page.
+   * I should be able to see supported media types.
+   * Verify with tweets and major news articles
 
 * As a typical user, I want to be able to specify relationships between two or more topics so that other users looking at these topics become informed about the other topics as well.
    * I should be able to click somewhere on my current page to specify another topic or topics that are related to the current one.
@@ -26,14 +33,10 @@ ADD ACCEPTANCE CRITERIA HERE
 
 * As a typical user, I want to be able to report entries that have inappropriate content so that the administrators can take appropriate action as needed.
 
-* As a typical user, I want to be able to suggest edits or improvements for grammar and content in entries.
+* As a typical user, I want to be able to suggest edits or improvements for grammar, content, and clarity in entries.
    * I should be able to highlight and comment sections that need editing.
    * I should be able to accept or reject edits that other people suggest.
    * I should be able to see the name/reputation of the person suggesting edits.
-
-* As a Greenpeace activist, I want to introduce topics about environmental destructions so that more people become conscious about them and we can protect nature.
-
-Add clarity to suggestions
 
 ##Location
 * As a typical user, I want to be able to share my location in entries via a good looking map so that other users will know that I am not lying about my location, which will promote reliability of the users.
