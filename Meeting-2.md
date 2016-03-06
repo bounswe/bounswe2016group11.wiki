@@ -549,8 +549,9 @@ table.MsoTableGrid
   height:30.85pt'>
   <h3><span style='mso-fareast-font-family:"Times New Roman"'>Note taker: </span></h3><span
   class=SpellE><span style='mso-fareast-font-family:"Times New Roman";
-  font-weight:normal'>&Buuml;&#351ra</span></span><span style='mso-fareast-font-family:
-  "Times New Roman";font-weight:normal'> <span class=SpellE>Ouml;zi;&#351</span></span><span
+  font-weight:normal'>B&uuml;&#351;ra</span></span><span
+style=style='mso-bookmark:MinuteTopicSection';font-weight:normal;mso-bidi-font-weight:
+normal'> <span class=SpellE>&Ouml;zi&#351;</span></span><span
   style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
   </td>
   <td width="0%" valign=bottom style='width:.06%;padding:0in 0in 0in 0in;
