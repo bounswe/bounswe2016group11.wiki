@@ -31,6 +31,8 @@ ADD ACCEPTANCE CRITERIA HERE
    * I should be able to accept or reject edits that other people suggest.
    * I should be able to see the name/reputation of the person suggesting edits.
 
+* As a Greenpeace activist, I want to introduce topics about environmental destructions so that more people become conscious about them and we can protect nature.
+
 Add clarity to suggestions
 
 ##Location
@@ -57,6 +59,9 @@ MORE CRITERIA
    * I should be able to change the distance resolution for "location": city -> district -> country -> continent
    * I should be able to get auto-completed results for locations.
    * I should be able to see the top X topics in the location I choose.
+
+* As a suspicious person, I want to see that where an entry is written in a big social event so that I may trust that entry if it is written close to that event.
+
 
 MERGE/MOVE TO SEARCH
 
@@ -88,6 +93,9 @@ REWORD
    * I should be able to have a "remove post" button close to the post.
    * I should be asked to confirm that I would like to delete the post.
 
+* As a typical user, I want to see a grades of a user so that I can decide whether I should trust his/her entries or not
+
+
 ##Grading and Emotional Reactions
 * As a user, I want to be able to grade the accuracy of a post and if I had graded higher by other users, then the system should count my feedback on more than the ones graded lower so that the probability of spreading fake information would get lower.
 
@@ -107,6 +115,8 @@ COULD GO IN USER SECTION
    * I should be able to modify my grade using an "edit grade" button.
    * I should be able to modify my emotion by selecting a different emotion from the standard list
 
+* As a happy person, I want to like an entry when I liked it so that I can motivate the writer of that entry to writing such beautiful entries. 
+
 ##Searching
 * As a typical user, I should be able to search for a keyword and get some related content as a result so that I would not lose the track of some related topics.
 
@@ -119,6 +129,8 @@ COULD GO IN USER SECTION
 TO BE MERGED
 
 * As a typical user, I want to be able to search keywords by filtering its creation time interval so that I can find entries or topics that I want to find easier.
+
+* As a football player, I want to see all entries related to me so that I can learn what people thinks about me.
 
 MERGE?
 
@@ -141,6 +153,7 @@ ADD LOCATION OR PEOPLE SERACH HERE
    * I should be able to ask for recommendations myself.
    * I should be able to turn off the spontaneous recommendation feature.
 
+*  As a busy business man, I want to see trending topics so that I can learn what important things are happening in my limited time.
 FOLLOWING TOPICS/PEOPLE
 
 EASILY SEE ORIGINAL POSTER, LOCATION, TOP CONTRIBUTORS, TAGS OF POST
