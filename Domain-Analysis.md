@@ -53,3 +53,7 @@ Now that, we briefly described Wikipedia, we can point out the similarities and 
    * In our project, people will be able to access other internet media whereas in wikipedia, it is only its content that matters.
    * In wikipedia, there is no visible discussion platform for asking/answering question under the articles.
    * In wikipedia, there doesn't exist a property of showing emotional reactions to a post.
+
+###Why Our Project?###
+
+The platform that our project offers is more interactive than Wikipedia. The reliability of a content may be greater than of Wikipedia because people will have the chance to grade a post and check the reliability of the user who has posted it in her profile. 
