@@ -47,7 +47,7 @@ Localization must be handled for alternative languages.
 * [Mustafa Erdoğan](Mustafa Erdoğan)
 * [Özgür Akyazı](Özgür Akyazı)
 
-##Project##
+##Project Assignments##
  
 **Assignment 2: Themes/features, Personas, User Stories, Domain Analysis** 
 
