@@ -39,34 +39,19 @@
    * I should be able to see the name/reputation of the person suggesting edits.
 
 ##Location
-* As a typical user, I want to be able to share my location in entries via a good looking map so that other users will know that I am not lying about my location, which will promote reliability of the users.
+* As a typical user, when I am creating a topic or contributing to a topic, I want to be able to share my location so that other users will be notified of from where I am posting.
+   * Verify that the user can specify the location via a map or textually.
+   * Verify that the user can choose not to specify a location.
+   * Verify that the user can use their current location automatically.
 
-REWORD FOR GENERALITY
+* As a typical user, I want to see the location of a topic or post so that I know the particular locations that are relevant to the post.
+   * Verify that the user is able to see the location on a map.
+   * Verify that users who post without a location has some placeholder.
+   * Verify that the location information is easily accessible from the topic or the post itself.
 
-* As a typical user, I want to see the location of a topic(for example an incident) to learn where it occurs and how it is related to me.
-   * I should be able to see the location on the map.
-   * I should be able to see the location on the post.
+* As a typical user, I want to be able to click to the location so that I can see other topics, questions, answers and related to that particular location.
 
-* As a typical user, I want to be able to click to location so that I can see other topics, questions, answers and summaries related to that particular location.
-
-* As a typical user, I want to be able to add the location information of the topic which I contribute to so that I can inform other users where it will happen.
-   * I should be able to pin the location on a map and attach this on the topic page.
-MORE CRITERIA
-
-* As a typical user, I want to be able to spot topics that are popular within my location so that I can follow topics that are geographically relevant to me. Acceptance criteria:
-   * I should be able to choose the granularity of the geographical limit: district or country.
-   * I should be able to switch back to my usual way of following the topics after I finished scanning through the news using the geographical filter.
-   * I should be able to use this geographical filter easily (with one or two clicks)
-
-* As a typical user, I want to be able to search for topics by location so I can learn about topics popular in a certain location.
-   * I should be able to change the distance resolution for "location": city -> district -> country -> continent
-   * I should be able to get auto-completed results for locations.
-   * I should be able to see the top X topics in the location I choose.
-
-* As a suspicious person, I want to see that where an entry is written in a big social event so that I may trust that entry if it is written close to that event.
-
-
-MERGE/MOVE TO SEARCH
+* As a careful person, I want to be able to restrict who can see my location so that I do not share this information indiscriminately.
 
 ##User
 * As a user, I want to be able to see the related entries mostly, in home page so that I will not spend extra effort to find and search what is going on around my interest areas.
@@ -89,7 +74,7 @@ MIGHT BE REDUNDANT
 
 * As a typical user, I want to be able to create an account for the site so that I can store my preferences and personal history. ( 2.ye benziyor)
 
-* As a sensitive user, I want to be able to block users whose entries are annoying or users who spam a lot, so that I will not be disturbed by them.
+* As a sensitive user, I want to be able to block entries from users whose thoughts I do not like or from users who spams a lot so that I do not be disturbed by them.
 REWORD
 
 * As a typical user, I want to be able to delete my posts so that I don't want them to be there anymore.
@@ -128,6 +113,11 @@ COULD GO IN USER SECTION
 * As a typical user, I want to be to search some potentially confusing points in a topic and return the topic with ease so that I can save time when surfing.
    * I should be able to find search bar on the current page I'm at.
    * I should be able to click links which will take me to those topics given that such links exist.
+
+* As a typical user, I want to be able to search for topics by location so I can learn about topics popular in a certain location.
+   * Verify that the user can change the distance resolution for "location": city -> district -> country -> continent - > world
+   * Verify that the user is able to get auto-completed results for locations.
+   * Verify that the user is able to see the top X topics in the location I choose.
 
 TO BE MERGED
 
