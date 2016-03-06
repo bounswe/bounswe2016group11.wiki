@@ -1,7 +1,7 @@
 ##Gourmet Officer: Büşra
 ![Picture Büşra](https://cloud.githubusercontent.com/assets/8809217/13547194/59245ab0-e2d0-11e5-8e47-2c85b661c6fe.png) 
 
-Working as an officer for 9 years and 33 years old. Loves tasting and enjoying new delicious. Especially at weekends, gathers with some friends to discover new foods around the city.  To find new places which prepares awesome food and meet new friends to enlarge the gourmet group, needs a medium where can have some suggestions and make some friends.
+33 years old and working as an officer for 9 years. Loves trying and enjoying new tastes. Especially at weekends, gathers with some friends to discover new foods around the city.  To find new places which prepares awesome food and meet new friends to enlarge the gourmet group, needs a medium where can have some suggestions and make some friends.
 
 ##A Teenage Boy: Müezzincan
 ![Müezzincan](https://github.com/bounswe/bounswe2016group11/blob/master/photos/metalci.jpg)
