@@ -107,28 +107,21 @@
    * Verify that the users are able to tag multiple people to ask for their contribution.
 
 ##Searching
-* As a typical user, I should be able to search for a keyword and get some related content as a result so that I would not lose the track of some related topics.
+* As a typical user, I should be able to search for a keyword and get related content as a result so that I can find topics of my choosing.
+   * Verify that topics are chosen via semantic searching using tags and topic names
+   * Verify that users can modify searching preferences
+   * Verify that users can use multiple search criteria (time of creation, popularity, location, etc.)
+   * Verify that users can narrow their search for posts instead of topics.
 
-* As a typical user, I want to be able to search for a user to see her profile.
-  
-* As a typical user, I want to be to search some potentially confusing points in a topic and return the topic with ease so that I can save time when surfing.
-   * I should be able to find search bar on the current page I'm at.
-   * I should be able to click links which will take me to those topics given that such links exist.
+* As a typical user, I want to be able to search for a user so that I can see their profile and contributions.
+   * Verify that users can hide themselves from searches
+   * Verify that users can use multiple search criteria (location, contribution similarity, etc.)
+   * Verify that users can input characters from non-English languages
 
 * As a typical user, I want to be able to search for topics by location so I can learn about topics popular in a certain location.
    * Verify that the user can change the distance resolution for "location": city -> district -> country -> continent - > world
    * Verify that the user is able to get auto-completed results for locations.
    * Verify that the user is able to see the top X topics in the location I choose.
-
-TO BE MERGED
-
-* As a typical user, I want to be able to search keywords by filtering its creation time interval so that I can find entries or topics that I want to find easier.
-
-* As a football player, I want to see all entries related to me so that I can learn what people thinks about me.
-
-MERGE?
-
-ADD LOCATION OR PEOPLE SERACH HERE
 
 ##Trending and Recommended Topics
 * As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
