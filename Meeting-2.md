@@ -704,6 +704,22 @@ Item 4: Distribution of tasks for Assignment 2<o:p></o:p></span></h4>
   <p class=MsoNormal><o:p>&nbsp;</o:p></p>
   </td>
  </tr>
+
+ <tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:.7in'>
+  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+  
+  </span></span></span><![endif]>Overall review and editing of the personas</p>
+  </td>
+  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+  <p class=MsoNormal></span>Mustafa Erdo&#287;an</p>
+  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+  <p class=MsoNormal>23:59, March 6, Sunday </p>
+  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
+  </td>
+ </tr>
 </table>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
