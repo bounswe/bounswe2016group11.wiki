@@ -99,6 +99,7 @@ It is a programming-based website to asking a question or answering one. Users c
 
 ##newsvine.com##
 newsvine is a community based news media, and also people could release their own articles whose subject is decided by themselves, and they could share links with newsvine button. Users are able to create their own "Nations" and to join an existing one.
+
 ###Similarities:###
 
    * Decide the content of the site and post
@@ -112,12 +113,16 @@ newsvine is a community based news media, and also people could release their ow
 
 ##Quora##
 As one might suspect from its name, it is centered around the Question & Answer concept. People asks questions and some others answer them, also users could suggest some edits to answers and, questions, too. People could rate the answers and questions (i.e upvoting and downvoting). With many aspects of it, Quora is the most similar site to ours.
+
 ###Similarities:###
+
    * Rating the posts
    * Asking questions and answering.
    * Suggesting to the Q&A's.
    * Community driven
+
 ###Differences:###
+
    * Location is one of the key parts of our site, for some locality and reliability purposes.
    * Suggesting is not limited to the purposing edits, users could suggest new topics, entries to the users itself, too.
    * We are not centered around Q&A concept, the project consists of it also, but users could share some links,tweets, articles, too, without waiting for some answer.
