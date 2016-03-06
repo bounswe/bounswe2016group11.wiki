@@ -1,42 +1,41 @@
 ##Introduce and Contribute to a Topic
 
 * As a typical user, I should be able to introduce new topics and relate them to any existing topic so that we can create new discussions and relationships.
-   * I should be able to create a new topic from anywhere on the website
-   * I should be able to introduce my topic with supporting evidence (tweet, blog, article, etc.).
-   * I should be notified when creating a topic if it matches closely with pre-existing topics so that I don't create duplicate or competing discussions.
+   * Verify that the user is able to create a new topic from anywhere on the website
+   * Verify that the user is able to introduce a topic with supporting evidence (tweet, blog, article, etc.).
+   * Verify that the user is notified when creating a topic if it matches closely with pre-existing topics so that they do not create duplicate or competing discussions.
 
 * As a typical user, I want to be able to contribute to a topic so that I can express myself while giving further information or questions about the topic.
-   * I should be able to ask questions under a topic.
-   * I should be able to see all questions related to the topic, and answer questions that other users asked.
-   * I should be able to summarize one's post for ease of understanding.
+   * Verify that the user is able to post questions under a topic.
+   * Verify that the user is able to see all questions related to the topic, and answer questions that other users asked.
+   * Verify that the user is able to summarize a post on the site for ease of understanding.
 
 * As a typical user, I should be able to tag topics and see topic tags so that others can search and see important keywords for the topic.
-   * I should be able to see others tags without additional clicks
-   * I should be able to suggest new tags without additional navigation
-   * I should be able to search for topics using tags.
+   * Verify that the user is able to see others' tags without additional clicks
+   * Verify that the user is able to suggest new tags without additional navigation
+   * Verify that the user is able to search for topics using tags.
 
 * As a typical user, I want to be able to add related tweets, news etc. on the page of a topic so that a topic is fed with various resources which will increase reliability and profundity.
-   * I should be able to embed resources with only a link
-   * Every user should be able to see the contents of those resources, readable on the page.
-   * I should be able to see supported media types.
-   * Verify with tweets and major news articles
+   * Verify that the user is able to embed resources with only a link
+   * Verify that every user is able to see the contents of those resources, readable on the page.
+   * Verify that the user is able to see supported media types.
 
 * As a typical user, I want to be able to specify relationships between two or more topics so that other users looking at these topics become informed about the other topics as well.
-   * I should be able to click somewhere on my current page to specify another topic or topics that are related to the current one.
-   * I should be able to see the past relationships I specified in my user history.
-   * When I am examining a topic, I need to be able to see other topics that are related to it, ordered according to the number of people that pointed out the relation.
+   * Verify that the user is able to click somewhere on the current page to specify another topic or topics that are related to the current one.
+   * Verify that the user is able to see the past relationships they specified in their user history.
+   * Verify that, when examining a topic, the user is able to see other topics that are related to it, ordered according to the number of people that pointed out the relation.
 
 * As a typical user, I want to be able to post a question or answer an already posted question regarding a topic so that I can ask for information and provide information to people who ask for them.
-   * I should be able to post a question regarding to a topic or regarding a post within the topic.
-   * I should be able to answer people's questions regarding a topic by clicking somewhere on the post.
-   * I should be able to search for questions within a topic.
-
-* As a typical user, I want to be able to report entries that have inappropriate content so that the administrators can take appropriate action as needed.
+   * Verify that the user is able to post a question regarding to a topic or regarding a post within the topic.
+   * Verify that the user is able to answer people's questions regarding a topic by clicking somewhere on the post.
+   * Verify that the user is able to search for questions within a topic.
 
 * As a typical user, I want to be able to suggest edits or improvements for grammar, content, and clarity in entries.
-   * I should be able to highlight and comment sections that need editing.
-   * I should be able to accept or reject edits that other people suggest.
-   * I should be able to see the name/reputation of the person suggesting edits.
+   * Verify that the user is able to highlight and comment sections that need editing.
+   * Verify that the user is able to accept or reject edits that other people suggest.
+   * Verify that the user is able to see the name/reputation of the person suggesting edits.
+
+* As a typical user I want to able to see a topic's original poster and top contributors so that I know who the main actors in the discussion are.
 
 ##Location
 * As a typical user, when I am creating a topic or contributing to a topic, I want to be able to share my location so that other users will be notified of from where I am posting.
@@ -48,6 +47,16 @@
    * Verify that the user is able to see the location on a map.
    * Verify that users who post without a location has some placeholder.
    * Verify that the location information is easily accessible from the topic or the post itself.
+
+* As a frequently mobile user, I want to be able to use the platform from any location using a smartphone as well as a computer so that I can observe and make contributions on the road.
+   * Verify that the user can use an application to access the platform.
+   * Verify that the user can login using the mobile app.
+   * Verify that that the application works with mobile data.
+
+* As a non-English speaking user, I want to be able to use the platform in my native language as well so that I can make more meaningful contributions.
+   * Verify that the user can switch between languages.
+   * Verify that the user can specify a default language.
+   * Verify that the user get recommended language for the platform based on their location.
 
 * As a typical user, I want to be able to click to the location so that I can see other topics, questions, answers and related to that particular location.
 
@@ -106,6 +115,8 @@
    * Verify that the users can prevent themselves from being tagged.
    * Verify that the users are able to tag multiple people to ask for their contribution.
 
+* As a typical user, I want to be able to report entries that have inappropriate content so that the administrators can take appropriate action as needed.
+
 ##Searching
 * As a typical user, I should be able to search for a keyword and get related content as a result so that I can find topics of my choosing.
    * Verify that topics are chosen via semantic searching using tags and topic names
@@ -124,23 +135,18 @@
    * Verify that the user is able to see the top X topics in the location I choose.
 
 ##Trending and Recommended Topics
-* As a user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
+* As a typical user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
+   * Verify that recommendations can be made to specific people or be broadcast from the user page.
+   * Verify that users can see the number of times a post is recommended.
+   * Verify that the users can share/recommend content via other media such as e-mail or social networks e.g. Twitter, Facebook, Google+.
 
-* As a typical user, I want to be able to share some topics or entries to other platforms such as Facebook or Twitter so that I can inform my friends who uses those platforms.
+* As a typical user, I want to be able to see trending topics and posts according to their popularity, so that I will not miss anything popular.
+   * Verify that the users can see trending topics on their homepage or on a separate section called trending topics.
+   * Verify that the users can see trending topics based on location.
+   * Verify that the users can change the time resolution of the recommended content (hourly, daily, weekly etc.)
 
-* As a typical user, I want to be able to see trending topics, and posts according to their popularity, so that I won't miss anything popular.
-   * I should be able to see trending topics at my homepage or at the section called trending topics.
-   * I should be able to see trending topics based on location.
-   * I should be able to see up-to-date trending topics.
+* As a typical user, given my history and preferences, I want to receive recommendations about other topics and users who I can be interested in following so that I can benefit from following them.
+   * Verify that the user can see recommendations spontaneously after each login.
+   * Verify that the users should be able to ask for more recommendations at any time.
+   * Verify that the users are able to turn off the spontaneous recommendation feature.
 
-* As a typical user, I want to be recommended about the topics that may interest me according to the topics which previously interested me so that I can get more profound acknowledgement about the topic.
-
-* As a typical user, given my history and preferences, I want to receive recommendations about other users who I can be interested in following so that I can benefit from following their activities as well.
-   * I should be seeing recommendations spontaneously after each login.
-   * I should be able to ask for recommendations myself.
-   * I should be able to turn off the spontaneous recommendation feature.
-
-*  As a busy business man, I want to see trending topics so that I can learn what important things are happening in my limited time.
-FOLLOWING TOPICS/PEOPLE
-
-EASILY SEE ORIGINAL POSTER, LOCATION, TOP CONTRIBUTORS, TAGS OF POST
