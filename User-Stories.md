@@ -84,26 +84,27 @@
    * Verify that users cannot hide their grade
    * Verify that users cannot modify their own grades.
 
+* As a typical user, I want my highest graded posts to be seen in my profile page so that the other users can see my top-rated contributions.
+   * Verify that the posts link to the actual discussion / topic page.
+   * Verify that the user can curate the shown posts
+   * Verify that the user can turn this feature on/off
+
 ##Grading and Emotional Reactions
-* As a user, I want to be able to grade the accuracy of a post and if I had graded higher by other users, then the system should count my feedback on more than the ones graded lower so that the probability of spreading fake information would get lower.
 
-TAKE A LOOK AT FOR GRAMMAR
-
-* As a typical user, I want my highest graded posts to be seen in my profile page so that I can make a good impression on other users.
-   * I should be seeing a section that contains my top 10 highest graded posts and of course they should link to those posts.
-
-COULD GO IN USER SECTION
+* As a user, I want to be able to grade the accuracy of a post and my record of accuracy should have a weighted impact on how influential my grade is so that knowledgeable users have a larger impact.
+   * Verify that grading is easily accessible from the original post.
+   * Verify that users can see the grade that a certain post has received.
+   * Verify that the users can undo their grading to a post.
 
 * As a typical user, I want to be able to react to posts with a list of emotions (e.g. Happy, Sad, Excited, Angry, Anxious) so that I can express how I feel with regard to a post within a topic.
-   * I should be able to find the reaction buttons close to the original post.
-   * I should be able to see how others reacted to the same post.
-   * I should be able to undo my reaction to the post.
+   * Verify that the the reaction buttons are close to the original post.
+   * Verify that users can see how others reacted to the same post.
+   * Verify that the users can undo their reaction to a post.
 
-* As a typical user, I want to be able to change my grade or emotion for a post at anytime so that I can reflect any changes in information or opinion on a topic.
-   * I should be able to modify my grade using an "edit grade" button.
-   * I should be able to modify my emotion by selecting a different emotion from the standard list
-
-* As a happy person, I want to like an entry when I liked it so that I can motivate the writer of that entry to writing such beautiful entries. 
+* As a typical user, I want to able tag users to a topic so that they are asked to contribute to the topic.
+   * Verify that the users can their notification settings.
+   * Verify that the users can prevent themselves from being tagged.
+   * Verify that the users are able to tag multiple people to ask for their contribution.
 
 ##Searching
 * As a typical user, I should be able to search for a keyword and get some related content as a result so that I would not lose the track of some related topics.
