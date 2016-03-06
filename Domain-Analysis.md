@@ -54,6 +54,11 @@ Now that, we briefly described Wikipedia, we can point out the similarities and 
    * In wikipedia, there is no visible discussion platform for asking/answering question under the articles.
    * In wikipedia, there doesn't exist a property of showing emotional reactions to a post.
 
+###Why Our Project?###
+
+The platform that our project offers is more interactive than Wikipedia. People will get more social and have the chance to access the contents of other social media platforms. The reliability of a content may be greater than of Wikipedia because people will have the chance to grade a post and check the reliability of the user who has posted it in her profile. 
+
+
 ##EKŞİ SÖZLÜK##
 
 It is a website that contains anything coming from users. The website has ‘authors’. Authors can post anything to an existing topic or create a new topic. Thanks to this website, anyone can reach information about what he/she is looking for. Readers of the entries can declare their opinions by ‘şukela’ and ‘çok kötü’ buttons. Users also can see the authors’ profiles. Profiles contain contributed topics, favorites , etc. 
@@ -91,7 +96,3 @@ It is a programming-based website to asking a question or answering one. Users c
 
    * Our project is not just focused on programming
    * You do not have to ask a question about a topic in our project. Typing anything about a topic is possible in  our project.
-
-###Why Our Project?###
-
-The platform that our project offers is more interactive than Wikipedia. People will get more social and have the chance to access the contents of other social media platforms. The reliability of a content may be greater than of Wikipedia because people will have the chance to grade a post and check the reliability of the user who has posted it in her profile. 
