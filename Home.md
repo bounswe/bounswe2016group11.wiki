@@ -24,6 +24,14 @@ This application will have an android based web client as well as web client. An
 
 Semantic tags will be used to facilitate semantic search and recommendations.
 
+Web annotation model (https://www.w3.org/TR/annotation-model/) must to be used for annotation for tagging.
+
+
+The application must have a web and mobile client (android).
+
+
+Localization must be handled for alternative languages.
+
 
 ## Group Meetings ##
 1. [Meeting 1 - 12.02.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
