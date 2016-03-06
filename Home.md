@@ -4,6 +4,7 @@ This is a 352/451 course project for semesters 15/16-2 and 16/17-1 at CMPE@BOUN.
 ## Project Description ##
 ## Group Meetings ##
 1. [Meeting 1 - 12.02.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
+2. [Meeting 2 - 04.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-2)
 
 ## Group members ##
 * [Büşra Öziş](Büşra Öziş)
