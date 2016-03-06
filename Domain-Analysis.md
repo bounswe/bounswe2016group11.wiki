@@ -44,6 +44,8 @@ Now that, we briefly described Wikipedia, we can point out the similarities and 
    * The ease of search
    * Variability of topics
    * Recommendation of topics (i.e."see also" of Wikipedia)
+
+
 ###Differences###
 
    * User profile is an important feature in our project whereas in wikipedia users don't have to provide their identities, there does't exist a property of reaching a user's profile and social interaction properties between users.
