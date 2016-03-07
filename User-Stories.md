@@ -64,6 +64,8 @@
 
 * As a careful person, I want to be able to restrict who can see my location so that I do not share this information indiscriminately.
 
+* As an administrator, I want to be able to merge topics that are too close to each other contentwise so that a more unified discussion can ensue.
+
 ##User
 * As a user, I want to be able to see related topics and posts in a suggested area of the home page so that I will not spend extra effort to find and search what is going on around my interest areas.
    * Verify that topics and posts are relevant
