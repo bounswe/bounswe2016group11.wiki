@@ -42,7 +42,7 @@
 
 * As a typical user I want to able to see a topic's original poster and top contributors so that I know who the main actors in the discussion are.
 
-##Trending and Recommended Topics
+##Recommendations
 * As a typical user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
    * Verify that recommendations can be made to specific people or be broadcast from the user page.
    * Verify that users can see the number of times a post is recommended.
@@ -59,7 +59,6 @@
    * Verify that the users are able to turn off the spontaneous recommendation feature.
 
 * As an administrator, I want to be able to access to history information such as past popular topics, the total number of users, and top searches conducted so that I can decide for the future of the web site in a more informed fashion.
-
 
 ##Grading and Emotional Reactions
 
@@ -99,7 +98,7 @@
    * Verify that the user is able to get auto-completed results for locations.
    * Verify that the user is able to see the top X topics in the location I choose.
 
-##User
+##User Functionalities
 * As a typical user, I want to be able to see related topics and posts in a suggested area of the home page so that I will not spend extra effort to find and search what is going on around my interest areas.
    * Verify that topics and posts are relevant
    * Verify that topics use location as criteria for relevance
