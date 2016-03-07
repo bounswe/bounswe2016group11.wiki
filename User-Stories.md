@@ -35,6 +35,11 @@
    * Verify that the user is able to accept or reject edits that other people suggest.
    * Verify that the user is able to see the name/reputation of the person suggesting edits.
 
+* As an administrator, I want to be able to merge topics that are too close to each other so that a more unified discussion can ensue.
+   * Verify that the administrator can merge two or more topics.
+   * Verify that the pages that have been merged contain a warning notifying the users of the merging.
+   * Verify that the discussions in the pages are also merged chronologically.
+
 * As a typical user I want to able to see a topic's original poster and top contributors so that I know who the main actors in the discussion are.
 
 ##Location
@@ -62,9 +67,7 @@
 
 * As a typical user, I want the mobile application to be able to automatically use the GPS service to detect my location so that I do not have to make this arrangement manually.
 
-* As a careful person, I want to be able to restrict who can see my location so that I do not share this information indiscriminately.
-
-* As an administrator, I want to be able to merge topics that are too close to each other contentwise so that a more unified discussion can ensue.
+* As a careful user, I want to be able to restrict who can see my location so that I do not share this information indiscriminately.
 
 ##User
 * As a user, I want to be able to see related topics and posts in a suggested area of the home page so that I will not spend extra effort to find and search what is going on around my interest areas.
@@ -101,6 +104,8 @@
    * Verify that the posts link to the actual discussion / topic page.
    * Verify that the user can curate the shown posts
    * Verify that the user can turn this feature on/off
+
+* As an administrator, I want to be notified if a post or posts of a user get highly negative ratings, so that it helps me to detect posts and users that introduce spam.
 
 ##Grading and Emotional Reactions
 
@@ -152,7 +157,9 @@
    * Verify that the users can change the time resolution of the recommended content (hourly, daily, weekly etc.)
 
 * As a typical user, given my history and preferences, I want to receive recommendations about other topics and users who I can be interested in following so that I can benefit from following them.
-   * Verify that the user can see recommendations spontaneously after each login.
+   * Verify that the users can see recommendations spontaneously after each login.
    * Verify that the users should be able to ask for more recommendations at any time.
    * Verify that the users are able to turn off the spontaneous recommendation feature.
+
+* As an administrator, I want to be able to access to history information such as past popular topics, the total number of users, and top searches conducted so that I can decide for the future of the web site in a more informed fashion.
 
