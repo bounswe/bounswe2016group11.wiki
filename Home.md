@@ -47,11 +47,8 @@ Localization must be handled for alternative languages.
 **Assignment 2: Themes/features, Personas, User Stories, Domain Analysis** 
 
 [Themes](https://github.com/bounswe/bounswe2016group11/wiki/Themes)
-
-[User Stories with Acceptance Criteria](https://github.com/bounswe/bounswe2016group11/wiki/User-stories) 
-
+[User Stories](https://github.com/bounswe/bounswe2016group11/wiki/User-stories) 
 [Personas](https://github.com/bounswe/bounswe2016group11/wiki/Personas)
-
 [Domain Analysis](https://github.com/bounswe/bounswe2016group11/wiki/Domain-Analysis)
 
 
