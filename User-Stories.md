@@ -70,7 +70,7 @@
 * As a careful user, I want to be able to restrict who can see my location so that I do not share this information indiscriminately.
 
 ##User
-* As a user, I want to be able to see related topics and posts in a suggested area of the home page so that I will not spend extra effort to find and search what is going on around my interest areas.
+* As a typical user, I want to be able to see related topics and posts in a suggested area of the home page so that I will not spend extra effort to find and search what is going on around my interest areas.
    * Verify that topics and posts are relevant
    * Verify that topics use location as criteria for relevance
    * Verify that user can modify preferences for suggested material.
