@@ -31,7 +31,7 @@ As an 11th grade high school girl, Çağla has lots of favorite artists and sing
 ##A columnist: Selin Batı
 <img src="http://oi64.tinypic.com/iwr9uf.jpg" height=250 />
 
-In her late 30's, she writes a column for an online newspaper four times a week and for a magazine twice a month. She wants to be aware of the hottest discussion topics within her district and her country, and she wants to be able to see different people's perspectives regarding these topics, and how they react to the news regarding these. She also wants to see the most frequently asked and hotly debated aspects of these issues, so that she can carry these to her writing and contribute to the discussion. (Image source: http://www.wikihow.com/Become-a-TV-Reporter-or-News-Anchor#/Image:Become-a-TV-Reporter-or-News-Anchor-Step-2-Version-2.jpg)
+In her late 30's, she writes a column for an online newspaper four times a week and for a magazine twice a month. She wants to be aware of the hottest discussion topics within her district and her country, and she wants to be able to see different people's perspectives regarding these topics, and how they react to the news regarding these. She also wants to see the most frequently asked and hotly debated aspects of these issues, so that she can carry these to her writing and contribute to the discussion.
 
 ##An Accountant: Burakcan Yilmaz
 <img src="http://www.how-to-draw-funny-cartoons.com/image-files/cartoon-man-008.jpg" height=250 />
