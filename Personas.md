@@ -6,7 +6,7 @@
 ##A Teenage Boy: Müezzincan
 ![Müezzincan](https://github.com/bounswe/bounswe2016group11/blob/master/photos/metalci.jpg)
 
-He is 15 years old, studying at high school. He is totally a game-addict. He also loves football and death metal. In order to be the most popular kid in school, he should know all trends in gaming and sports. In addition, he will follow lots of girls; ask, answer and rate their posts. He also wants to know the points of view of his friends on a topic because they are so important for him.
+He is 15 years old, studying at high school. He is a total game-addict. He also loves football and death metal. In order to be the most popular kid in school, he should know all trends in gaming and sports. In addition, he will follow lots of girls; ask, answer and rate their posts. He also wants to know the points of view of his friends on a topic because they are so important for him.
 
 ##An activist: Özgür Gezmiş
 <img src="https://secure.static.tumblr.com/22cac3d858922d1f2418b494024cbf88/kxgmrm8/t2nnye2h5/tumblr_static_filename_640_v2.jpg" height=250 />
@@ -36,7 +36,7 @@ In her late 30's, she writes a column for an online newspaper four times a week 
 ##An Accountant: Burakcan Yilmaz
 <img src="http://www.how-to-draw-funny-cartoons.com/image-files/cartoon-man-008.jpg" height=250 />
 
-He is 43 years old, an accountant. He is married and have 3 sons. He lives in Atakoy with his family. He uses metrobus everyday in order to reach his job to Mecidiyekoy. He likes to talk political issues about his country. He wants to see news and tweets about his country when the time spent at metrobus. He also wants to share his own ideas and respond to whom have disrespectful thoughts about politicians.
+He is 43 years old, an accountant. He is married and have 3 sons. He lives in Atakoy with his family. He uses metrobus everyday in order to reach his job to Mecidiyekoy. He likes to talk political issues about his country. He wants to see news and tweets about his country when the time spent at metrobus, using his smartphone. He also wants to share his own ideas and respond to whom have disrespectful thoughts about politicians.
 
 ##A Jobless Man: Muhittin Caliskan
 <img src="https://i.ytimg.com/vi/bImy8hhC_8I/maxresdefault.jpg" height=250 />
