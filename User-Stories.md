@@ -42,32 +42,62 @@
 
 * As a typical user I want to able to see a topic's original poster and top contributors so that I know who the main actors in the discussion are.
 
-##Location
-* As a typical user, when I am creating a topic or contributing to a topic, I want to be able to share my location so that other users will be notified of from where I am posting.
-   * Verify that the user can specify the location via a map or textually.
-   * Verify that the user can choose not to specify a location.
-   * Verify that the user can use their current location automatically.
+##Trending and Recommended Topics
+* As a typical user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
+   * Verify that recommendations can be made to specific people or be broadcast from the user page.
+   * Verify that users can see the number of times a post is recommended.
+   * Verify that the users can share/recommend content via other media such as e-mail or social networks e.g. Twitter, Facebook, Google+.
 
-* As a typical user, I want to see the location of a topic or post so that I know the particular locations that are relevant to the post.
-   * Verify that the user is able to see the location on a map.
-   * Verify that users who post without a location have some placeholder.
-   * Verify that the location information is easily accessible from the topic or the post itself.
+* As a typical user, I want to be able to see trending topics and posts according to their popularity, so that I will not miss anything popular.
+   * Verify that the users can see trending topics on their homepage or on a separate section called trending topics.
+   * Verify that the users can see trending topics based on location.
+   * Verify that the users can change the time resolution of the recommended content (hourly, daily, weekly etc.)
 
-* As a frequently mobile user, I want to be able to use the platform from any location using a smartphone as well as a computer so that I can observe and make contributions on the road.
-   * Verify that the user can use an application to access the platform.
-   * Verify that the user can login using the mobile app.
-   * Verify that the application works with mobile data.
+* As a typical user, given my history and preferences, I want to receive recommendations about other topics and users who I can be interested in following so that I can benefit from following them.
+   * Verify that the users can see recommendations spontaneously after each login.
+   * Verify that the users should be able to ask for more recommendations at any time.
+   * Verify that the users are able to turn off the spontaneous recommendation feature.
 
-* As a non-English speaking user, I want to be able to use the platform in my native language as well so that I can make more meaningful contributions.
-   * Verify that the user can switch between languages.
-   * Verify that the user can specify a default language.
-   * Verify that the user get recommended language for the platform based on their location.
+* As an administrator, I want to be able to access to history information such as past popular topics, the total number of users, and top searches conducted so that I can decide for the future of the web site in a more informed fashion.
 
-* As a typical user, I want to be able to click to the location so that I can see other topics, questions, answers and related to that particular location.
 
-* As a typical user, I want the mobile application to be able to automatically use the GPS service to detect my location so that I do not have to make this arrangement manually.
+##Grading and Emotional Reactions
 
-* As a careful user, I want to be able to restrict who can see my location so that I do not share this information indiscriminately.
+* As a user, I want to be able to grade the accuracy of a post and my record of accuracy should have a weighted impact on how influential my grade is so that knowledgeable users have a larger impact.
+   * Verify that grading is easily accessible from the original post.
+   * Verify that users can see the grade that a certain post has received.
+   * Verify that the users can undo their grading to a post.
+
+* As a typical user, I want to be able to react to posts with a list of emotions (e.g. Happy, Sad, Excited, Angry, Anxious) so that I can express how I feel with regard to a post within a topic.
+   * Verify that the the reaction buttons are close to the original post.
+   * Verify that users can see how others reacted to the same post.
+   * Verify that the users can undo their reaction to a post.
+
+* As a typical user, I want to able tag users to a topic so that they are asked to contribute to the topic.
+   * Verify that the users can their notification settings.
+   * Verify that the users can prevent themselves from being tagged.
+   * Verify that the users are able to tag multiple people to ask for their contribution.
+
+* As a typical user, I want to be able to report entries that have inappropriate content so that the administrators can take appropriate action as needed.
+
+* As a typical user, I want to be able to deactivate and/or delete my account and all my previous contributions so that I can stop being a user when I want to stop using the platform.
+
+##Searching
+* As a typical user, I should be able to search for a keyword and get related content as a result so that I can find topics of my choosing.
+   * Verify that topics are chosen via semantic searching using tags and topic names
+   * Verify that users can modify searching preferences
+   * Verify that users can use multiple search criteria (time of creation, popularity, location, etc.)
+   * Verify that users can narrow their search for posts instead of topics.
+
+* As a typical user, I want to be able to search for a user so that I can see their profile and contributions.
+   * Verify that users can hide themselves from searches
+   * Verify that users can use multiple search criteria (location, contribution similarity, etc.)
+   * Verify that users can input characters from non-English languages
+
+* As a typical user, I want to be able to search for topics by location so I can learn about topics popular in a certain location.
+   * Verify that the user can change the distance resolution for "location": city -> district -> country -> continent - > world
+   * Verify that the user is able to get auto-completed results for locations.
+   * Verify that the user is able to see the top X topics in the location I choose.
 
 ##User
 * As a typical user, I want to be able to see related topics and posts in a suggested area of the home page so that I will not spend extra effort to find and search what is going on around my interest areas.
@@ -114,58 +144,29 @@
 
 * As an administrator, I want to be able to introduce other administrators with varying privileges so that we can share the workload.
 
-##Grading and Emotional Reactions
+##Location
+* As a typical user, when I am creating a topic or contributing to a topic, I want to be able to share my location so that other users will be notified of from where I am posting.
+   * Verify that the user can specify the location via a map or textually.
+   * Verify that the user can choose not to specify a location.
+   * Verify that the user can use their current location automatically.
 
-* As a user, I want to be able to grade the accuracy of a post and my record of accuracy should have a weighted impact on how influential my grade is so that knowledgeable users have a larger impact.
-   * Verify that grading is easily accessible from the original post.
-   * Verify that users can see the grade that a certain post has received.
-   * Verify that the users can undo their grading to a post.
+* As a typical user, I want to see the location of a topic or post so that I know the particular locations that are relevant to the post.
+   * Verify that the user is able to see the location on a map.
+   * Verify that users who post without a location have some placeholder.
+   * Verify that the location information is easily accessible from the topic or the post itself.
 
-* As a typical user, I want to be able to react to posts with a list of emotions (e.g. Happy, Sad, Excited, Angry, Anxious) so that I can express how I feel with regard to a post within a topic.
-   * Verify that the the reaction buttons are close to the original post.
-   * Verify that users can see how others reacted to the same post.
-   * Verify that the users can undo their reaction to a post.
+* As a frequently mobile user, I want to be able to use the platform from any location using a smartphone as well as a computer so that I can observe and make contributions on the road.
+   * Verify that the user can use an application to access the platform.
+   * Verify that the user can login using the mobile app.
+   * Verify that the application works with mobile data.
 
-* As a typical user, I want to able tag users to a topic so that they are asked to contribute to the topic.
-   * Verify that the users can their notification settings.
-   * Verify that the users can prevent themselves from being tagged.
-   * Verify that the users are able to tag multiple people to ask for their contribution.
+* As a non-English speaking user, I want to be able to use the platform in my native language as well so that I can make more meaningful contributions.
+   * Verify that the user can switch between languages.
+   * Verify that the user can specify a default language.
+   * Verify that the user get recommended language for the platform based on their location.
 
-* As a typical user, I want to be able to report entries that have inappropriate content so that the administrators can take appropriate action as needed.
+* As a typical user, I want to be able to click to the location so that I can see other topics, questions, answers and related to that particular location.
 
-* As a typical user, I want to be able to deactivate and/or delete my account and all my previous contributions so that I can stop being a user when I want to stop using the platform.
+* As a typical user, I want the mobile application to be able to automatically use the GPS service to detect my location so that I do not have to make this arrangement manually.
 
-##Searching
-* As a typical user, I should be able to search for a keyword and get related content as a result so that I can find topics of my choosing.
-   * Verify that topics are chosen via semantic searching using tags and topic names
-   * Verify that users can modify searching preferences
-   * Verify that users can use multiple search criteria (time of creation, popularity, location, etc.)
-   * Verify that users can narrow their search for posts instead of topics.
-
-* As a typical user, I want to be able to search for a user so that I can see their profile and contributions.
-   * Verify that users can hide themselves from searches
-   * Verify that users can use multiple search criteria (location, contribution similarity, etc.)
-   * Verify that users can input characters from non-English languages
-
-* As a typical user, I want to be able to search for topics by location so I can learn about topics popular in a certain location.
-   * Verify that the user can change the distance resolution for "location": city -> district -> country -> continent - > world
-   * Verify that the user is able to get auto-completed results for locations.
-   * Verify that the user is able to see the top X topics in the location I choose.
-
-##Trending and Recommended Topics
-* As a typical user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
-   * Verify that recommendations can be made to specific people or be broadcast from the user page.
-   * Verify that users can see the number of times a post is recommended.
-   * Verify that the users can share/recommend content via other media such as e-mail or social networks e.g. Twitter, Facebook, Google+.
-
-* As a typical user, I want to be able to see trending topics and posts according to their popularity, so that I will not miss anything popular.
-   * Verify that the users can see trending topics on their homepage or on a separate section called trending topics.
-   * Verify that the users can see trending topics based on location.
-   * Verify that the users can change the time resolution of the recommended content (hourly, daily, weekly etc.)
-
-* As a typical user, given my history and preferences, I want to receive recommendations about other topics and users who I can be interested in following so that I can benefit from following them.
-   * Verify that the users can see recommendations spontaneously after each login.
-   * Verify that the users should be able to ask for more recommendations at any time.
-   * Verify that the users are able to turn off the spontaneous recommendation feature.
-
-* As an administrator, I want to be able to access to history information such as past popular topics, the total number of users, and top searches conducted so that I can decide for the future of the web site in a more informed fashion.
+* As a careful user, I want to be able to restrict who can see my location so that I do not share this information indiscriminately.
