@@ -20,6 +20,11 @@
    * Verify that every user is able to see the contents of those resources, readable on the page.
    * Verify that the user is able to see supported media types.
 
+* As an administrator, I want to be able to merge topics that are too close to each other so that a more unified discussion can ensue.
+   * Verify that the administrator can merge two or more topics.
+   * Verify that the pages that have been merged contain a warning notifying the users of the merging.
+   * Verify that the discussions in the pages are also merged chronologically.
+
 * As a typical user, I want to be able to specify relationships between two or more topics so that other users looking at these topics become informed about the other topics as well.
    * Verify that the user is able to click somewhere on the current page to specify another topic or topics that are related to the current one.
    * Verify that the user is able to see the past relationships they specified in their user history.
@@ -34,11 +39,6 @@
    * Verify that the user is able to highlight and comment sections that need editing.
    * Verify that the user is able to accept or reject edits that other people suggest.
    * Verify that the user is able to see the name/reputation of the person suggesting edits.
-
-* As an administrator, I want to be able to merge topics that are too close to each other so that a more unified discussion can ensue.
-   * Verify that the administrator can merge two or more topics.
-   * Verify that the pages that have been merged contain a warning notifying the users of the merging.
-   * Verify that the discussions in the pages are also merged chronologically.
 
 * As a typical user I want to able to see a topic's original poster and top contributors so that I know who the main actors in the discussion are.
 
@@ -84,7 +84,7 @@
    * Verify that users can delete past entries.
    * Verify that rating correctly incorporates all contributions.
 
-* As a site administrator, I want to be able to ban users who contribute meaningless content to topics or spam topics.
+* As an administrator, I want to be able to ban users who contribute meaningless content to topics or spam topics.
    * Verify that all users can be banned/suspended
    * Verify that users can be banned via IP and/or username
    * Verify that IP's can be banned/suspended
@@ -94,6 +94,11 @@
    * Verify that user have a "remove post" button close to the post.
    * Verify that user is asked to confirm that he/she would like to delete the post.
    * Verify that users can only delete their own posts
+
+* As a user worried about transparency, I want to be able to see who the current site administrator and contact them, so that I can have direct communication with the site administration if I have a problem.
+   * Verify that the list of administrators are easily accessible
+   * Verify that the list of administrators are up-to-date.
+   * Verify that the contact information for the administrators are provided.
 
 * As a typical user, I want to see a grades of a user so that I can decide whether I should trust his/her entries or not
    * Verify that the grade is shown at the top of the user profile
@@ -106,6 +111,8 @@
    * Verify that the user can turn this feature on/off
 
 * As an administrator, I want to be notified if a post or posts of a user get highly negative ratings, so that it helps me to detect posts and users that introduce spam.
+
+* As an administrator, I want to be able to introduce other administrators with varying privileges so that we can share the workload.
 
 ##Grading and Emotional Reactions
 
