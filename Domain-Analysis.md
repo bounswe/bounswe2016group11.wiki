@@ -44,7 +44,7 @@ It is a programming-based website to asking a question or answering one. Users c
    * You do not have to ask a question about a topic in our project. Typing anything about a topic is possible in  our project.
 
 ##Newsvine##
-Newsvine is a community based news media, and also people could release their own articles whose subject is decided by themselves, and they could share links with newsvine button. Users are able to create their own "Nations" and to join an existing one.
+Newsvine is a community based news media, and also people could release their own articles whose subject is decided by themselves, and they could share links with Newsvine button. Users are able to create their own "Nations" and to join an existing one. Users can provide comments under the news shared by other users and themselves, where discussions can ensue. Users can also tag their posts, and using the tag functionality, they can limit the type of news they want to see. 
 
 ###Similarities:###
 
@@ -59,7 +59,7 @@ Newsvine is a community based news media, and also people could release their ow
 
 ###Why our project:###
 
-Although Newsvine users can bring in news from other sources, and can engage in discussions among them, our web site is more topic and discussion driven. That is, a user can decide to start a discussion under a topic, with people posing and answering questions, reacting to each others' posts, as well as bringing in not only news but also tweets and blog posts. So, Newsvine provides only a subset of the functionalities our web site provides, and servers more like a crowdsourced news source rather than a multidimensional discussion platform that our site is going to be.
+Although Newsvine users can bring in news from other sources, and can engage in discussions among them, our web site is more topic and discussion driven. That is, a user can decide to start a discussion under a topic, with people posing and answering questions, reacting to each others' posts, as well as bringing in not only news but also tweets and blog posts. So, Newsvine provides only a subset of the functionalities our web site provides, and servers more like a crowdsourced news source rather than a multidimensional sharing and discussion platform that our site is going to be.
 
 ##Quora##
 As one might suspect from its name, it is centered around the Question & Answer concept. People asks questions and some others answer them, also users could suggest some edits to answers and, questions, too. People could rate the answers and questions (i.e upvoting and downvoting). With many aspects of it, Quora is the most similar site to ours.
