@@ -94,6 +94,10 @@ Twitter is a social networking service that enables users to send and read 140-c
    * Main purpose of Twitter is more like providing communication among users rather than collaborative filtering of information.
    * Grading a post for reliability
 
+###Why Our Project?###
+
+Our platform provides more reliable and detailed information about topics. Various resources about these topics are accessable with greater ease. "Grading a post" is another property for information to be more reliable. Moreover, our project provides the same interactivity as Twitter. 
+
 ##Wikipedia##
 
 Wikipedia is a free-content, collaborative internet medium which seeks to create a summary of all human knowledge in the form of online encyclopedia. Those who can access and have permission to change can edit most of its articles. Thanks to its variability of knowledge, it is the most popular medium that is referenced highly by Internet users. It is estimated that 38 million articles exist in over 250 languages. 
