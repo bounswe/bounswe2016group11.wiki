@@ -4,45 +4,6 @@ In this project, we will create a website and an Android application that users 
 
 # SIMILAR APPLICATIONS #
 
-##Wikipedia##
-
-Wikipedia is a free-content, collaborative internet medium which seeks to create a summary of all human knowledge in the form of online encyclopedia. Those who can access and have permission to change can edit most of its articles. Thanks to its variability of knowledge, it is the most popular medium that is referenced highly by Internet users. It is estimated that 38 million articles exist in over 250 languages. 
-
-
-It started almost entirely open. Anyone could create articles and even a person with no Wikipedia account could edit these. But then to decrease inaccuracies in the content, only registered users became authorized to do these. Thus contents became more protected so that vandalism would not occur.
-
-
-One interesting property of Wikipedia is that contributors does not have to provide identification. Concerns have been raised regarding the lack of accountability that results from users' anonymity.
-
-
-Each user and article is associated with a "Talk" page that provides primary communication channel for editors to discuss, coordinate and debate. In the page of articles, besides the written information, audio and images can be served as media.
-
-Now that, we briefly described Wikipedia, we can point out the similarities and differences of our project to it.
-
-###Similarities###
-
-   * The property of constructing content/filtering information collaboratively   
-   * The property of supporting resources
-   * The ease of typing relationships between related topics
-   * The existence of discussion platforms 
-   * The ease of search
-   * Variability of topics
-   * Recommendation of topics (i.e."see also" of Wikipedia)
-
-
-###Differences###
-
-   * User profile is an important feature in our project whereas in wikipedia users don't have to provide their identities, there does't exist a property of reaching a user's profile and social interaction properties between users.
-   * Location is also one of our main themes whereas it is not provided by wikipedia.
-   * In our project, people will be able to access other internet media whereas in wikipedia, it is only its content that matters.
-   * In wikipedia, there is no visible discussion platform for asking/answering question under the articles.
-   * In wikipedia, there doesn't exist a property of showing emotional reactions to a post.
-
-###Why Our Project?###
-
-The platform that our project offers is more interactive than Wikipedia. People will get more social and have the chance to access the contents of other social media platforms. The reliability of a content may be greater than of Wikipedia because people will have the chance to grade a post and check the reliability of the user who has posted it in her profile. 
-
-
 ##EKŞİ SÖZLÜK##
 
 It is a website that contains anything coming from users. The website has ‘authors’. Authors can post anything to an existing topic or create a new topic. Thanks to this website, anyone can reach information about what he/she is looking for. Readers of the entries can declare their opinions by ‘şukela’ and ‘çok kötü’ buttons. Users also can see the authors’ profiles. Profiles contain contributed topics, favorites , etc. 
@@ -132,5 +93,45 @@ Twitter is a social networking service that enables users to send and read 140-c
    * The length of the posts
    * Main purpose of Twitter is more like providing communication among users rather than collaborative filtering of information.
    * Grading a post for reliability
+
+##Wikipedia##
+
+Wikipedia is a free-content, collaborative internet medium which seeks to create a summary of all human knowledge in the form of online encyclopedia. Those who can access and have permission to change can edit most of its articles. Thanks to its variability of knowledge, it is the most popular medium that is referenced highly by Internet users. It is estimated that 38 million articles exist in over 250 languages. 
+
+
+It started almost entirely open. Anyone could create articles and even a person with no Wikipedia account could edit these. But then to decrease inaccuracies in the content, only registered users became authorized to do these. Thus contents became more protected so that vandalism would not occur.
+
+
+One interesting property of Wikipedia is that contributors does not have to provide identification. Concerns have been raised regarding the lack of accountability that results from users' anonymity.
+
+
+Each user and article is associated with a "Talk" page that provides primary communication channel for editors to discuss, coordinate and debate. In the page of articles, besides the written information, audio and images can be served as media.
+
+Now that, we briefly described Wikipedia, we can point out the similarities and differences of our project to it.
+
+###Similarities###
+
+   * The property of constructing content/filtering information collaboratively   
+   * The property of supporting resources
+   * The ease of typing relationships between related topics
+   * The existence of discussion platforms 
+   * The ease of search
+   * Variability of topics
+   * Recommendation of topics (i.e."see also" of Wikipedia)
+
+
+###Differences###
+
+   * User profile is an important feature in our project whereas in wikipedia users don't have to provide their identities, there does't exist a property of reaching a user's profile and social interaction properties between users.
+   * Location is also one of our main themes whereas it is not provided by wikipedia.
+   * In our project, people will be able to access other internet media whereas in wikipedia, it is only its content that matters.
+   * In wikipedia, there is no visible discussion platform for asking/answering question under the articles.
+   * In wikipedia, there doesn't exist a property of showing emotional reactions to a post.
+
+###Why Our Project?###
+
+The platform that our project offers is more interactive than Wikipedia. People will get more social and have the chance to access the contents of other social media platforms. The reliability of a content may be greater than of Wikipedia because people will have the chance to grade a post and check the reliability of the user who has posted it in her profile. 
+
+
 
         
