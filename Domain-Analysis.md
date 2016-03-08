@@ -59,7 +59,8 @@ It is a website that contains anything coming from users. The website has ‘aut
 
 ###Differences###
 
-   * Actually our project does not have any sharp difference from Ekşi Sözlük.
+   * Users can only share links in Ekşi Sözlük but in our project you can put the shared things(tweet, entry, etc.) visually.
+   * Users can comment on a post in our project but Ekşi Sözlük users do not have this option. They can just post in order.
 
 ##STACK OVERFLOW##
 
