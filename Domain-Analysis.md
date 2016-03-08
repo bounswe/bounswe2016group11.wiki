@@ -48,7 +48,7 @@ It is a programming-based website to asking a question or answering one. Users c
 
 ###Why our project:###
 
-While Stack Overflow provides a lively interaction atmosphere for Q & A and discussion, the extent of our project is larger, with possible interchange not being limited to Q & A, with topics being able to fed with all types of content (news, tweets, blogs), as well as questions and answers. Moreover, active use of location information and possibility of a variety of reactions is also an advantage of our application.
+While Stack Overflow provides a lively interaction atmosphere for Q & A and discussion, the extent of our project is larger, with possible interchange not being limited to Q & A, with topics being able to fed with all types of content (news, tweets, blogs), as well as questions and answers. Moreover, active use of location information and possibility of a variety of reactions is also an advantage of our application. In addition, our project is not focused on a particular area, so it may include topics from different disciplines. 
 
 ##Newsvine##
 Newsvine is a community based news media, and also people could release their own articles whose subject is decided by themselves, and they could share links with Newsvine button. Users are able to create their own "Nations" and to join an existing one. Users can provide comments under the news shared by other users and themselves, where discussions can ensue. Users can also tag their posts, and using the tag functionality, they can limit the type of news they want to see. 
@@ -83,6 +83,10 @@ As one might suspect from its name, it is centered around the Question & Answer 
    * Location is one of the key parts of our site, for some locality and reliability purposes.
    * Suggesting is not limited to the purposing edits, users could suggest new topics, entries to the users itself, too.
    * We are not centered around Q&A concept, the project consists of it also, but users could share some links,tweets, articles, too, without waiting for some answer.
+
+###Why our project:###
+
+Although Quora is one of the important players in crowdsourcing, we believe that our platform will provide a better user experience with its different search techniques, recommendations and location services. Discussing on a topic is the common function of both Quora and our platform, but the lack of customization in Quora is an disadvantage in respect of the quality of time spent in the system.
 
 ##Twitter##
 
