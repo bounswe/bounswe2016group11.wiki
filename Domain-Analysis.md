@@ -1,3 +1,8 @@
+# GENERAL KNOWLEDGE #
+
+In this project, we will create a website and an Android application that users can share what they see, what they think. Generally, the project does make users feel comfortable to post anything in a topic. We will provide everyone to search what they want to know in our application. Other users’ thoughts in a topic, for example, a users’ travel notes about a place may be informative for one planning to visit that place. There are several applications in this field basically to share opinions but our application differs from the existing applications in some special points.
+
+# SIMILAR APPLICATIONS #
 
 ##Wikipedia##
 
