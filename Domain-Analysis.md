@@ -20,13 +20,17 @@ It is a website that contains anything coming from users. The website has ‘aut
 
 ###Differences###
 
-   * Users can only share links in Ekşi Sözlük but in our project you can put the shared things(tweet, entry, etc.) visually.
+   * Users can only share links in Ekşi Sözlük but in our project you can put the shared things (tweet, entry, etc.) visually.
    * Users can comment on a post in our project but Ekşi Sözlük users do not have this option. They can just post in order.
+   * Location functionalities are nearly absent in Ekşi Sözlük, whereas it is one of our project's central components.
+
+###Why our project:###
+
+Our project provides a much more integrated and multidimensional content filtering service. Whereas in our application, the users will be able to share news, tweets, blog posts, and discussions regarding these as well as asking and answering questions. Moreover, the location functionality of our application - which is a central feature - is absent in Ekşi Sözlük. 
 
 ##Stack Overflow#
 
 It is a programming-based website to asking a question or answering one. Users can reach almost everything about programming. Asking and answering questions, tagging, adding comment, rating questions and answers and seeing profiles of users are available in the website. Before asking a question, the website suggests you that looking for existing questions and answers may help you quickly without asking the same question again.
-
 
 ###Similarities###
 
@@ -37,11 +41,14 @@ It is a programming-based website to asking a question or answering one. Users c
    * Trending topics
    * Adding a new topic or contributing to an existing one. 
 
-
 ###Differences###
 
    * Our project is not just focused on programming
    * You do not have to ask a question about a topic in our project. Typing anything about a topic is possible in  our project.
+
+###Why our project:###
+
+While Stack Overflow provides a lively interaction atmosphere for Q & A and discussion, the extent of our project is larger, with possible interchange not being limited to Q & A, with topics being able to fed with all types of content (news, tweets, blogs), as well as questions and answers. Moreover, active use of location information and possibility of a variety of reactions is also an advantage of our application.
 
 ##Newsvine##
 Newsvine is a community based news media, and also people could release their own articles whose subject is decided by themselves, and they could share links with Newsvine button. Users are able to create their own "Nations" and to join an existing one. Users can provide comments under the news shared by other users and themselves, where discussions can ensue. Users can also tag their posts, and using the tag functionality, they can limit the type of news they want to see. 
