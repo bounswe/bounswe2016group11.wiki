@@ -96,7 +96,7 @@ Twitter is a social networking service that enables users to send and read 140-c
 
 ###Why Our Project?###
 
-Our platform provides more reliable and detailed information about topics. Various resources about these topics are accessable with greater ease. "Grading a post" is another property for information to be more reliable. Moreover, our project provides the same interactivity as Twitter. 
+Our platform provides more reliable and detailed information about topics. Various resources about these topics are accessable with greater ease. "Grading a post" is another property for information to be more reliable. Besides, our project provides the same interactivity as Twitter. 
 
 ##Wikipedia##
 
