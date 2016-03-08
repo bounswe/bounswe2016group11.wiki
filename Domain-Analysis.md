@@ -4,7 +4,7 @@ In this project, we will create a website and an Android application that users 
 
 # SIMILAR APPLICATIONS #
 
-##EKŞİ SÖZLÜK##
+##Ekşi Sözlük##
 
 It is a website that contains anything coming from users. The website has ‘authors’. Authors can post anything to an existing topic or create a new topic. Thanks to this website, anyone can reach information about what he/she is looking for. Readers of the entries can declare their opinions by ‘şukela’ and ‘çok kötü’ buttons. Users also can see the authors’ profiles. Profiles contain contributed topics, favorites , etc. 
 
@@ -23,7 +23,7 @@ It is a website that contains anything coming from users. The website has ‘aut
    * Users can only share links in Ekşi Sözlük but in our project you can put the shared things(tweet, entry, etc.) visually.
    * Users can comment on a post in our project but Ekşi Sözlük users do not have this option. They can just post in order.
 
-##STACK OVERFLOW##
+##Stack Overflow#
 
 It is a programming-based website to asking a question or answering one. Users can reach almost everything about programming. Asking and answering questions, tagging, adding comment, rating questions and answers and seeing profiles of users are available in the website. Before asking a question, the website suggests you that looking for existing questions and answers may help you quickly without asking the same question again.
 
@@ -43,8 +43,8 @@ It is a programming-based website to asking a question or answering one. Users c
    * Our project is not just focused on programming
    * You do not have to ask a question about a topic in our project. Typing anything about a topic is possible in  our project.
 
-##newsvine.com##
-newsvine is a community based news media, and also people could release their own articles whose subject is decided by themselves, and they could share links with newsvine button. Users are able to create their own "Nations" and to join an existing one.
+##Newsvine##
+Newsvine is a community based news media, and also people could release their own articles whose subject is decided by themselves, and they could share links with newsvine button. Users are able to create their own "Nations" and to join an existing one.
 
 ###Similarities:###
 
@@ -56,6 +56,10 @@ newsvine is a community based news media, and also people could release their ow
 
    * Locations are of special topic in our project, for newsvine it is not that special.
    * Concepts (i.e. keywords for the subjects and posts) are used all the time, to keep track of the related topics.
+
+###Why our project:###
+
+Although Newsvine users can bring in news from other sources, and can engage in discussions among them, our web site is more topic and discussion driven. That is, a user can decide to start a discussion under a topic, with people posing and answering questions, reacting to each others' posts, as well as bringing in not only news but also tweets and blog posts. So, Newsvine provides only a subset of the functionalities our web site provides, and servers more like a crowdsourced news source rather than a multidimensional discussion platform that our site is going to be.
 
 ##Quora##
 As one might suspect from its name, it is centered around the Question & Answer concept. People asks questions and some others answer them, also users could suggest some edits to answers and, questions, too. People could rate the answers and questions (i.e upvoting and downvoting). With many aspects of it, Quora is the most similar site to ours.
