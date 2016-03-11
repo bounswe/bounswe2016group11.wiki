@@ -469,7 +469,7 @@ table.MsoTableGrid
      ID="807176084">
      <td width=700 valign=top style='width:20pt;padding:0in 0in 0in 0in;
      height:.25in'>
-     <p class=MeetingInformation>Date: March 4, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
+     <p class=MeetingInformation>Date: March 11, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
      </td>
     </w:Sdt>
    </tr>
@@ -549,9 +549,9 @@ table.MsoTableGrid
   height:30.85pt'>
   <h3><span style='mso-fareast-font-family:"Times New Roman"'>Note taker: </span></h3><span
   class=SpellE><span style='mso-fareast-font-family:"Times New Roman";
-  font-weight:normal'>B&uuml;&#351;ra</span></span><span
+  font-weight:normal'>&Ouml;zg&uuml;r</span></span><span
 style=style='mso-bookmark:MinuteTopicSection';font-weight:normal;mso-bidi-font-weight:
-normal'> <span class=SpellE>&Ouml;zi&#351;</span></span><span
+normal'> <span class=SpellE>Akyaz&#305;</span></span><span
   style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
   </td>
   <td width="0%" valign=bottom style='width:.06%;padding:0in 0in 0in 0in;
@@ -586,11 +586,11 @@ padding:0in 0in 1.0pt 0in'>
 
 <h4 style='line-height:150%'><a name=MinuteTopicSection></a><a
 name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
-style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: General Overview of the Project “Collaborative Concept Mapping and Discovery”<o:p></o:p></span></span></h4>
+style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: General Overview of the Last Lecture and PS<o:p></o:p></span></span></h4>
 
 <h4 style='line-height:150%'><span style='mso-bookmark:MinuteTopicSection'><a
 name=MinuteDiscussion></a><a name=MinuteActionItems></a><span style='mso-fareast-font-family:
-"Times New Roman"'>Agenda Item 2: Quick Overview of the last lecture of CmpE352 <o:p></o:p></span></span></h4>
+"Times New Roman"'>Agenda Item 2: Discussion of Visualisation of Project <o:p></o:p></span></span></h4>
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
 Item 3: Dividing the Project into themes<o:p></o:p></span></h4>
