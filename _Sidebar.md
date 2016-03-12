@@ -8,6 +8,7 @@ We are aiming to build a crowdsourcing application to create a collaborative fil
 
 * [12.02.16](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
 * [04.03.16](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-2)
+* [12.03.16] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-3)
 
 # Themes, User Stories, Personas, and Domain Analysis
 * [Themes](https://github.com/bounswe/bounswe2016group11/wiki/Themes)
