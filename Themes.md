@@ -1,6 +1,8 @@
 
 * As a typical user, I want to be able to introduce a topic, contribute to an existing one, suggest links between existing topics, and tag topics and posts so that I can share my opinions with other people.
 
+* As a typical user, I want to be able to see shared concepts, people, locations, their groupings and relationships in a visual way in order to understand interrelations easily. 
+
 * As a typical user, I want to be able to see trending and recommended topics so that I can follow what is happening in my city, country etc. and see topics and posts related to them.
 
 * As a typical user, I want to be able to grade and react to posts and people and I can see other people's grades and reactions so that I can determine and see the popular entries and promising writers.
