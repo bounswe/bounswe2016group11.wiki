@@ -55,7 +55,7 @@ Localization must be handled for alternative languages.
 ## Group Meetings ##
 1. [Meeting 1 - 12.02.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
 2. [Meeting 2 - 04.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-2)
-
+3. [Meeting 3 - 11.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-3)
 ## Documentation ##
 [A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)  
 [Video Review: Agile Scrum in Under 10 minutes](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-Agile-Scrum-in-Under-10-minutes)  
