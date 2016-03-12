@@ -593,10 +593,10 @@ name=MinuteDiscussion></a><a name=MinuteActionItems></a><span style='mso-fareast
 "Times New Roman"'>Agenda Item 2: Discussion of Visualisation of Project <o:p></o:p></span></span></h4>
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 3: Dividing the Project into themes<o:p></o:p></span></h4>
+Item 3: Necessity of a new Communication Tool: Slack<o:p></o:p></span></h4>
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 4: Distribution of tasks for Assignment 2<o:p></o:p></span></h4>
+Item 4: Distribution of tasks for Assignment 3<o:p></o:p></span></h4>
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
@@ -625,7 +625,7 @@ Item 4: Distribution of tasks for Assignment 2<o:p></o:p></span></h4>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
   
-  </span></span></span><![endif]>Preparing for each theme at least one user story some of which has acceptance criteria</p>
+  </span></span></span><![endif]>Preparing requirements for "Introduce and Contribute to a Topic"</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
@@ -641,7 +641,7 @@ Item 4: Distribution of tasks for Assignment 2<o:p></o:p></span></h4>
  <tr style='mso-yfti-irow:2;height:.7in'>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  </span></span></span><![endif]>Preparing for each theme a list of personas</p>
+  </span></span></span><![endif]>Preparing requirements for "Searching"</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
@@ -657,7 +657,7 @@ Item 4: Distribution of tasks for Assignment 2<o:p></o:p></span></h4>
   height:.7in'>
 
   </span></span></span><![endif]><span
-  style='mso-spacerun:yes'>&nbsp;</span>A list of similar existing applications and websites suggestion for domain analysis documentation</p>
+  style='mso-spacerun:yes'>&nbsp;</span>Preparing requirements for "Grading and Emotional Reactions"</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
@@ -672,7 +672,7 @@ Item 4: Distribution of tasks for Assignment 2<o:p></o:p></span></h4>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
 
-  </span></span></span><![endif]>Overall review and editing of the themes</p>
+  </span></span></span><![endif]>Preparing requirements for "User functionalities"</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
@@ -691,7 +691,7 @@ Item 4: Distribution of tasks for Assignment 2<o:p></o:p></span></h4>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
   
-  </span></span></span><![endif]>Overall review and editing of the user stories</p>
+  </span></span></span><![endif]>Preparing requirements for "Recommendations"</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
@@ -709,7 +709,7 @@ Item 4: Distribution of tasks for Assignment 2<o:p></o:p></span></h4>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
   
-  </span></span></span><![endif]>Overall review and editing of the personas</p>
+  </span></span></span><![endif]>Preparing requirements for "Visualisation"</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
@@ -725,7 +725,7 @@ Item 4: Distribution of tasks for Assignment 2<o:p></o:p></span></h4>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
   
-  </span></span></span><![endif]>Preparing the domain analysis document</p>
+  </span></span></span><![endif]>Preparing Software Development Project Plan</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
@@ -744,7 +744,7 @@ Item 4: Distribution of tasks for Assignment 2<o:p></o:p></span></h4>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
   
-  </span></span></span><![endif]>Approval of this activity of merging of the separate units</p>
+  </span></span></span><![endif]>Preparing Responsibility Assignment Matrix</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
@@ -760,7 +760,7 @@ Item 4: Distribution of tasks for Assignment 2<o:p></o:p></span></h4>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
   
-  </span></span></span><![endif]>Last submission</p>
+  </span></span></span><![endif]>Communication Plan</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
