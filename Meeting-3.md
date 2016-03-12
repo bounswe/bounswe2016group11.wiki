@@ -629,11 +629,12 @@ Item 4: Distribution of tasks for Assignment 3<o:p></o:p></span></h4>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-   <p class=MsoNormal>All members</p>
+   <p class=MsoNormal>Melih Barsbey</p>
+<p class=MsoNormal>B&uuml;&#351;ra &Ouml;zi&#351;</span></p>
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, March 5, Saturday</p>
+  <p class=MsoNormal>23.59, March 13, Sunday</p>
   </td>
   </td>
  </tr>
@@ -645,11 +646,11 @@ Item 4: Distribution of tasks for Assignment 3<o:p></o:p></span></h4>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>All members</p>
+  <p class=MsoNormal>&Ouml;zg&uuml;r Akyaz&#305;</span></p>
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, March 5, Saturday</p>
+  <p class=MsoNormal>23.59, March 13, Sunday</p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:3;height:.7in'>
@@ -661,11 +662,11 @@ Item 4: Distribution of tasks for Assignment 3<o:p></o:p></span></h4>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>All members</span></p>
+  <p class=MsoNormal>Mustafa <span class=SpellE>Erdo&#287;an</span></p>
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, March 5, Saturday</p>
+  <p class=MsoNormal>23.59, March 13, Sunday</p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:4;height:.7in'>
@@ -676,13 +677,12 @@ Item 4: Distribution of tasks for Assignment 3<o:p></o:p></span></h4>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal><span class=SpellE>Mehmet</span> <span
-  class=SpellE>&Ouml;zdemir</span></p>
+  <p class=MsoNormal><span class=SpellE>Deniz Eren &Ccedil;elik</span></p>
   </td>
 
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, March 6, Sunday</p>
+  <p class=MsoNormal>23.59, March 13, Sunday</p>
   <p class=MsoNormal><o:p>&nbsp;</o:p></p>
   <p class=MsoNormal><o:p>&nbsp;</o:p></p>
   </td>
@@ -695,12 +695,12 @@ Item 4: Distribution of tasks for Assignment 3<o:p></o:p></span></h4>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal></span>Melih</span> <span class=SpellE>Barsbey</p>
-  <p class=MsoNormal><span class=SpellE>Deniz Eren &Ccedil;elik</span></p>
+  <p class=MsoNormal>Mustafa <span class=SpellE>Do&#287;ukan </span><span class=SpellE>Ocak
+</p>
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23:59, March 6, Sunday </p>
+  <p class=MsoNormal>23:59, March 13, Sunday </p>
   <p class=MsoNormal><o:p>&nbsp;</o:p></p>
   </td>
  </tr>
@@ -713,10 +713,12 @@ Item 4: Distribution of tasks for Assignment 3<o:p></o:p></span></h4>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal></span>Mustafa Erdo&#287;an</p>
+  <p class=MsoNormal></span>Mehmet <span class=SpellE>&Ouml;zdemir</span>
+  <p class=MsoNormal>Merve Cerit</span></p>
+</p>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23:59, March 6, Sunday </p>
+  <p class=MsoNormal>23:59, March 13, Sunday </p>
   <p class=MsoNormal><o:p>&nbsp;</o:p></p>
   </td>
  </tr>
@@ -730,12 +732,9 @@ Item 4: Distribution of tasks for Assignment 3<o:p></o:p></span></h4>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
   <p class=MsoNormal>B&uuml;&#351;ra &Ouml;zi&#351;</span></p>
-  <p class=MsoNormal>M. Do&#287;ukan Ocak</span></p>
-  <p class=MsoNormal>&Ouml;zg&uuml;r Akyaz&#305;</span></p>
-  <p class=MsoNormal>Merve Cerit</span></p>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>12.00, March 7, Monday </p>
+  <p class=MsoNormal>23.59, March 14, Monday </p>
   <p class=MsoNormal><o:p>&nbsp;</o:p></p>
   </td>
  </tr>
@@ -748,10 +747,9 @@ Item 4: Distribution of tasks for Assignment 3<o:p></o:p></span></h4>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>All members</span></p>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
+  <p class=MsoNormal>Merve Cerit</span></p>  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, March 7, Monday </p>
+  <p class=MsoNormal>23.59, March 14, Monday </p>
   <p class=MsoNormal><o:p>&nbsp;</o:p></p>
   </td>
  </tr>
@@ -767,7 +765,7 @@ Item 4: Distribution of tasks for Assignment 3<o:p></o:p></span></h4>
   <p class=MsoNormal>All members</span></p>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>18.00, March 8, Tuesday </p>
+  <p class=MsoNormal>18.00, March 15, Tuesday </p>
   <p class=MsoNormal><o:p>&nbsp;</o:p></p>
   </td>
  </tr>
