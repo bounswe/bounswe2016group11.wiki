@@ -22,8 +22,10 @@ We are aiming to build a crowdsourcing application to create a collaborative fil
 * [The Puzzle of Motivation](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-The-Puzzle-of-Motivation)
 * [Toyota Production System 5S Just, Just in Time, Kaisen](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-Toyota-Production-System---5S-Just,-Just-in-Time,-Kaisen)
 
-# Issue System Documentation
+# Documentation
 * [Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)
+* [A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)  
+
 
 # Group members
 
