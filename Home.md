@@ -9,6 +9,10 @@ We are aiming to build a crowdsourcing application to create a collaborative fil
 
 ##Project Assignments##
  
+**Assignment 3: Requirements and Initial Plan **
+
+[Requirements](https://github.com/bounswe/bounswe2016group11/wiki/Requirements)  
+
 **Assignment 2: Themes/features, Personas, User Stories, Domain Analysis** 
 
 [Themes](https://github.com/bounswe/bounswe2016group11/wiki/Themes)  
@@ -16,6 +20,9 @@ We are aiming to build a crowdsourcing application to create a collaborative fil
 [Personas](https://github.com/bounswe/bounswe2016group11/wiki/Personas)  
 [Domain Analysis](https://github.com/bounswe/bounswe2016group11/wiki/Domain-Analysis)  
 
+**Assignment 1: Team and Infrastructure Work** 
+
+[A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)  
 
 ## Group Meetings ##
 1. [Meeting 1 - 12.02.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
@@ -33,7 +40,6 @@ We are aiming to build a crowdsourcing application to create a collaborative fil
 * [Özgür Akyazı](Özgür Akyazı)
 
 ## Documentation ##
-[A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)  
 [Video Review: Agile Scrum in Under 10 minutes](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-Agile-Scrum-in-Under-10-minutes)  
 [Video Review: Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-Five-Dysfunctions-of-a-Team)  
 [Video Review: Toyota Production System 5S Just, Just in Time, Kaisen](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-Toyota-Production-System---5S-Just,-Just-in-Time,-Kaisen)  
