@@ -60,6 +60,14 @@
 
 * As an administrator, I want to be able to access to history information such as past popular topics, the total number of users, and top searches conducted so that I can decide for the future of the web site in a more informed fashion.
 
+##Visualization
+
+* As a typical user, I want to be able to see related concepts in a visual way so that I can gain more information about the concept and I can contribute more in different related ways.
+
+* As a typical user, I want to be able to tag posts to link concepts, topics, people and locations so that I can see them in the linked graph.
+
+* As a typical user, I want to see the concept I focused on as a main concept so that I can see all its related concepts, topics, people and locations at a glance. 
+
 ##Grading and Emotional Reactions
 
 * As a user, I want to be able to grade the accuracy of a post and my record of accuracy should have a weighted impact on how influential my grade is so that knowledgeable users have a larger impact.
