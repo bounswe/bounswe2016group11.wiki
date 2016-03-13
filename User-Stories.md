@@ -42,6 +42,14 @@
 
 * As a typical user I want to able to see a topic's original poster and top contributors so that I know who the main actors in the discussion are.
 
+##Visualization
+
+* As a typical user, I want to be able to see related concepts in a visual way so that I can gain more information about the concept and I can contribute more in different related ways.
+
+* As a typical user, I want to be able to tag posts to link concepts, topics, people and locations so that I can see them in the linked graph.
+
+* As a typical user, I want to see the concept I focused on as a main concept so that I can see all its related concepts, topics, people and locations at a glance. 
+
 ##Recommendations
 * As a typical user, I want to be able to recommend some topics, tweets, or entries to other users so that we can share more and stay up-to-date.
    * Verify that recommendations can be made to specific people or be broadcast from the user page.
@@ -59,14 +67,6 @@
    * Verify that the users are able to turn off the spontaneous recommendation feature.
 
 * As an administrator, I want to be able to access to history information such as past popular topics, the total number of users, and top searches conducted so that I can decide for the future of the web site in a more informed fashion.
-
-##Visualization
-
-* As a typical user, I want to be able to see related concepts in a visual way so that I can gain more information about the concept and I can contribute more in different related ways.
-
-* As a typical user, I want to be able to tag posts to link concepts, topics, people and locations so that I can see them in the linked graph.
-
-* As a typical user, I want to see the concept I focused on as a main concept so that I can see all its related concepts, topics, people and locations at a glance. 
 
 ##Grading and Emotional Reactions
 
