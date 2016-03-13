@@ -22,8 +22,8 @@ We are aiming to build a crowdsourcing application to create a collaborative fil
 
 **Assignment 1: Team and Infrastructure Work** 
 
-[Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)
-[A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)
+[Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)  
+[A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)  
 Also: See our member pages and group meeting minutes below.  
 
 ## Group Meetings ##
