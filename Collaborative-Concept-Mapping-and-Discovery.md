@@ -1,8 +1,5 @@
 This is a 352/451 course project for semesters 15/16-2 and 16/17-1 at CMPE@BOUN.
 
-## Project Name ##
-Collaborative Concept Mapping and Discovery
-
 ## Project Description ##
 
 We are aiming to build a crowdsourcing application to create a collaborative filtering of information/views from the knowledge of the people. Please go to our [project description page](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description) to learn more about our project.
