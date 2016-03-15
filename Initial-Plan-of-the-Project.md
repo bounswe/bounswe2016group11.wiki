@@ -13,3 +13,5 @@ You can see the roles of the team members for each activity easily from the exce
 ![Screenshot](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Screenshot%20(183).png)
 
 # Communication Plan
+
+Our team will be utilizing four main channels of communication: face to face communication, Piazza, Slack, and WhatsApp; all for different purposes. More details are provided below regarding how different media are used for different aims. Moreover, our communication plan involves not specific individuals but rather "roles", that are determined weekly. For example, every week, one person is assigned to organize and upload the meeting memos and notify other team members, but this person changes every week. The table below is created accordingly.
