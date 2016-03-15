@@ -40,13 +40,13 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
 2.1.1.	 While introducing a topic, the user shall be allowed to contribute a content to start the discussion (to see what a “content” may consist of, See requirement 2.2.1).
 
-⋅⋅⋅⋅2.1.2.	If the user tries to introduce a topic that already exists, the user shall be notified and prevented from creating the duplicate topic, and shall be directed to the said topic page.
+----2.1.2.	If the user tries to introduce a topic that already exists, the user shall be notified and prevented from creating the duplicate topic, and shall be directed to the said topic page.
 
 2.2.	Any registered user shall be able to contribute content to a topic. Specific contributions of content to a topic shall be named “posts” and may take the shape of "comments" or "outside content".
 
-⋅⋅⋅⋅2.2.1.	Comments shall be input consisting of a string.
+----2.2.1.	Comments shall be input consisting of a string.
 
-⋅⋅⋅⋅⋅⋅⋅⋅2.2.1.1.	The users shall be able to mark their comments as “questions” (see Requirement 7).
+-------2.2.1.1.	The users shall be able to mark their comments as “questions” (see Requirement 7).
 
 ⋅⋅⋅⋅⋅⋅⋅⋅2.2.1.2.	The users shall be able to search for questions within a topic (for other functionalities regarding 
 searching, see Requirements 2.8 and 2.9).
