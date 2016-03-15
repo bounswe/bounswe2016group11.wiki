@@ -5,3 +5,5 @@ Please see our Project Plan below. It is created by using Project Libre. Please 
 [Project Libre - Plan with the Gantt Chart - Pdf](https://github.com/bounswe/bounswe2016group11/blob/master/Software%20Development%20Project%20Plan.pdf)
 
 ![Screenshot](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Screenshot%20(182).png)
+
+# Responsibility Assignment Matrix
