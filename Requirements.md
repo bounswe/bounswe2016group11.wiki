@@ -38,7 +38,7 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
 2.1.	Any registered user shall be able to introduce topics (topics are the main structures under which the content on the system is organized - see Definitions).
 
-&ensp;&ensp;&ensp;&ensp;2.1.1.	 While introducing a topic, the user shall be allowed to contribute a content to start the discussion (to see what a “content” may consist of, See requirement 2.2.1).
+>2.1.1.	 While introducing a topic, the user shall be allowed to contribute a content to start the discussion (to see what a “content” may consist of, See requirement 2.2.1).
 
 &ensp;&ensp;&ensp;&ensp;2.1.2.	If the user tries to introduce a topic that already exists, the user shall be notified and prevented from creating the duplicate topic, and shall be directed to the said topic page.
 
