@@ -7,3 +7,5 @@ Please see our Project Plan below. It is created by using Project Libre. Please 
 ![Screenshot](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Screenshot%20(182).png)
 
 # Responsibility Assignment Matrix
+
+You can see the roles of the team members for each activity easily from the [Responsibility Assignment Matrix] (https://github.com/bounswe/bounswe2016group11/blob/master/Responsibility%20Assignment%20Matrix.xlsx)
