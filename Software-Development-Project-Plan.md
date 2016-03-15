@@ -1,1 +1,1 @@
-[Please see our Project Plan with its Gantt Chart which is created by using Project Libre.](https://github.com/bounswe/bounswe2016group11/blob/master/Software%20Development%20Project%20Plan.pdf)
+[Please see our Project Plan with its Gantt Chart which is created by using Project Libre.](https://github.com/bounswe/bounswe2016group11/blob/master/Software%20Development%20Project%20Plan.pdf)![gerer](https://github.com/bounswe/bounswe2016group11/blob/master/Software%20Development%20Project%20Plan.pdf)
