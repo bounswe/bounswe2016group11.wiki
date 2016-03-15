@@ -188,29 +188,29 @@ searching, see Requirements 2.8 and 2.9).
 
 2.20.	Registered sers shall be able to select individual posts to delete.
 
-2.20.1.	Users cannot recover any post that has been deleted.
+----2.20.1.	Users cannot recover any post that has been deleted.
 
 2.21.	Registered users shall be able to see the identity of their current site administrator and their contact info.
 
-2.21.1.	The current site administrator’s email and username shall be provided.
+----2.21.1.	The current site administrator’s email and username shall be provided.
 
-2.21.2.	The current site administrator shall respond to questions and concerns within 24 hours of reception.
+----2.21.2.	The current site administrator shall respond to questions and concerns within 24 hours of reception.
 
 2.22.	Registered users shall be able to see the grades of other users in order to decide whether or not to trust their contributions.
 
-2.22.1.	User grades shall be visible at the top of the user page.
+----2.22.1.	User grades shall be visible at the top of the user page.
 
-2.22.2.	Users cannot hide their grades.
+----2.22.2.	Users cannot hide their grades.
 
-2.22.3.	Users cannot modify their own grades.
+----2.22.3.	Users cannot modify their own grades.
 
 2.23.	Registered users shall be able to see their highest graded posts on their profile page so that the other users can see their top-rated contributions.
 
 2.23.1.	Users shall be able to curate the shown posts.
 
-2.23.2.	Users can turn this feature on or off.
+----2.23.2.	Users can turn this feature on or off.
 
-2.23.3.	Interested users can click the posts to link to the actual discussion page.
+----2.23.3.	Interested users can click the posts to link to the actual discussion page.
 
 2.24.	Registered users shall be able to deactivate their account.
 
@@ -218,42 +218,42 @@ searching, see Requirements 2.8 and 2.9).
 
 2.26.	System administrators shall be able to ban users who contribute meaningless content to topics or spam topics.
 
-2.26.1.	System administrators shall receive notifications when a post or user gets highly negative ratings.
+----2.26.1.	System administrators shall receive notifications when a post or user gets highly negative ratings.
 
-2.26.2.	System administrators shall be able to appoint other administrators with varying privileges.
+----2.26.2.	System administrators shall be able to appoint other administrators with varying privileges.
 
-2.26.3.	System administrators shall be able to ban users via IP or username
+----2.26.3.	System administrators shall be able to ban users via IP or username
 
-2.26.4.	System administrators shall be able to permanently ban or suspend users.
+----2.26.4.	System administrators shall be able to permanently ban or suspend users.
 
 2.27.	Users shall be able to recommend some topics, tweets or entries.
 
-2.27.1.	Recommendations shall be made to specific people or be broadcast from the user page.
+----2.27.1.	Recommendations shall be made to specific people or be broadcast from the user page.
 
-2.27.2.	Users shall be able to share/recommend content via other media such as email or social networks.
+----2.27.2.	Users shall be able to share/recommend content via other media such as email or social networks.
 
-2.27.3.	Users shall be able to see the number of times a post is recommended.
+----2.27.3.	Users shall be able to see the number of times a post is recommended.
 
 2.28.	Users shall be able to see trending topics
 
-2.28.1.	Users shall be able to see trending topics  and posts according to their popularity
+----2.28.1.	Users shall be able to see trending topics  and posts according to their popularity
 
-2.28.2.	Users shall be able to see trending topics on their homepage or on a separate section called trending topics.
+----2.28.2.	Users shall be able to see trending topics on their homepage or on a separate section called trending topics.
 
-2.28.3.	Users shall be able to see trending topics based on location.
+----2.28.3.	Users shall be able to see trending topics based on location.
 
 2.29.	Users shall be able to change the time resolution of the recommended content.
 
 2.30.	Users shall be able to receive recommendations about other topics and users.
 
-2.30.1.	Users shall be able to see recommendations spontaneously after each login.
+----2.30.1.	Users shall be able to see recommendations spontaneously after each login.
 
-2.30.2.	Users shall be able to ask for more recommendations at any time.
+----2.30.2.	Users shall be able to ask for more recommendations at any time.
 
 2.31.	Administrators shall be able to access to insider information
 
-2.31.1.	Administrators shall be able to access to popular topics
+----2.31.1.	Administrators shall be able to access to popular topics
 
-2.31.2.	Administrators shall be able to access to the total number of users
+----2.31.2.	Administrators shall be able to access to the total number of users
 
 2.31.3.	Administrators shall be able to access to the top searches
