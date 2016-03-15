@@ -35,3 +35,35 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
  * Profile: A structure in the system where each user can share her/his personal information and any content they contributed to the system.
 
 ###2. Requirements
+
+Any registered user shall be able to introduce topics (topics are the main structures under which the content on the system is organized - see Definitions).
+ While introducing a topic, the user shall be allowed to contribute a content to start the discussion (to see what a “content” may consist of, See requirement 2.2.1).
+If the user tries to introduce a topic that already exists, the user shall be notified and prevented from creating the duplicate topic, and shall be directed to the said topic page.
+Any registered user shall be able to contribute content to a topic. Specific contributions of content to a topic shall be named “posts” and may take the shape of "comments" or "outside content".
+Comments shall be input consisting of a string.
+The users shall be able to mark their comments as “questions” (see Requirement 7).
+The users shall be able to search for questions within a topic (for other functionalities regarding searching, see Requirements 2.8 and 2.9)
+ Outside content shall be input that are introduced from other web sites
+Outside content may take the form of tweets, videos, pictures news stories, blog posts.
+Any registered user shall be able to introduce outside content with just entering the link to a dedicated interface (to the tweet, video, etc.)
+Registered users shall be able to see the contents of the link in the post without the need of traveling to the source site, within the length constraints set by the web site administration.
+Registered users shall be able to find information within the web page as to content from which media/web sites are supported.
+Posts may pertain to a topic or to another post (under a topic).
+Any registered user shall be able to contribute a summary of a post, should they deem it too lengthy and worthy of summarization.
+The summary for a post shall be accessible through a link placed on the post.
+Registered users shall be able to mark topics and posts with strings of limited length called “tags”.
+Any registered user shall be able to add tags to a topic or post without additional navigation.
+Any registered user shall be able to see tags that a topic or post received without additional navigation.
+Registered users shall be able to search for topics and posts using tags.
+Any registered user shall be able to indicate that a “relationship” exists between two or more topics.
+Registered users shall be able to specify the relationship between a current topic and others without additional navigation.
+When examining a topic, registered users shall be able to see the topics that are related to this topic, with the strength of the relationship (i.e. how much other people were likely to indicate this relationship) shall be visible (See requirements regarding visualisation and interface, Requirements 2.17 through 2.19).
+Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.17 through 2.26)
+Any registered user shall be able to suggest that a post needs editing for grammar, content, and clarity.
+Registered users shall be able to highlight and comment sections that need editing using a dedicated interface, which shall be forwarded to the poster.
+The owner of the post shall be able to accept or reject the changes suggested by other users.
+The owner of the post shall be able to see the name/reputation of the person suggesting edits. (See requirements regarding user functionality, Requirement _____)
+Any administrator shall be able to merge two or more topics that they deem too close to each other content wise.
+The topic that now hosts the topics that were merged shall contain a warning notifying the registered users of the merging.
+If a merging happens, the posts from all merged topics shall be pooled and chronologically organized.
+Any registered user shall be able to see a topic's original poster and top contributors on the page of pertaining to the topic
