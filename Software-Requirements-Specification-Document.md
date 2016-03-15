@@ -256,4 +256,4 @@ searching, see Requirements 2.8 and 2.9).
 
 ----2.31.2.	Administrators shall be able to access to the total number of users
 
-2.31.3.	Administrators shall be able to access to the top searches
+----2.31.3.	Administrators shall be able to access to the top searches
