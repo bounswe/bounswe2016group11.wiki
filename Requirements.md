@@ -10,15 +10,15 @@ This project involves building a crowdsourcing application to create a collabora
 
 1.3 Product Overview 
 
-1.3.1 Product Perspective
+---1.3.1 Product Perspective
 
 The primary mission of the Collaborative Concept Mapping and Discovery project is to provide collection of information about inter-related subjects across users from around the world and supporting an interface that provides visualization of these subjects. In addition to a web client, the application shall have a mobile client. An API shall be developed in order to allow interface with the server. 
 
-1.3.2 Product Functions
+----1.3.2 Product Functions
 
 The users of the system shall be capable of seeing concepts as a graph where a central node is placed so as to represent a primary concept that may be a trending concept or a concept which the user has intendedly searched for and each other node of the graph represents related concepts to the primary concept. A user of this system shall be capable of having a profile, introducing new concepts, relating an existing concept to another one, grading posts and other users, tagging a post. The system shall be capable of doing semantic search to access topics or posts, and a recommendation system shall be in place to attract users to topics that they possibly would be interested in. 
          
-1.3.3 User characteristics
+----1.3.3 User characteristics
 
 Collaborative Concept Mapping and Discovery system shall be able available to any user who is interested using the system. So the user profile shall include a variety of profiles ranging from everyday users who would just be interested in browsing the system for content that they might be interested or to catch up with a news development, to professionals with highly specific interest into area-related discussions.
 
@@ -38,7 +38,7 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
 2.1.	Any registered user shall be able to introduce topics (topics are the main structures under which the content on the system is organized - see Definitions).
 
-2.1.1.	 While introducing a topic, the user shall be allowed to contribute a content to start the discussion (to see what a “content” may consist of, See requirement 2.2.1).
+----2.1.1.	 While introducing a topic, the user shall be allowed to contribute a content to start the discussion (to see what a “content” may consist of, See requirement 2.2.1).
 
 ----2.1.2.	If the user tries to introduce a topic that already exists, the user shall be notified and prevented from creating the duplicate topic, and shall be directed to the said topic page.
 
@@ -46,7 +46,7 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
 ----2.2.1.	Comments shall be input consisting of a string.
 
--------2.2.1.1.	The users shall be able to mark their comments as “questions” (see Requirement 7).
+--------2.2.1.1.	The users shall be able to mark their comments as “questions” (see Requirement 7).
 
 --------2.2.1.2.	The users shall be able to search for questions within a topic (for other functionalities regarding 
 searching, see Requirements 2.8 and 2.9).
@@ -69,74 +69,74 @@ searching, see Requirements 2.8 and 2.9).
 
 2.3.	Registered users shall be able to mark topics and posts with strings of limited length called “tags”.
 
-2.3.1.	Any registered user shall be able to add tags to a topic or post without additional navigation.
+----2.3.1.	Any registered user shall be able to add tags to a topic or post without additional navigation.
 
-2.3.2.	Any registered user shall be able to see tags that a topic or post received without additional navigation.
+----2.3.2.	Any registered user shall be able to see tags that a topic or post received without additional navigation.
 
-2.3.3.	Registered users shall be able to search for topics and posts using tags.
+----2.3.3.	Registered users shall be able to search for topics and posts using tags.
 
 2.4.	Any registered user shall be able to indicate that a “relationship” exists between two or more topics.
 
-2.4.1.	Registered users shall be able to specify the relationship between a current topic and others without additional navigation.
+----2.4.1.	Registered users shall be able to specify the relationship between a current topic and others without additional navigation.
 
-2.4.2.	When examining a topic, registered users shall be able to see the topics that are related to this topic, with the strength of the relationship (i.e. how much other people were likely to indicate this relationship) shall be visible (See requirements regarding visualisation and interface, Requirements 2.17 through 2.19).
+----2.4.2.	When examining a topic, registered users shall be able to see the topics that are related to this topic, with the strength of the relationship (i.e. how much other people were likely to indicate this relationship) shall be visible (See requirements regarding visualisation and interface, Requirements 2.17 through 2.19).
 
-2.4.3.	Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.17 through 2.26)
+----2.4.3.	Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.17 through 2.26)
 
 2.5.	Any registered user shall be able to suggest that a post needs editing for grammar, content, and clarity.
 
-2.5.1.	Registered users shall be able to highlight and comment sections that need editing using a dedicated interface, which shall be forwarded to the poster.
+----2.5.1.	Registered users shall be able to highlight and comment sections that need editing using a dedicated interface, which shall be forwarded to the poster.
 
-2.5.2.	The owner of the post shall be able to accept or reject the changes suggested by other users.
+----2.5.2.	The owner of the post shall be able to accept or reject the changes suggested by other users.
 
-2.5.3.	The owner of the post shall be able to see the name/reputation of the person suggesting edits. (See requirements regarding user functionality, Requirement 2.17 through 2.26)
+----2.5.3.	The owner of the post shall be able to see the name/reputation of the person suggesting edits. (See requirements regarding user functionality, Requirement 2.17 through 2.26)
 
 2.6.	Any administrator shall be able to merge two or more topics that they deem too close to each other content wise.
 
-2.6.1.	The topic that now hosts the topics that were merged shall contain a warning notifying the registered users of the merging.
+----2.6.1.	The topic that now hosts the topics that were merged shall contain a warning notifying the registered users of the merging.
 
-2.6.2.	If a merging happens, the posts from all merged topics shall be pooled and chronologically organized.
+----2.6.2.	If a merging happens, the posts from all merged topics shall be pooled and chronologically organized.
 
 2.7.	Any registered user shall be able to see a topic's original poster and top contributors on the page of pertaining to the topic
 
 2.8.	The content of the web site(which consists of topics, comments, users, tags, concepts) shall be searchable by the users.
 
-2.8.1.	In the search result, topics shall be listed via semantic search using tags and topic names.
+----2.8.1.	In the search result, topics shall be listed via semantic search using tags and topic names.
 
-2.8.2.	Search preferences shall be customizable(Time of creation, popularity, location etc.).
+----2.8.2.	Search preferences shall be customizable(Time of creation, popularity, location etc.).
 
-2.8.2.1.	Users shall be able to search posts by location.
+--------2.8.2.1.	Users shall be able to search posts by location.
 
-2.8.2.1.1.	Resolution of the location shall be changeable to city, district, country, continent.
+------------2.8.2.1.1.	Resolution of the location shall be changeable to city, district, country, continent.
 
-2.8.2.1.2.	Auto-completed location names shall be available.
+------------2.8.2.1.2.	Auto-completed location names shall be available.
 
-2.8.2.1.3.	Users shall be able to see top X popular topics in the searched location.
+------------2.8.2.1.3.	Users shall be able to see top X popular topics in the searched location.
 
-2.8.3.	Multiple search preferences at a time shall be available to the user.
+----2.8.3.	Multiple search preferences at a time shall be available to the user.
 
-2.8.4.	Searching in a post shall be available, instead of searching all the content of the web  site.
+----2.8.4.	Searching in a post shall be available, instead of searching all the content of the web  site.
 
 2.9.	The users shall be able to search the registered users to see their profile and contributions to the site.
 
-2.9.1.	Registered users shall be able to hide themselves from being resulted at the search page.
+----2.9.1.	Registered users shall be able to hide themselves from being resulted at the search page.
 
-2.9.2.	Non-english character sets shall be available for the user search.
+----2.9.2.	Non-english character sets shall be available for the user search.
 
 
 2.10.	Users shall be able to grade the accuracy of a post.
 
-2.10.1.	Record of accuracy shall have a weighted impact on how influential the grade is.
+----2.10.1.	Record of accuracy shall have a weighted impact on how influential the grade is.
 
-2.10.2.	Grading shall be easily accessible from the original post.
+----2.10.2.	Grading shall be easily accessible from the original post.
 
-2.10.3.	Users shall be able to see the grade that a certain post has received.
+----2.10.3.	Users shall be able to see the grade that a certain post has received.
 
-2.10.4.	The users shall be able to undo their grading to a post.
+----2.10.4.	The users shall be able to undo their grading to a post.
 
 2.11.	Registered users shall be able to react to posts with a list of emotions (which are Happy, Sad, Excited, Angry, Anxious).
 
-2.11.1.	The reaction buttons shall be close to the original post.
+----2.11.1.	The reaction buttons shall be close to the original post.
 
 2.11.2.	Users shall be able to see how others reacted to the same post.
 
