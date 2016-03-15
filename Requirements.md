@@ -48,24 +48,24 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
 -------2.2.1.1.	The users shall be able to mark their comments as “questions” (see Requirement 7).
 
-⋅⋅⋅⋅⋅⋅⋅⋅2.2.1.2.	The users shall be able to search for questions within a topic (for other functionalities regarding 
+--------2.2.1.2.	The users shall be able to search for questions within a topic (for other functionalities regarding 
 searching, see Requirements 2.8 and 2.9).
 
-⋅⋅⋅⋅2.2.2.	 Outside content shall be input that are introduced from other web sites
+----2.2.2.	 Outside content shall be input that are introduced from other web sites
 
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;2.2.2.1.	Outside content may take the form of tweets, videos, pictures news stories, blog posts.
+--------2.2.2.1.	Outside content may take the form of tweets, videos, pictures news stories, blog posts.
 
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;2.2.2.2.	Any registered user shall be able to introduce outside content with just entering the link to a dedicated interface (to the tweet, video, etc.)
+--------2.2.2.2.	Any registered user shall be able to introduce outside content with just entering the link to a dedicated interface (to the tweet, video, etc.)
 
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;2.2.2.3.	Registered users shall be able to see the contents of the link in the post without the need of traveling to the source site, within the length constraints set by the web site administration.
+--------2.2.2.3.	Registered users shall be able to see the contents of the link in the post without the need of traveling to the source site, within the length constraints set by the web site administration.
 
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;2.2.2.4.	Registered users shall be able to find information within the web page as to content from which media/web sites are supported.
+--------2.2.2.4.	Registered users shall be able to find information within the web page as to content from which media/web sites are supported.
 
-&ensp;&ensp;&ensp;&ensp;2.2.3.	Posts may pertain to a topic or to another post (under a topic).
+----2.2.3.	Posts may pertain to a topic or to another post (under a topic).
 
-&ensp;&ensp;&ensp;&ensp;2.2.4.	Any registered user shall be able to contribute a summary of a post, should they deem it too lengthy and worthy of summarization.
+----2.2.4.	Any registered user shall be able to contribute a summary of a post, should they deem it too lengthy and worthy of summarization.
 
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;2.2.4.1.	The summary for a post shall be accessible through a link placed on the post.
+--------2.2.4.1.	The summary for a post shall be accessible through a link placed on the post.
 
 2.3.	Registered users shall be able to mark topics and posts with strings of limited length called “tags”.
 
