@@ -24,16 +24,16 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
 ###1.4 Definitions 
 
- * System: The software project that is being developed
- * User:  People who participate in the system who can contribute to the discussion in a variety of ways such as by introducing topics, posting to topics, making comments, tagging, grading posts etc. The users shall need to be registered to use the system.
- * Topic: The main concept under which the content on the system shall be organized. Topics are user-typed strings that work as the title to an ongoing discussion/conversation (which consist of "posts", see below).
- * Post: Specific contributions of content to a topic enclosed into a block, containing the user's details and the date and time it was submitted.
- * Relationship: Links built among two or more concepts by the users.
- * Tag: Strings of limited length that are used for marking topics or posts.
- * Administrator: People who oversee the system.
- * Grading: Positive or negative feedback about a post, provided by other users.
- * Profile: A structure in the system where each user can share her/his personal information and any content they contributed to the system.
- * Comment: opinions of users about a topic
+ * **System:** The software project that is being developed
+ * **User:**  People who participate in the system who can contribute to the discussion in a variety of ways such as by introducing topics, posting to topics, making comments, tagging, grading posts etc. The users shall need to be registered to use the system.
+ * **Topic:** The main concept under which the content on the system shall be organized. Topics are user-typed strings that work as the title to an ongoing discussion/conversation (which consist of "posts", see below).
+ * **Post:** Specific contributions of content to a topic enclosed into a block, containing the user's details and the date and time it was submitted.
+ * **Relationship:** Links built among two or more concepts by the users.
+ * **Tag:** Strings of limited length that are used for marking topics or posts.
+ * **Administrator:** People who oversee the system.
+ * **Grading:** Positive or negative feedback about a post, provided by other users.
+ * **Profile:** A structure in the system where each user can share her/his personal information and any content they contributed to the system.
+
 
 
 ############ÖZGÜR ---- SEARCH
