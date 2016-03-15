@@ -1,1 +1,1 @@
-[Project Libre ](bounswe2016group11/Software Development Project Plan.pdf)
+[Project Libre](www.github.com/bounswe2016/bounswe2016group11/Software Development Project Plan.pdf)
