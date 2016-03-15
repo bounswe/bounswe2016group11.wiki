@@ -138,51 +138,51 @@ searching, see Requirements 2.8 and 2.9).
 
 ----2.11.1.	The reaction buttons shall be close to the original post.
 
-2.11.2.	Users shall be able to see how others reacted to the same post.
+----2.11.2.	Users shall be able to see how others reacted to the same post.
 
-2.11.3.	Registered users shall be able to undo their reaction to a post.
+----2.11.3.	Registered users shall be able to undo their reaction to a post.
 
 2.12.	Registered users shall be able tag users to a topic. (to see what a “tag” may consist of, see requirement 5).
 
-2.12.1.	Registered users shall be able to change their notification settings.
+----2.12.1.	Registered users shall be able to change their notification settings.
 
-2.12.2.	Registered users shall be able to prevent themselves from being tagged.
+----2.12.2.	Registered users shall be able to prevent themselves from being tagged.
 
-2.12.3.	Registered users shall be able to tag multiple people to ask for their contribution.
+----2.12.3.	Registered users shall be able to tag multiple people to ask for their contribution.
 
 2.13.	Registered users shall be able to report entries that have inappropriate content.
 
 2.14.	Registered users shall be able to see related concepts in a visual way.
 
-2.14.1.	Topics shall be written in circles and related topics shall have a line which connects them.
+----2.14.1.	Topics shall be written in circles and related topics shall have a line which connects them.
 
 2.15.	Registered users shall be able to tag posts to link concepts, topics, people and locations
 
-2.15.1.	The system shall be able to automatically find relationships.
+----2.15.1.	The system shall be able to automatically find relationships.
 
-2.15.2.	The system shall be able to show relationships as indicated in 2.17.1
+----2.15.2.	The system shall be able to show relationships as indicated in 2.17.1
 
 2.16.	Registered users shall be able to see the concept I focused on as a main concept
 
-2.16.1.	When a topic is clicked, it shall be placed in the middle of screen and related concepts shall be placed around it.
+----2.16.1.	When a topic is clicked, it shall be placed in the middle of screen and related concepts shall be placed around it.
 
 2.17.	Registered users shall be able to see related topics and posts in a suggested area of the home page.
 
-2.17.1.	Registered users shall be to modified the criteria for relevancy
+----2.17.1.	Registered users shall be to modified the criteria for relevancy
 
-2.17.2.	Registered users shall be able to turn this feature on or off
+----2.17.2.	Registered users shall be able to turn this feature on or off
 
 2.18.	Registered users shall be able to create a profile so that people can learn about the user and their contributions.
 
-2.18.1.	User profiles shall have room to include their contact information.
+----2.18.1.	User profiles shall have room to include their contact information.
 
-2.18.2.	User profiles shall have an area to write a small summary of themselves.
+----2.18.2.	User profiles shall have an area to write a small summary of themselves.
 
-2.18.3.	User profiles shall have an area with a selection of the highest rated posts.
+----2.18.3.	User profiles shall have an area with a selection of the highest rated posts.
 
-2.18.4.	User profiles shall contain an optional profile picture.
+----2.18.4.	User profiles shall contain an optional profile picture.
 
-2.18.5.	Users shall have a unique username.
+----2.18.5.	Users shall have a unique username.
 
 2.19.	Registered users shall be able to delete all or some of their previous contributions.
 
