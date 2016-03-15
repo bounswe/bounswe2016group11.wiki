@@ -38,9 +38,9 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
 2.1.	Any registered user shall be able to introduce topics (topics are the main structures under which the content on the system is organized - see Definitions).
 
-	2.1.1.	 While introducing a topic, the user shall be allowed to contribute a content to start the discussion (to see what a “content” may consist of, See requirement 2.2.1).
+2.1.1.	 While introducing a topic, the user shall be allowed to contribute a content to start the discussion (to see what a “content” may consist of, See requirement 2.2.1).
 
-	2.1.2.	If the user tries to introduce a topic that already exists, the user shall be notified and prevented from creating the duplicate topic, and shall be directed to the said topic page.
+2.1.2.	If the user tries to introduce a topic that already exists, the user shall be notified and prevented from creating the duplicate topic, and shall be directed to the said topic page.
 
 2.2.	Any registered user shall be able to contribute content to a topic. Specific contributions of content to a topic shall be named “posts” and may take the shape of "comments" or "outside content".
 
@@ -173,45 +173,87 @@ searching, see Requirements 2.8 and 2.9).
 2.17.2.	Registered users shall be able to turn this feature on or off
 
 2.18.	Registered users shall be able to create a profile so that people can learn about the user and their contributions.
+
 2.18.1.	User profiles shall have room to include their contact information.
+
 2.18.2.	User profiles shall have an area to write a small summary of themselves.
+
 2.18.3.	User profiles shall have an area with a selection of the highest rated posts.
+
 2.18.4.	User profiles shall contain an optional profile picture.
+
 2.18.5.	Users shall have a unique username.
+
 2.19.	Registered users shall be able to delete all or some of their previous contributions.
+
 2.20.	Registered sers shall be able to select individual posts to delete.
+
 2.20.1.	Users cannot recover any post that has been deleted.
+
 2.21.	Registered users shall be able to see the identity of their current site administrator and their contact info.
+
 2.21.1.	The current site administrator’s email and username shall be provided.
+
 2.21.2.	The current site administrator shall respond to questions and concerns within 24 hours of reception.
+
 2.22.	Registered users shall be able to see the grades of other users in order to decide whether or not to trust their contributions.
+
 2.22.1.	User grades shall be visible at the top of the user page.
+
 2.22.2.	Users cannot hide their grades.
+
 2.22.3.	Users cannot modify their own grades.
+
 2.23.	Registered users shall be able to see their highest graded posts on their profile page so that the other users can see their top-rated contributions.
+
 2.23.1.	Users shall be able to curate the shown posts.
+
 2.23.2.	Users can turn this feature on or off.
+
 2.23.3.	Interested users can click the posts to link to the actual discussion page.
+
 2.24.	Registered users shall be able to deactivate their account.
+
 2.25.	Registered users shall be able to delete their account
+
 2.26.	System administrators shall be able to ban users who contribute meaningless content to topics or spam topics.
+
 2.26.1.	System administrators shall receive notifications when a post or user gets highly negative ratings.
+
 2.26.2.	System administrators shall be able to appoint other administrators with varying privileges.
+
 2.26.3.	System administrators shall be able to ban users via IP or username
+
 2.26.4.	System administrators shall be able to permanently ban or suspend users.
+
 2.27.	Users shall be able to recommend some topics, tweets or entries.
+
 2.27.1.	Recommendations shall be made to specific people or be broadcast from the user page.
+
 2.27.2.	Users shall be able to share/recommend content via other media such as email or social networks.
+
 2.27.3.	Users shall be able to see the number of times a post is recommended.
+
 2.28.	Users shall be able to see trending topics
+
 2.28.1.	Users shall be able to see trending topics  and posts according to their popularity
+
 2.28.2.	Users shall be able to see trending topics on their homepage or on a separate section called trending topics.
+
 2.28.3.	Users shall be able to see trending topics based on location.
+
 2.29.	Users shall be able to change the time resolution of the recommended content.
+
 2.30.	Users shall be able to receive recommendations about other topics and users.
+
 2.30.1.	Users shall be able to see recommendations spontaneously after each login.
+
 2.30.2.	Users shall be able to ask for more recommendations at any time.
+
 2.31.	Administrators shall be able to access to insider information
+
 2.31.1.	Administrators shall be able to access to popular topics
+
 2.31.2.	Administrators shall be able to access to the total number of users
+
 2.31.3.	Administrators shall be able to access to the top searches
