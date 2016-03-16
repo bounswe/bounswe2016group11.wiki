@@ -158,9 +158,9 @@ searching, see Requirements 2.8 and 2.9).
 
 ----2.15.1.      The topic names shall be represented inside circles.
 
-----2.15.2.      The topics that are most related to the current topic shall be shown as connected to the current topic with a line that connects the two topics.
+----2.15.2.      The topics that are most related to the current topic shall be shown as connected to the current topic with a visible line.
 
---------2.15.2.1. The width of the line shall indicate the relationship strength between the two topics.
+--------2.15.2.1. The width of the line shall indicate the relationship strength between the two topics, with thicker lines indicating stronger relationships.
 
 ----2.15.3.      Registered users shall be able to navigate to a different topic / discussion by clicking on to another topic that is connected to the current topic with a line.
 
