@@ -152,19 +152,23 @@ searching, see Requirements 2.8 and 2.9).
 
 2.13.	Registered users shall be able to report entries that have inappropriate content.
 
-2.14.	Registered users shall be able to see related concepts in a visual way.
+2.14.	The system shall be organized such that registered users shall see the topic they selected to view in the middle of the screen, where posts that pertain to it are presented chronologically from top to bottom.
 
-----2.14.1.	Topics shall be written in circles and related topics shall have a line which connects them.
+2.15.	The relations between any two topics shall be indicated with a line that connects the two topics.
 
-2.15.	Registered users shall be able to tag posts to link concepts, topics, people and locations
+----2.15.1.      The topic names shall be represented inside circles.
 
-----2.15.1.	The system shall be able to automatically find relationships.
+----2.15.2.      The topics that are most related to the current topic shall be shown as connected to the current topic with a line that connects the two topics.
 
-----2.15.2.	The system shall be able to show relationships as indicated in 2.17.1
+--------2.15.2.1. The width of the line shall indicate the relationship strength between the two topics.
 
-2.16.	Registered users shall be able to see the concept I focused on as a main concept
+----2.15.3.      Registered users shall be able to navigate to a different topic / discussion by clicking on to another topic that is connected to the current topic with a line.
 
-----2.16.1.	When a topic is clicked, it shall be placed in the middle of screen and related concepts shall be placed around it.
+2.16.	Registered users shall be able to tag posts to link concepts, topics, people and locations
+
+----2.16.1.	The system shall be able to automatically find relationships.
+
+----2.16.2.	The system shall be able to show relationships as indicated in 2.15.2
 
 2.17.	Registered users shall be able to see related topics and posts in a suggested area of the home page.
 
