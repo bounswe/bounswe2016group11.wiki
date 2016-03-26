@@ -658,7 +658,7 @@ Item 4: Distribution of tasks for Assignment 4<o:p></o:p></span></h4>
   height:.7in'>
 
   </span></span></span><![endif]><span
-  style='mso-spacerun:yes'>&nbsp;</span>Preparing use-case diagrams for search, recommendation and tagging</p>
+  style='mso-spacerun:yes'>&nbsp;</span>Preparing use-case diagrams and scenarios for search, recommendation and tagging use cases</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
