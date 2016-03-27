@@ -15,26 +15,7 @@
 
 ![Search](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Search%20Diagram%20-%20New%20Page.jpeg)
 
-
 ### Sequence Diagram 2
-
-**Actor:**  Registered User
-
-**Goal:**  Getting recommendations from the system when writing a tag to a topic or a post.
-
-**Preconditions:** 
-* User is creating a post or a topic
-* Registered user enters a tag to the topic.
-* If it is a post, the tag is not obligatory because it is related to a topic so the post inherits the tags of its superiors.
-![Recommendations](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Recommendation%20Diagram%20-%20New%20Page.jpeg)
-
-**Steps**
-* User opens the GUI of the application.
-* User creates a topic or a post.
-* If it is a topic, user enters a tag .
-* System pops up recommended tags for the post or the topic.
-
-### Sequence Diagram 3
 
 **Actor:**  Registered User
 
@@ -49,3 +30,22 @@
 * User creates a topic or a post.
 * User enters related tag or tags to the content.
 * User shares the post or topic.
+
+### Sequence Diagram 3
+
+**Actor:**  Registered User
+
+**Goal:**  Getting recommendations from the system when writing a tag to a topic or a post.
+
+**Preconditions:** 
+* User is creating a post or a topic
+* Registered user enters a tag to the topic.
+* If it is a post, the tag is not obligatory because it is related to a topic so the post inherits the tags of its superiors.
+
+**Steps**
+* User opens the GUI of the application.
+* User creates a topic or a post.
+* If it is a topic, user enters a tag .
+* System pops up recommended tags for the post or the topic.
+
+![Recommendations](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Recommendation%20Diagram%20-%20New%20Page.jpeg)
