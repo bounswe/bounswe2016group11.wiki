@@ -104,7 +104,7 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.4.2.	When examining a topic, registered users shall be able to see the topics that are related to this topic, with the strength of the relationship (i.e. how much other people were likely to indicate this relationship) shall be visible (See requirements regarding visualisation and interface, Requirements 2.5).
 
-    * 2.4.3.	Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.17 through 2.26)
+    * 2.4.3.	Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.10 through 2.16)
 
 * **2.5.	The relations between any two topics shall be indicated with a line that connects the two topics.**
 
@@ -122,7 +122,7 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.6.2.	The owner of the post shall be able to accept or reject the changes suggested by other users.
 
-    * 2.6.3.	The owner of the post shall be able to see the name/reputation of the person suggesting edits. (See requirements regarding user functionality, Requirement 2.17 through 2.26)
+    * 2.6.3.	The owner of the post shall be able to see the name/reputation of the person suggesting edits. (See requirements regarding user functionality, Requirement 2.10 through 2.16)
 
 * **2.7.	Any administrator shall be able to merge two or more topics that they find those to be too close to each other content wise.**
 
@@ -271,3 +271,18 @@ searching, see Requirements 2.9 and 2.10).
 
 
 ####Non-functional Requirements
+
+* **2.25. Accessability** 
+
+    * 2.25.1 The system should be implemented as both Android application and web application.
+    * 2.25.2 The web application shall be supported by Google Chrome,Mozilla Firefox,Safari and Internet Explorer.
+    * 2.25.3 The system shall work 7 days 24 hours except the maintenance periods.
+
+* **2.26. Security**
+    * 2.26.1. The system shall assure the safety of the credentials of the users by using a hashing algorithm.
+
+* **2.27. Efficiency**
+    * 2.27.1. Minimum average response time of system and application shall be obtained.
+
+* **2.28. Usability**
+    * 2.28.1. The graphical user interface shall not be complicated and shall be well-formed.
