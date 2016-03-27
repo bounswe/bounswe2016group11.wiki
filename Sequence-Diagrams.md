@@ -13,7 +13,8 @@
 * System searches the keyword in posts, titles, or users.
 * System returns the result to the user and shows the result.
 
-![Search](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Search%20Diagram%20-%20New%20Page.jpeg)
+
+<img src="https://github.com/bounswe/bounswe2016group11/blob/master/photos/Search%20Diagram%20-%20New%20Page.jpeg" height=250 />
 
 ### Sequence Diagram 2
 
@@ -31,8 +32,8 @@
 * User enters related tag or tags to the content.
 * User shares the post or topic.
 
-![Tagging](https://github.com/bounswe/bounswe2016group11/blob/master/photos/tagging%20sequence%20diagram.jpeg)
 
+<img src="https://github.com/bounswe/bounswe2016group11/blob/master/photos/tagging%20sequence%20diagram.jpeg" height=250 />
 ### Sequence Diagram 3
 
 **Actor:**  Registered User
@@ -50,4 +51,5 @@
 * If it is a topic, user enters a tag .
 * System pops up recommended tags for the post or the topic.
 
-![Recommendations](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Recommendation%20Diagram%20-%20New%20Page.jpeg)
+
+<img src="https://github.com/bounswe/bounswe2016group11/blob/master/photos/Recommendation%20Diagram%20-%20New%20Page.jpeg" height=250 />
