@@ -10,12 +10,9 @@ We are aiming to build a crowdsourcing application to create a collaborative fil
 ##Project Assignments##
 
 **Assignment 4: UML Diagrams**
-
-1. [Activity Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Activity-Diagrams)
-
-2. [Use Case Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Use-Case-Diagrams)
-
-3. [Sequence Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Sequence-Diagrams)
+[Activity Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Activity-Diagrams)
+[Use Case Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Use-Case-Diagrams)
+[Sequence Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Sequence-Diagrams)
 
 **Assignment 3: Requirements and Initial Plan**
 
