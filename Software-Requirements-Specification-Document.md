@@ -46,230 +46,229 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
 ####Funtional Requirements
 
-2.1.	Any registered user shall be able to introduce topics (topics are the main structures under which the content on the system is organized - see Definitions).
+* 2.1.	Any registered user shall be able to introduce topics (topics are the main structures under which the content on the system is organized - see Definitions).
 
-----2.1.1.	 While introducing a topic, the user shall be allowed to contribute a content to start the discussion (to see what a “content” may consist of, See requirement 2.2.1).
+    * 2.1.1.	 While introducing a topic, the user shall be allowed to contribute a content to start the discussion (to see what a “content” may consist of, See requirement 2.2.1).
 
-----2.1.2.	If the user tries to introduce a topic that already exists, the user shall be notified and prevented from creating the duplicate topic, and shall be directed to the said topic page.
+    * 2.1.2.	If the user tries to introduce a topic that already exists, the user shall be notified and prevented from creating the duplicate topic, and shall be directed to the said topic page.
 
-2.2.	Any registered user shall be able to contribute content to a topic. Specific contributions of content to a topic shall be named “posts” and may take the shape of "comments" or "outside content".
+* 2.2.	Any registered user shall be able to contribute content to a topic. Specific contributions of content to a topic shall be named “posts” and may take the shape of "comments" or "outside content".
 
-----2.2.1.	Comments shall be input consisting of a string.
+    * 2.2.1.	Comments shall be input consisting of a string.
 
---------2.2.1.1.	The users shall be able to mark their comments as “questions” (see Requirement 7).
+       * 2.2.1.1.	The users shall be able to mark their comments as “questions” (see Requirement 7).
 
---------2.2.1.2.	The users shall be able to search for questions within a topic (for other functionalities regarding 
+       * 2.2.1.2.	The users shall be able to search for questions within a topic (for other functionalities regarding 
 searching, see Requirements 2.8 and 2.9).
 
-----2.2.2.	 Outside content shall be input that are introduced from other web sites
+    * 2.2.2.	 Outside content shall be input that are introduced from other web sites
 
---------2.2.2.1.	Outside content may take the form of tweets, videos, pictures news stories, blog posts.
+       * 2.2.2.1.	Outside content may take the form of tweets, videos, pictures news stories, blog posts.
+       * 2.2.2.2.	Any registered user shall be able to introduce outside content with just entering the link to a dedicated interface (to the tweet, video, etc.)
 
---------2.2.2.2.	Any registered user shall be able to introduce outside content with just entering the link to a dedicated interface (to the tweet, video, etc.)
+       * 2.2.2.3.	Registered users shall be able to see the contents of the link in the post without the need of traveling to the source site, within the length constraints set by the web site administration.
 
---------2.2.2.3.	Registered users shall be able to see the contents of the link in the post without the need of traveling to the source site, within the length constraints set by the web site administration.
+       * 2.2.2.4.	Registered users shall be able to find information within the web page as to content from which media/web sites are supported.
 
---------2.2.2.4.	Registered users shall be able to find information within the web page as to content from which media/web sites are supported.
+    * 2.2.3.	Posts may pertain to a topic or to another post (under a topic).
 
-----2.2.3.	Posts may pertain to a topic or to another post (under a topic).
+    * 2.2.4.	Any registered user shall be able to contribute a summary of a post, should they deem it too lengthy and worthy of summarization.
 
-----2.2.4.	Any registered user shall be able to contribute a summary of a post, should they deem it too lengthy and worthy of summarization.
+        * 2.2.4.1.	The summary for a post shall be accessible through a link placed on the post.
 
---------2.2.4.1.	The summary for a post shall be accessible through a link placed on the post.
+* 2.3.	Registered users shall be able to mark topics and posts with strings of limited length called “tags”.
 
-2.3.	Registered users shall be able to mark topics and posts with strings of limited length called “tags”.
+    * 2.3.1.	Any registered user shall be able to add tags to a topic or post without additional navigation.
 
-----2.3.1.	Any registered user shall be able to add tags to a topic or post without additional navigation.
+    * 2.3.2.	Any registered user shall be able to see tags that a topic or post received without additional navigation.
 
-----2.3.2.	Any registered user shall be able to see tags that a topic or post received without additional navigation.
+    * 2.3.3.	Registered users shall be able to search for topics and posts using tags.
 
-----2.3.3.	Registered users shall be able to search for topics and posts using tags.
+* 2.4.	Any registered user shall be able to indicate that a “relationship” exists between two or more topics.
 
-2.4.	Any registered user shall be able to indicate that a “relationship” exists between two or more topics.
+    * 2.4.1.	Registered users shall be able to specify the relationship between a current topic and others without additional navigation.
 
-----2.4.1.	Registered users shall be able to specify the relationship between a current topic and others without additional navigation.
+    * 2.4.2.	When examining a topic, registered users shall be able to see the topics that are related to this topic, with the strength of the relationship (i.e. how much other people were likely to indicate this relationship) shall be visible (See requirements regarding visualisation and interface, Requirements 2.17 through 2.19).
 
-----2.4.2.	When examining a topic, registered users shall be able to see the topics that are related to this topic, with the strength of the relationship (i.e. how much other people were likely to indicate this relationship) shall be visible (See requirements regarding visualisation and interface, Requirements 2.17 through 2.19).
+    * 2.4.3.	Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.17 through 2.26)
 
-----2.4.3.	Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.17 through 2.26)
+* 2.5.	Any registered user shall be able to suggest that a post needs editing for grammar, content, and clarity.
 
-2.5.	Any registered user shall be able to suggest that a post needs editing for grammar, content, and clarity.
+    * 2.5.1.	Registered users shall be able to highlight and comment sections that need editing using a dedicated interface, which shall be forwarded to the poster.
 
-----2.5.1.	Registered users shall be able to highlight and comment sections that need editing using a dedicated interface, which shall be forwarded to the poster.
+    * 2.5.2.	The owner of the post shall be able to accept or reject the changes suggested by other users.
 
-----2.5.2.	The owner of the post shall be able to accept or reject the changes suggested by other users.
+    * 2.5.3.	The owner of the post shall be able to see the name/reputation of the person suggesting edits. (See requirements regarding user functionality, Requirement 2.17 through 2.26)
 
-----2.5.3.	The owner of the post shall be able to see the name/reputation of the person suggesting edits. (See requirements regarding user functionality, Requirement 2.17 through 2.26)
+* 2.6.	Any administrator shall be able to merge two or more topics that they deem too close to each other content wise.
 
-2.6.	Any administrator shall be able to merge two or more topics that they deem too close to each other content wise.
+    * 2.6.1.	The topic that now hosts the topics that were merged shall contain a warning notifying the registered users of the merging.
 
-----2.6.1.	The topic that now hosts the topics that were merged shall contain a warning notifying the registered users of the merging.
+    * 2.6.2.	If a merging happens, the posts from all merged topics shall be pooled and chronologically organized.
 
-----2.6.2.	If a merging happens, the posts from all merged topics shall be pooled and chronologically organized.
+* 2.7.	Any registered user shall be able to see a topic's original poster and top contributors on the page of pertaining to the topic
 
-2.7.	Any registered user shall be able to see a topic's original poster and top contributors on the page of pertaining to the topic
+* 2.8.	The content of the web site(which consists of topics, comments, users, tags, concepts) shall be searchable by the users.
 
-2.8.	The content of the web site(which consists of topics, comments, users, tags, concepts) shall be searchable by the users.
+    * 2.8.1.	In the search result, topics shall be listed via semantic search using tags and topic names.
 
-----2.8.1.	In the search result, topics shall be listed via semantic search using tags and topic names.
+    * 2.8.2.	Search preferences shall be customizable(Time of creation, popularity, location etc.).
 
-----2.8.2.	Search preferences shall be customizable(Time of creation, popularity, location etc.).
+        * 2.8.2.1.	Users shall be able to search posts by location.
 
---------2.8.2.1.	Users shall be able to search posts by location.
+            * 2.8.2.1.1.	Resolution of the location shall be changeable to city, district, country, continent.
 
-------------2.8.2.1.1.	Resolution of the location shall be changeable to city, district, country, continent.
+            * 2.8.2.1.2.	Auto-completed location names shall be available.
 
-------------2.8.2.1.2.	Auto-completed location names shall be available.
+            * 2.8.2.1.3.	Users shall be able to see top X popular topics in the searched location.
 
-------------2.8.2.1.3.	Users shall be able to see top X popular topics in the searched location.
+   * 2.8.3.	Multiple search preferences at a time shall be available to the user.
 
-----2.8.3.	Multiple search preferences at a time shall be available to the user.
+   * 2.8.4.	Searching in a post shall be available, instead of searching all the content of the web  site.
 
-----2.8.4.	Searching in a post shall be available, instead of searching all the content of the web  site.
+* 2.9.	The users shall be able to search the registered users to see their profile and contributions to the site.
 
-2.9.	The users shall be able to search the registered users to see their profile and contributions to the site.
+   * 2.9.1.	Registered users shall be able to hide themselves from being resulted at the search page.
 
-----2.9.1.	Registered users shall be able to hide themselves from being resulted at the search page.
+   * 2.9.2.	Non-english character sets shall be available for the user search.
 
-----2.9.2.	Non-english character sets shall be available for the user search.
 
+* 2.10.	Users shall be able to grade the accuracy of a post.
 
-2.10.	Users shall be able to grade the accuracy of a post.
+    * 2.10.1.	Record of accuracy shall have a weighted impact on how influential the grade is.
 
-----2.10.1.	Record of accuracy shall have a weighted impact on how influential the grade is.
+    * 2.10.2.	Grading shall be easily accessible from the original post.
 
-----2.10.2.	Grading shall be easily accessible from the original post.
+    * 2.10.3.	Users shall be able to see the grade that a certain post has received.
 
-----2.10.3.	Users shall be able to see the grade that a certain post has received.
+    * 2.10.4.	The users shall be able to undo their grading to a post.
 
-----2.10.4.	The users shall be able to undo their grading to a post.
+* 2.11.	Registered users shall be able to react to posts with a list of emotions (which are Happy, Sad, Excited, Angry, Anxious).
 
-2.11.	Registered users shall be able to react to posts with a list of emotions (which are Happy, Sad, Excited, Angry, Anxious).
+    * 2.11.1.	The reaction buttons shall be close to the original post.
 
-----2.11.1.	The reaction buttons shall be close to the original post.
+    * 2.11.2.	Users shall be able to see how others reacted to the same post.
 
-----2.11.2.	Users shall be able to see how others reacted to the same post.
+    * 2.11.3.	Registered users shall be able to undo their reaction to a post.
 
-----2.11.3.	Registered users shall be able to undo their reaction to a post.
+* 2.12.	Registered users shall be able tag users to a topic. (to see what a “tag” may consist of, see requirement 5).
 
-2.12.	Registered users shall be able tag users to a topic. (to see what a “tag” may consist of, see requirement 5).
+    * 2.12.1.	Registered users shall be able to change their notification settings.
 
-----2.12.1.	Registered users shall be able to change their notification settings.
+    * 2.12.2.	Registered users shall be able to prevent themselves from being tagged.
 
-----2.12.2.	Registered users shall be able to prevent themselves from being tagged.
+    * 2.12.3.	Registered users shall be able to tag multiple people to ask for their contribution.
 
-----2.12.3.	Registered users shall be able to tag multiple people to ask for their contribution.
+* 2.13.	Registered users shall be able to report entries that have inappropriate content.
 
-2.13.	Registered users shall be able to report entries that have inappropriate content.
+* 2.14.	The system shall be organized such that registered users shall see the topic they selected to view in the middle of the screen, where posts that pertain to it are presented chronologically from top to bottom.
 
-2.14.	The system shall be organized such that registered users shall see the topic they selected to view in the middle of the screen, where posts that pertain to it are presented chronologically from top to bottom.
+* 2.15.	The relations between any two topics shall be indicated with a line that connects the two topics.
 
-2.15.	The relations between any two topics shall be indicated with a line that connects the two topics.
+    * 2.15.1.      The topic names shall be represented inside circles.
 
-----2.15.1.      The topic names shall be represented inside circles.
+    * 2.15.2.      The topics that are most related to the current topic shall be shown as connected to the current topic with a visible line.
 
-----2.15.2.      The topics that are most related to the current topic shall be shown as connected to the current topic with a visible line.
+        * 2.15.2.1. The width of the line shall indicate the relationship strength between the two topics, with thicker lines indicating stronger relationships.
 
---------2.15.2.1. The width of the line shall indicate the relationship strength between the two topics, with thicker lines indicating stronger relationships.
+    * 2.15.3.      Registered users shall be able to navigate to a different topic / discussion by clicking on to another topic that is connected to the current topic with a line.
 
-----2.15.3.      Registered users shall be able to navigate to a different topic / discussion by clicking on to another topic that is connected to the current topic with a line.
+* 2.16.	Registered users shall be able to tag posts to link concepts, topics, people and locations
 
-2.16.	Registered users shall be able to tag posts to link concepts, topics, people and locations
+    * 2.16.1.	The system shall be able to automatically find relationships.
 
-----2.16.1.	The system shall be able to automatically find relationships.
+    * 2.16.2.	The system shall be able to show relationships as indicated in 2.15.2
 
-----2.16.2.	The system shall be able to show relationships as indicated in 2.15.2
+* 2.17.	Registered users shall be able to see related topics and posts in a suggested area of the home page.
 
-2.17.	Registered users shall be able to see related topics and posts in a suggested area of the home page.
+    * 2.17.1.	Registered users shall be to modified the criteria for relevancy
 
-----2.17.1.	Registered users shall be to modified the criteria for relevancy
+    * 2.17.2.	Registered users shall be able to turn this feature on or off
 
-----2.17.2.	Registered users shall be able to turn this feature on or off
+* 2.18.	Registered users shall be able to create a profile so that people can learn about the user and their contributions.
 
-2.18.	Registered users shall be able to create a profile so that people can learn about the user and their contributions.
+    * 2.18.1.	User profiles shall have room to include their contact information.
 
-----2.18.1.	User profiles shall have room to include their contact information.
+    * 2.18.2.	User profiles shall have an area to write a small summary of themselves.
 
-----2.18.2.	User profiles shall have an area to write a small summary of themselves.
+    * 2.18.3.	User profiles shall have an area with a selection of the highest rated posts.
 
-----2.18.3.	User profiles shall have an area with a selection of the highest rated posts.
+    * 2.18.4.	User profiles shall contain an optional profile picture.
 
-----2.18.4.	User profiles shall contain an optional profile picture.
+    * 2.18.5.	Users shall have a unique username.
 
-----2.18.5.	Users shall have a unique username.
+* 2.19.	Registered users shall be able to delete all or some of their previous contributions.
 
-2.19.	Registered users shall be able to delete all or some of their previous contributions.
+* 2.20.	Registered sers shall be able to select individual posts to delete.
 
-2.20.	Registered sers shall be able to select individual posts to delete.
+    * 2.20.1.	Users cannot recover any post that has been deleted.
 
-----2.20.1.	Users cannot recover any post that has been deleted.
+* 2.21.	Registered users shall be able to see the identity of their current site administrator and their contact info.
 
-2.21.	Registered users shall be able to see the identity of their current site administrator and their contact info.
+    * 2.21.1.	The current site administrator’s email and username shall be provided.
 
-----2.21.1.	The current site administrator’s email and username shall be provided.
+    * 2.21.2.	The current site administrator shall respond to questions and concerns within 24 hours of reception.
 
-----2.21.2.	The current site administrator shall respond to questions and concerns within 24 hours of reception.
+* 2.22.	Registered users shall be able to see the grades of other users in order to decide whether or not to trust their contributions.
 
-2.22.	Registered users shall be able to see the grades of other users in order to decide whether or not to trust their contributions.
+    * 2.22.1.	User grades shall be visible at the top of the user page.
 
-----2.22.1.	User grades shall be visible at the top of the user page.
+    * 2.22.2.	Users cannot hide their grades.
 
-----2.22.2.	Users cannot hide their grades.
+    * 2.22.3.	Users cannot modify their own grades.
 
-----2.22.3.	Users cannot modify their own grades.
+* 2.23.	Registered users shall be able to see their highest graded posts on their profile page so that the other users can see their top-rated contributions.
 
-2.23.	Registered users shall be able to see their highest graded posts on their profile page so that the other users can see their top-rated contributions.
+* 2.23.1.	Users shall be able to curate the shown posts.
 
-2.23.1.	Users shall be able to curate the shown posts.
+    * 2.23.2.	Users can turn this feature on or off.
 
-----2.23.2.	Users can turn this feature on or off.
+    * 2.23.3.	Interested users can click the posts to link to the actual discussion page.
 
-----2.23.3.	Interested users can click the posts to link to the actual discussion page.
+* 2.24.	Registered users shall be able to deactivate their account.
 
-2.24.	Registered users shall be able to deactivate their account.
+* 2.25.	Registered users shall be able to delete their account
 
-2.25.	Registered users shall be able to delete their account
+* 2.26.	System administrators shall be able to ban users who contribute meaningless content to topics or spam topics.
 
-2.26.	System administrators shall be able to ban users who contribute meaningless content to topics or spam topics.
+    * 2.26.1.	System administrators shall receive notifications when a post or user gets highly negative ratings.
 
-----2.26.1.	System administrators shall receive notifications when a post or user gets highly negative ratings.
+    * 2.26.2.	System administrators shall be able to appoint other administrators with varying privileges.
 
-----2.26.2.	System administrators shall be able to appoint other administrators with varying privileges.
+    * 2.26.3.	System administrators shall be able to ban users via IP or username
 
-----2.26.3.	System administrators shall be able to ban users via IP or username
+    * 2.26.4.	System administrators shall be able to permanently ban or suspend users.
 
-----2.26.4.	System administrators shall be able to permanently ban or suspend users.
+* 2.27.	Users shall be able to recommend some topics, tweets or entries.
 
-2.27.	Users shall be able to recommend some topics, tweets or entries.
+    * 2.27.1.	Recommendations shall be made to specific people or be broadcast from the user page.
 
-----2.27.1.	Recommendations shall be made to specific people or be broadcast from the user page.
+    * 2.27.2.	Users shall be able to share/recommend content via other media such as email or social networks.
 
-----2.27.2.	Users shall be able to share/recommend content via other media such as email or social networks.
+    * 2.27.3.	Users shall be able to see the number of times a post is recommended.
 
-----2.27.3.	Users shall be able to see the number of times a post is recommended.
+* 2.28.	Users shall be able to see trending topics
 
-2.28.	Users shall be able to see trending topics
+    * 2.28.1.	Users shall be able to see trending topics  and posts according to their popularity
 
-----2.28.1.	Users shall be able to see trending topics  and posts according to their popularity
+    * 2.28.2.	Users shall be able to see trending topics on their homepage or on a separate section called trending topics.
 
-----2.28.2.	Users shall be able to see trending topics on their homepage or on a separate section called trending topics.
+    * 2.28.3.	Users shall be able to see trending topics based on location.
 
-----2.28.3.	Users shall be able to see trending topics based on location.
+* 2.29.	Users shall be able to change the time resolution of the recommended content.
 
-2.29.	Users shall be able to change the time resolution of the recommended content.
+* 2.30.	Users shall be able to receive recommendations about other topics and users.
 
-2.30.	Users shall be able to receive recommendations about other topics and users.
+    * 2.30.1.	Users shall be able to see recommendations spontaneously after each login.
 
-----2.30.1.	Users shall be able to see recommendations spontaneously after each login.
+    * 2.30.2.	Users shall be able to ask for more recommendations at any time.
 
-----2.30.2.	Users shall be able to ask for more recommendations at any time.
+* 2.31.	Administrators shall be able to access to insider information
 
-2.31.	Administrators shall be able to access to insider information
+    * 2.31.1.	Administrators shall be able to access to popular topics
 
-----2.31.1.	Administrators shall be able to access to popular topics
+    * 2.31.2.	Administrators shall be able to access to the total number of users
 
-----2.31.2.	Administrators shall be able to access to the total number of users
-
-----2.31.3.	Administrators shall be able to access to the top searches
+    * 2.31.3.	Administrators shall be able to access to the top searches
 
 ####Non-functional Requirements
