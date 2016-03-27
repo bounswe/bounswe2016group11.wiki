@@ -31,6 +31,8 @@
 * User enters related tag or tags to the content.
 * User shares the post or topic.
 
+![Tagging](https://github.com/bounswe/bounswe2016group11/blob/master/photos/tagging%20sequence%20diagram.jpeg)
+
 ### Sequence Diagram 3
 
 **Actor:**  Registered User
