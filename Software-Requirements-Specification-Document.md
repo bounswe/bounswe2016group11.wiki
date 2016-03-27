@@ -1,6 +1,6 @@
 ##Software Requirements Specification Document
 ###1.     Introduction   
-1.1 Purpose
+**1.1 Purpose**
 
 The purpose of this document is to present a detailed description of the Collaborative Concept Mapping and Discovery System. It will explain the purpose and features of the system, the interfaces of the system, what it shall do, the constraints under which it should operate and how the system shall react to external stimuli. This document is intended for both the stakeholders and the developers of the system.
  
