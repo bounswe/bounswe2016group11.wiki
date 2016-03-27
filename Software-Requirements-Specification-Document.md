@@ -44,6 +44,8 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
 ###2. Requirements
 
+###Funtional Requirements
+
 2.1.	Any registered user shall be able to introduce topics (topics are the main structures under which the content on the system is organized - see Definitions).
 
 ----2.1.1.	 While introducing a topic, the user shall be allowed to contribute a content to start the discussion (to see what a “content” may consist of, See requirement 2.2.1).
@@ -269,3 +271,5 @@ searching, see Requirements 2.8 and 2.9).
 ----2.31.2.	Administrators shall be able to access to the total number of users
 
 ----2.31.3.	Administrators shall be able to access to the top searches
+
+###Non-functional Requirements
