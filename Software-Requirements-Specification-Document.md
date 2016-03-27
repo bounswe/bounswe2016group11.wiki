@@ -274,9 +274,9 @@ searching, see Requirements 2.9 and 2.10).
 
 * **2.25. Accessability** 
 
-    * 2.25.1 The system should be implemented as both Android application and web application.
-    * 2.25.2 The web application shall be supported by Google Chrome,Mozilla Firefox,Safari and Internet Explorer.
-    * 2.25.3 The system shall work 7 days 24 hours except the maintenance periods.
+    * 2.25.1. The system should be implemented as both Android application and web application.
+    * 2.25.2. The web application shall be supported by Google Chrome,Mozilla Firefox,Safari and Internet Explorer.
+    * 2.25.3. The system shall work 7 days 24 hours except the maintenance periods.
 
 * **2.26. Security**
     * 2.26.1. The system shall assure the safety of the credentials of the users by using a hashing algorithm.
