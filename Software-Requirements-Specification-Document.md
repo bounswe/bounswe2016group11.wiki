@@ -14,11 +14,11 @@ This project involves building a crowdsourcing application to create a collabora
 
 The primary mission of the Collaborative Concept Mapping and Discovery project is to provide collection of information about inter-related subjects across users from around the world and supporting an interface that provides visualization of these subjects. In addition to a web client, the application shall have a mobile client. An API shall be developed in order to allow interface with the server. 
 
-----**1.3.2 Product Functions**
+> **1.3.2 Product Functions**
 
 The users of the system shall be capable of seeing concepts as a graph where a central node is placed so as to represent a primary concept that may be a trending concept or a concept which the user has intendedly searched for and each other node of the graph represents related concepts to the primary concept. A user of this system shall be capable of having a profile, introducing new concepts, relating an existing concept to another one, grading posts and other users, tagging a post. The system shall be capable of doing semantic search to access topics or posts, and a recommendation system shall be in place to attract users to topics that they possibly would be interested in. 
          
-----**1.3.3 User characteristics**
+> **1.3.3 User characteristics**
 
 Collaborative Concept Mapping and Discovery system shall be able available to any user who is interested using the system. So the user profile shall include a variety of profiles ranging from everyday users who would just be interested in browsing the system for content that they might be interested or to catch up with a news development, to professionals with highly specific interest into area-related discussions.
 
