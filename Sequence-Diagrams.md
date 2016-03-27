@@ -38,11 +38,10 @@
 
 **Preconditions:** 
 * User is creating a post or a topic
-* Registered user enters a tag to the topic.
-* If it is a tag the tag is not obligatory, because it is related to a topic, which has tags, already.
+* User has entered at least one tag
 
 **Steps**
 * User opens the GUI of the application.
 * User creates a topic or a post.
-* If it is a topic, user enters a tag .
-* System pops up recommended tags for the post or the topic.
+* User enters related tag or tags to the content.
+* User shares the post or topic.
