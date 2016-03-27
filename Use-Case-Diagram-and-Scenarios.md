@@ -1,4 +1,4 @@
-**## Use Case Diagram**
+# **Use Case Diagram**
 
 Use Case Diagram of our project is designed in a way that there are three possible actors who can perform several use cases which can be seen in detail from the diagram.
 
@@ -33,6 +33,6 @@ _Prerequirement(includes)_: Enter reason
 
 ![Use Case Diagram](https://github.com/bounswe/bounswe2016group11/blob/master/photos/UseCaseDiagram.jpeg)
 
-**# Use Case Scenarios**
+# ** Use Case Scenarios**
 
 -DENIZ
