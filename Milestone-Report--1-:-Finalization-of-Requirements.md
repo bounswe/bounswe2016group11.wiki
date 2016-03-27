@@ -1,8 +1,8 @@
-MILESTONE REPORT : Finalization of Requirements
+**MILESTONE: Finalization of Requirements**
 
-DUE :  30.03.2016 
+**DUE :  30.03.2016 **
 
-PROGRESS: 100%
+**PROGRESS: 100%**
 
     
 * In the Requirements Finalization milestone, Responsibility Assignment Matrix, Communication Plan, Project Plan and Requirements have been finalized. 
