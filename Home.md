@@ -8,7 +8,9 @@ Collaborative Concept Mapping and Discovery
 We are aiming to build a crowdsourcing application to create a collaborative filtering of information/views from the knowledge of the people. Please go to our [project description page](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description) to learn more about our project.
 
 ##Project Assignments##
- 
+
+**Assignment 4: UML Diagrams
+
 **Assignment 3: Requirements and Initial Plan**
 
 [Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)  
