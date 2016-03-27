@@ -29,10 +29,10 @@ _Prerequirement(includes)_: Enter reason
 
 [LucidChart - Group 11 Use Case Diagram](https://www.lucidchart.com/invitations/accept/da2049ed-475d-4349-a13e-062c57fcfc26)
 
-**Alternatively, you can take a look at our diagram here: **
+**Alternatively, you can take a look at our diagram here:**
 
 ![Use Case Diagram](https://github.com/bounswe/bounswe2016group11/blob/master/photos/UseCaseDiagram.jpeg)
 
-# ** Use Case Scenarios**
+#**Use Case Scenarios**
 
 -DENIZ
