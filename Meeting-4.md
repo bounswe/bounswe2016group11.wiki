@@ -706,6 +706,23 @@ Item 4: Distribution of tasks for Assignment 4<o:p></o:p></span></h4>
   <p class=MsoNormal><o:p>&nbsp;</o:p></p>
   </td>
  </tr>
+<tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:.7in'>
+  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+  
+  </span></span></span><![endif]>Review and further editing of deliverables</p>
+  </td>
+  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+  <p class=MsoNormal>&Ouml;zg&uuml;r Akyaz&#305;</span></p>
+<p class=MsoNormal>All team members</p>
+  </td>
+  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+  <p class=MsoNormal>23:59, March 29, Tuesday </p>
+  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
+  </td>
+ </tr>
 
 </table>
 
