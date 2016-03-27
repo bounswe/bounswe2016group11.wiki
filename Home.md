@@ -19,6 +19,7 @@ We are aiming to build a crowdsourcing application to create a collaborative fil
 
 [Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)  
 [Initial Plan](https://github.com/bounswe/bounswe2016group11/wiki/Initial-Plan-of-the-Project)
+[Milestone Report](https://github.com/bounswe/bounswe2016group11/wiki/Requirements-Milestone-Report)
 
 
 **Assignment 2: Themes/features, Personas, User Stories, Domain Analysis** 
