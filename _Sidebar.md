@@ -21,5 +21,11 @@
 ### Documentation
 ***
 
-* [Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)
-* [A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)  
+*[Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)  
+*[A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)  
+*[Video Review: Agile Scrum in Under 10 minutes](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-Agile-Scrum-in-Under-10-minutes)  
+*[Video Review: Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-Five-Dysfunctions-of-a-Team)  
+*[Video Review: Toyota Production System 5S Just, Just in Time, Kaisen](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-Toyota-Production-System---5S-Just,-Just-in-Time,-Kaisen)  
+*[Video Review: The Puzzle of Motivation](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-The-Puzzle-of-Motivation)   
+*[Team Work, Communication and Lifecycles](https://github.com/bounswe/bounswe2016group11/wiki/Team-Work,-Communication-and-Lifecycles)
+
