@@ -12,7 +12,10 @@
 * User enters a keyword to the search bar.
 * System searches the keyword in posts, titles, or users.
 * System returns the result to the user and shows the result.
- 
+
+![Search](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Search%20Diagram%20-%20New%20Page.jpeg)
+
+
 ### Sequence Diagram 2
 
 **Actor:**  Registered User
@@ -23,6 +26,7 @@
 * User is creating a post or a topic
 * Registered user enters a tag to the topic.
 * If it is a post, the tag is not obligatory because it is related to a topic so the post inherits the tags of its superiors.
+![Recommendations](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Recommendation%20Diagram%20-%20New%20Page.jpeg)
 
 **Steps**
 * User opens the GUI of the application.
