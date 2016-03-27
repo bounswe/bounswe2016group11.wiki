@@ -1,6 +1,6 @@
 # Software Development Project Plan
 
-Please see our Project Plan below. It is created by using Project Libre. Please keep in mind that this is the initial plan of our project, and it will definitely be updated.
+Please see our Project Plan below. It is created by using GanttPro. Please keep in mind that this is the initial plan of our project, and it will definitely be updated regularly.
 
 [GanttPro - Plan with the Gantt Chart](https://github.com/bounswe/bounswe2016group11/blob/master/Plan.xlsx)
 
