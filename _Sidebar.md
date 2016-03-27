@@ -18,12 +18,8 @@
 * [11.03.16] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-3)
 * [25.03.16] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-4)
 
-### Project Assignments
-***
 
-[Assignments](### Group 11 Members ***)
-
-### Documentation
+### Complementary Documentation
 ***
 
 * [Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)  
