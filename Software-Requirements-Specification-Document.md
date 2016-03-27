@@ -10,9 +10,9 @@ This project involves building a crowdsourcing application to create a collabora
 
 **1.3 Product Overview** 
 
-- **1.3.1 Product Perspective**
+- *1.3.1 Product Perspective**
 
-The primary mission of the Collaborative Concept Mapping and Discovery project is to provide collection of information about inter-related subjects across users from around the world and supporting an interface that provides visualization of these subjects. In addition to a web client, the application shall have a mobile client. An API shall be developed in order to allow interface with the server. 
+- The primary mission of the Collaborative Concept Mapping and Discovery project is to provide collection of information about inter-related subjects across users from around the world and supporting an interface that provides visualization of these subjects. In addition to a web client, the application shall have a mobile client. An API shall be developed in order to allow interface with the server. 
 
 ----1.3.2 Product Functions
 
