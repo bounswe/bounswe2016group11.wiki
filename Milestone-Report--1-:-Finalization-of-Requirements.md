@@ -1,6 +1,6 @@
 **MILESTONE: Finalization of Requirements**
 
-**DUE :  30.03.2016 **
+**DUE :  30.03.2016**
 
 **PROGRESS: 100%**
 
