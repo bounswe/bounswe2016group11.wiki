@@ -22,7 +22,7 @@
 **Preconditions:** 
 * User is creating a post or a topic
 * Registered user enters a tag to the topic.
-* If it is a tag the tag is not obligatory, because it is related to a topic, which has tags, already.
+* If it is a post, the tag is not obligatory because it is related to a topic so the post inherits the tags of its superiors.
 
 **Steps**
 * User opens the GUI of the application.
