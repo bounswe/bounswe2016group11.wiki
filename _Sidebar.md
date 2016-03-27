@@ -21,7 +21,7 @@
 ### Project Description
 ***
 
-* [Project Name and Description]()
+* [Project Name and Description](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description)
 
 ### Documentation
 ***
