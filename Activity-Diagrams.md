@@ -5,7 +5,7 @@
 ### Activity Diagram 1: General Overview
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20-%20Activity%20Diagram%20-%20Main%20Activity%20Diagram.png?raw=true)
 ### Activity Diagram 2: Login/Signup
-![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20-%20Activity%20Diagram%20-%20Login_Signup.png?raw=true)
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20-%20Activity%20Diagram%20-%20Login_Signup3.png?raw=true)
 ### Activity Diagram 3: Introduce a Topic
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20-%20Activity%20Diagram%20-%20Introduce%20a%20topic.png?raw=true)
 ### Activity Diagram 4: Search for a Topic or Post
