@@ -707,6 +707,18 @@ Item 4: Distribution of tasks for Assignment 4<o:p></o:p></span></h4>
   </td>
  </tr>
 
+ </span></span></span><![endif]>Reviewing and further editing of deliverables</p>
+  </td>
+  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+  <p class=MsoNormal>All team members</span></p>
+  </td>
+  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+  <p class=MsoNormal>23:59, March 29, Tuesday </p>
+  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
+  </td>
+ </tr>
 </table>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
