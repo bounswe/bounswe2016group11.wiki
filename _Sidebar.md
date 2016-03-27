@@ -19,7 +19,7 @@
 * [25.03.16] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-4)
 
 
-### Complementary Documentation
+### Documentation
 ***
 
 * [Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)  
