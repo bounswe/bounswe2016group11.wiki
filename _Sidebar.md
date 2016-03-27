@@ -18,6 +18,10 @@
 * [11.03.16] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-3)
 * [25.03.16] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-4)
 
+### Project Description
+***
+
+* [Project Name and Description]()
 
 ### Documentation
 ***
