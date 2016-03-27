@@ -1,6 +1,5 @@
 
-# Group 11 Members
-***
+# Group 11 Members***
 
 * [Büşra Öziş](Büşra Öziş)
 * [Deniz Çelik](Deniz Çelik)
