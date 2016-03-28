@@ -35,4 +35,44 @@ _Prerequirement(includes)_: Enter reason
 
 #**Use Case Scenarios**
 
--DENIZ
+For our use case scenarios, an emphasis was placed on the most crucial use cases: Recommendation, Search and Tagging of Related Topics.
+
+Relevant Abbreviations:
+
+**GU**: **G**uest **U**ser
+
+**RLU**: **R**egistered and **L**ogged in **U**ser
+
+**OP**: **O**wner of **P**ost
+
+**WB**: **W**e**b**site
+
+**MA**: **M**obile **A**pplication
+
+
+RLU-MA: | Recommendation |
+--- | --- 
+Actors | Registered and Logged in User, mobile application 
+Description | A logged in user may want to see similar recommended topics to the ones he has viewed recently. The information transmitted will be a list of recommended topics of variable length.
+Data | List of recommended topics
+Stimulus | Recommendations are turned on in user settings and the user can view the recommended topics area.
+Response | User is directed to the topic page selected from the list.
+Comments | The logged in user will have more personalized recommendations versus a guest user. A user must be able to turn this function on or off.
+
+GU-WB: | Search |
+--- | --- 
+Actors | Guest User, project website
+Description | A guest user may want to search the website in order to see topics that he finds interesting. The returned information can be sorted by multiple factors, including location, accuracy and views.
+Data | Topics that relate to the inputted search term(s).
+Stimulus | Guest user enters the term(s) they would like to use to find topics in a search bar, along with a drop-down menu for sorting preference.
+Response | User is directed to a search page containing a list of topics that were found to be relevant to the provided terms.
+Comments | The drop-down menu of sorting preferences will contain user specific options(my location, my posts, etc.) for registered and logged in users but not for guest users.
+
+OP-WB: | Tagging |
+--- | --- 
+Actors | owner of the post, website
+Description | A logged in user who has recently posted a topic, may want to add a tag that he has just though of to his original post. The information added my be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject more rich with new information.
+Data | A tag determined by the poster
+Stimulus | User command issued by the original poster on the original post.
+Response | Confirmation that the tag has been added to the post.
+Comments | Anybody can add tags to a post; in this case the focus is placed on the owner of the post rather than a user who has read the post. 
