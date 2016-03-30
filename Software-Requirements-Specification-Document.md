@@ -272,7 +272,7 @@ searching, see Requirements 2.9 and 2.10).
 
 ####Non-functional Requirements
 
-* **2.25. Accessability** 
+* **2.25. Accessibility** 
 
     * 2.25.1. The system should be implemented as both Android application and web application.
     * 2.25.2. The web application shall be supported by Google Chrome,Mozilla Firefox,Safari and Internet Explorer.
@@ -280,9 +280,22 @@ searching, see Requirements 2.9 and 2.10).
 
 * **2.26. Security**
     * 2.26.1. The system shall assure the safety of the credentials of the users by using a hashing algorithm.
+    * 2.26.2. The system shall encrypt user passwords.
+    * 2.26.3. The system shall block any possible malicious access.
+    * 2.26.4. The system shall recover itself in any case of crash.
 
 * **2.27. Efficiency**
-    * 2.27.1. Minimum average response time of system and application shall be obtained.
+    * 2.27.1. Minimum average response time of system and application shall be at most 2.5 seconds.
 
-* **2.28. Usability**
-    * 2.28.1. The graphical user interface shall not be complicated and shall be well-formed.
+* **2.28. Design & Usability**
+    * 2.28.1. The graphical user interface of the system shall be compatible with 2560x1600 ,1920x1200, 1680x1050,1024x768 800x600 and RGB screens.
+    * 2.28.2. The graphical user interface of the system shall have dynamic page layout.
+    * 2.28.3. The system shall have 100 help windows.
+    * 2.28.3. The system shall be available for programmable function keys.
+    * 2.28.4. The content of any text in the system shall not exceed 10000 characters.
+
+* **2.29. Scalability**
+    * 2.29.1. The system shall be able to accommodate 250000 users at a time.
+    * 2.29.2. The system shall make an average of 3 mio transactions per minute.
+
+  
