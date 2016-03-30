@@ -3,7 +3,7 @@
 **Important Note**: Diagram 1 provides the general overview of the system for registered users. Those activities that have an asterisk (*) over them are described in detail in Diagrams 2 through 9. Diagram 10 describes the limited functionality the site offers to unregistered users.
 
 ### Activity Diagram 1: General Overview
-![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20_%20Activity%20Diagram%20-%20Main%20Activity%20Diagram.png?raw=true)
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20-%20Activity%20Diagram%20_%20Main%20Activity%20Diagram.png?raw=true)
 ### Activity Diagram 2: Login/Signup
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20-%20Activity%20Diagram%20-%20Login_Signup3.png?raw=true)
 ### Activity Diagram 3: Introduce a Topic
