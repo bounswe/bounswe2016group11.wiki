@@ -10,7 +10,7 @@ Please see our Project Plan below. It is created by using GanttPro. Please keep 
 
 You can see the roles of the team members for each activity easily from the excel file: [Responsibility Assignment Matrix]  (https://github.com/bounswe/bounswe2016group11/blob/master/Responsibility%20Assignment%20Matrix.xlsx) 
 
-![Screenshot](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Screenshot%20(183).png)
+![Screenshot](https://github.com/bounswe/bounswe2016group11/blob/master/photos/RAM.png)
 
 # Communication Plan
 
