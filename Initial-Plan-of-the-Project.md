@@ -2,9 +2,9 @@
 
 Please see our Project Plan below. It is created by using GanttPro. Please keep in mind that this is the first updated initial plan of our project, and it will definitely be updated regularly.
 
-To see our full plan, click [here](https://raw.githubusercontent.com/bounswe/bounswe2016group11/master/photos/gantt-chart.png). To download the Excel version, click [here](https://github.com/bounswe/bounswe2016group11/blob/master/Plan.xlsx).
+To see our full plan, click [here](https://raw.githubusercontent.com/bounswe/bounswe2016group11/master/photos/gantt-chart-full.png). To download the Excel version, click [here](https://github.com/bounswe/bounswe2016group11/blob/master/Plan.xlsx).
 
-![Screenshot](https://github.com/bounswe/bounswe2016group11/blob/master/photos/gantt-chart-full.png)
+![Screenshot](https://github.com/bounswe/bounswe2016group11/blob/master/photos/gantt-chart.png)
 
 # Responsibility Assignment Matrix
 
