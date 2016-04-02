@@ -7,33 +7,32 @@ Collaborative Concept Mapping and Discovery
 
 We are aiming to build a crowdsourcing application to create a collaborative filtering of information/views from the knowledge of the people. Please go to our [project description page](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description) to learn more about our project.
 
-##Project Assignments##
+##Project Developments##
 
-**Assignment 4: UML Diagrams**  
+**Development 5: Mockups and Design Review of Group 4**
+ 
+**Development 4: UML Diagrams**  
 
-[Class Diagram](https://github.com/bounswe/bounswe2016group11/wiki/Class-Diagram)
+[Class Diagram](https://github.com/bounswe/bounswe2016group11/wiki/Class-Diagram)  
+[Use Case Diagram and Scenarios](https://github.com/bounswe/bounswe2016group11/wiki/Use-Case-Diagram-and-Scenarios)  
+[Activity Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Activity-Diagrams)  
+[Sequence Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Sequence-Diagrams)  
 
-[Use Case Diagram and Scenarios](https://github.com/bounswe/bounswe2016group11/wiki/Use-Case-Diagram-and-Scenarios)
-
-[Activity Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Activity-Diagrams)
-
-[Sequence Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Sequence-Diagrams)
-
-**Assignment 3: Requirements and Initial Plan**
+**Development 3: Requirements and Initial Plan**
 
 [Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)  
 [Initial Plan - Updated](https://github.com/bounswe/bounswe2016group11/wiki/Initial-Plan-of-the-Project)    
 [Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--1-:-Finalization-of-Requirements)
 
 
-**Assignment 2: Themes/features, Personas, User Stories, Domain Analysis** 
+**Development 2: Themes/features, Personas, User Stories, Domain Analysis** 
 
 [Themes](https://github.com/bounswe/bounswe2016group11/wiki/Themes)  
 [User Stories](https://github.com/bounswe/bounswe2016group11/wiki/User-stories)  
 [Personas](https://github.com/bounswe/bounswe2016group11/wiki/Personas)  
 [Domain Analysis](https://github.com/bounswe/bounswe2016group11/wiki/Domain-Analysis)  
 
-**Assignment 1: Team and Infrastructure Work** 
+**Development 1: Team and Infrastructure Work** 
 
 [Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)  
 [A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)  
@@ -44,6 +43,7 @@ Also: See our member pages and group meeting minutes below.
 2. [Meeting 2 - 04.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-2)
 3. [Meeting 3 - 11.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-3)
 4. [Meeting 4 - 25.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-4)
+5. [Meeting 5 - 01.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-5)
 
 ## Group 11 Members ##
 * [Büşra Öziş](Büşra Öziş)
