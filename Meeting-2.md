@@ -508,14 +508,7 @@ table.MsoTableGrid
   "Times New Roman"'><o:p></o:p></span>
   
   </td>
-  <td width="0%" valign=center style='width:.08%;padding:0in 0in 0in 0in;
-  height:26.55pt'>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
-  <td width="0%" valign=bottom style='width:.08%;padding:0in 0in 0in 0in;
-  height:26.55pt'>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
+
   <td width="70%" valign=center style='width:70%;padding:0in 0in 0in 0in;
   height:26.55pt'>
   <h3><span style='mso-fareast-font-family:"Times New Roman"'>Type of meeting: </span></h3><span
@@ -523,10 +516,7 @@ table.MsoTableGrid
   and Decision-making</span><span style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
 
   </td>
-  <td width="50%" valign=center style='width:.06%;padding:0in 0in 0in 0in;
-  height:26.55pt'>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
+
  </tr>
  <tr style='mso-yfti-irow:1;mso-yfti-lastrow:yes;page-break-inside:avoid;
   height:30.85pt'>
