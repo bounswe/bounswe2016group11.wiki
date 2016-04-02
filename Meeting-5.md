@@ -564,19 +564,23 @@ padding:0in 0in 1.0pt 0in'>
 name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
 style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: Overview of the new customer requests and review of current progress toward the next milestone<o:p></o:p></span></span></h5>
 
+<h5 style='line-height:150%'><a name=MinuteTopicSection></a><a
+name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
+style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 2: Overview of new, customer provided inofrmation on Maven and Git<o:p></o:p></span></span></h5>
+
 <h5 style='line-height:150%'><span style='mso-bookmark:MinuteTopicSection'><a
 name=MinuteDiscussion></a><a name=MinuteActionItems></a><span style='mso-fareast-font-family:
-"Times New Roman"'>Agenda Item 2: Resolution of how "relationships" and "tags" should exist and interrelate in the project sturcture <o:p></o:p></span></span></h5>
+"Times New Roman"'>Agenda Item 3: Resolution of how "relationships" and "tags" should exist and interrelate in the project sturcture <o:p></o:p></span></span></h5>
 
 <h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 3: The review of Group 4's progresss<o:p></o:p></span></h5>
+Item 4: The review of Group 4's progresss<o:p></o:p></span></h5>
 
 <h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 4: Further distribution of tasks regarding the creation of mock-ups and commentary of Group 4's work<o:p></o:p></span></h5>
+Item 5: Further distribution of tasks regarding the creation of mock-ups and commentary of Group 4's work<o:p></o:p></span></h5>
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
-<p class=MsoNormal style='line-height:150%'>New customer requests were examined in light of the new customer requests. The team concluded that the team was on track regarding meeting the next milestone. The discussion of relationships and tasks evolved into a question for customers. The team felt the need for further clarification of application's structure before going on to the mock-ups, which led to a fruitful discussion. General overview and observation regarding Group 4's progress was made. After these discussions, the action items were concluded as below:</p>
+<p class=MsoNormal style='line-height:150%'>New customer requests were examined in light of the new customer requests. The team concluded that the team was on track regarding meeting the next milestone. The information provided on Maven and Git were discussed. The discussion of relationships and tasks evolved into a question for customers. The team felt the need for further clarification of application's structure before going on to the mock-ups, which led to a fruitful discussion. General overview and observation regarding Group 4's progress was made. After these discussions, the action items were concluded as below:</p>
 
 <table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;border:none;mso-border-alt:solid windowtext .75pt;
@@ -601,16 +605,16 @@ Item 4: Further distribution of tasks regarding the creation of mock-ups and com
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
   
-  </span></span></span><![endif]>Revision of requirements (Nonfunctional-Funtional, Bullet Points, Pruning redundancy)</p>
+  </span></span></span><![endif]>Corresponding with the customers in order to clarification the issue regarding the concepts of relationships and tags</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
    
-<p class=MsoNormal>B&uuml;&#351;ra &Ouml;zi&#351;</span></p>
+<p class=MsoNormal>All team members</span></p>
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, March 27, Sunday</p>
+  <p class=MsoNormal>In the meeting</p>
   </td>
   </td>
  </tr>
@@ -618,10 +622,12 @@ Item 4: Further distribution of tasks regarding the creation of mock-ups and com
  <tr style='mso-yfti-irow:2;height:.7in'>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  </span></span></span><![endif]>Revision of plans (Milestones, RAM)</p>
+  </span></span></span><![endif]>Preparing the first of review of Group 4's progress, especially modelling</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
+ <p class=MsoNormal>Merve</span><span class=SpellE>Cerit</p>
+  </td>
   <p class=MsoNormal>Mustafa <span class=SpellE>Do&#287;ukan </span><span class=SpellE>Ocak</p>
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
