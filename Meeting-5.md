@@ -576,7 +576,7 @@ Item 4: Further distribution of tasks regarding the creation of mock-ups and com
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
-<p class=MsoNormal style='line-height:150%'>The team d</p>
+<p class=MsoNormal style='line-height:150%'>New customer requests were examined in light of the new customer requests. The team concluded that the team was on track regarding meeting the next milestone. The discussion of relationships and tasks evolved into a question for customers. The team felt the need for further clarification of application's structure before going on to the mock-ups, which led to a fruitful discussion. General overview and observation regarding Group 4's progress was made. After these discussions, the action items were concluded as below:</p>
 
 <table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;border:none;mso-border-alt:solid windowtext .75pt;
