@@ -631,7 +631,7 @@ Item 5: Further distribution of tasks regarding the creation of mock-ups and com
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, March 27, Sunday</p>
+  <p class=MsoNormal>23.59, April 03, Sunday</p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:3;height:.7in'>
@@ -639,33 +639,32 @@ Item 5: Further distribution of tasks regarding the creation of mock-ups and com
   height:.7in'>
 
   </span></span></span><![endif]><span
-  style='mso-spacerun:yes'>&nbsp;</span>Preparing use-case diagrams and scenarios for search, recommendation and tagging use cases</p>
+  style='mso-spacerun:yes'>&nbsp;</span>Preparing the mock up for the home page and related functions</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-<p class=MsoNormal><span class=SpellE>Deniz Eren &Ccedil;elik</span></p>
-<p class=MsoNormal>Merve Cerit</span></p>
+<p class=MsoNormal>Mustafa Erdoğan</span></p>
   
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, March 27, Sunday</p>
+  <p class=MsoNormal>23.59, April 03, Sunday</p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:4;height:.7in'>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
 
-  </span></span></span><![endif]>Preparing activity diagram</p>
+  </span></span></span><![endif]>Preparing the mock up for topic creation</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-<p class=MsoNormal>Melih Barsbey</span></p>
-  <p class=MsoNormal></span>Mehmet <span class=SpellE>&Ouml;zdemir</span>
+<p class=MsoNormal>Özgür Akyazı</span></p>
+
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, March 27, Sunday</p>
+  <p class=MsoNormal>23.59, April 03, Sunday</p>
   <p class=MsoNormal><o:p>&nbsp;</o:p></p>
   <p class=MsoNormal><o:p>&nbsp;</o:p></p>
   </td>
@@ -674,16 +673,49 @@ Item 5: Further distribution of tasks regarding the creation of mock-ups and com
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
   
-  </span></span></span><![endif]>Preparing sequence diagrams for search, recommendation and tagging</p>
+  </span></span></span><![endif]>Preparing the mock up for navigation among topics and posting under topics</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>&Ouml;zg&uuml;r Akyaz&#305;</span></p>
-<p class=MsoNormal>Mustafa <span class=SpellE>Erdo&#287;an</span></p>
+  <p class=MsoNormal>Deniz Eren Çelik</span></p>
+<p class=MsoNormal>Melih Barsbey</span></p>
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23:59, March 27, Sunday </p>
+  <p class=MsoNormal>23.59, April 03, Sunday</p>
+  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
+  </td>
+ </tr>
+<tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:.7in'>
+  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+
+  </span></span></span><![endif]>Preparing the mock up for search function</p>
+  </td>
+  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+  <p class=MsoNormal>Büra Öziş</span></p>
+  </td>
+  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+  <p class=MsoNormal>23.59, April 03, Sunday</p>
+  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
+  </td>
+ </tr>
+<tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:.7in'>
+  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'> 
+
+ 
+  </span></span></span><![endif]>Preparing the mock up for user pages and related functions</p>
+  </td>
+  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+  <p class=MsoNormal>Büra Öziş</span></p>
+  </td>
+  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+  <p class=MsoNormal>23.59, April 03, Sunday</p>
   <p class=MsoNormal><o:p>&nbsp;</o:p></p>
   </td>
  </tr>
@@ -699,7 +731,7 @@ Item 5: Further distribution of tasks regarding the creation of mock-ups and com
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23:59, March 29, Tuesday </p>
+  <p class=MsoNormal>23:59, April 05, Tuesday </p>
   <p class=MsoNormal><o:p>&nbsp;</o:p></p>
   </td>
  </tr>
