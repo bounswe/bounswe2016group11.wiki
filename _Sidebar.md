@@ -1,10 +1,10 @@
 ### Home
-***
+
 
 * [Home](https://github.com/bounswe/bounswe2016group11/wiki)
 
 ### Group 11 Members
-***
+
 
 * [Büşra Öziş](Büşra Öziş)
 * [Deniz Çelik](Deniz Çelik)
