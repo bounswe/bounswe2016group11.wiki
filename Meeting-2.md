@@ -584,19 +584,19 @@ padding:0in 0in 1.0pt 0in'>
 
 </div>
 
-<h4 style='line-height:150%'><a name=MinuteTopicSection></a><a
+<h5 style='line-height:150%'><a name=MinuteTopicSection></a><a
 name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
-style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: General Overview of the Project “Collaborative Concept Mapping and Discovery”<o:p></o:p></span></span></h4>
+style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: General Overview of the Project “Collaborative Concept Mapping and Discovery”<o:p></o:p></span></span></h5>
 
-<h4 style='line-height:150%'><span style='mso-bookmark:MinuteTopicSection'><a
+<h5 style='line-height:150%'><span style='mso-bookmark:MinuteTopicSection'><a
 name=MinuteDiscussion></a><a name=MinuteActionItems></a><span style='mso-fareast-font-family:
-"Times New Roman"'>Agenda Item 2: Quick Overview of the last lecture of CmpE352 <o:p></o:p></span></span></h4>
+"Times New Roman"'>Agenda Item 2: Quick Overview of the last lecture of CmpE352 <o:p></o:p></span></span></h5>
 
-<h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 3: Dividing the Project into themes<o:p></o:p></span></h4>
+<h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
+Item 3: Dividing the Project into themes<o:p></o:p></span></h5>
 
-<h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 4: Distribution of tasks for Assignment 2<o:p></o:p></span></h4>
+<h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
+Item 4: Distribution of tasks for Assignment 2<o:p></o:p></span></h5>
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
