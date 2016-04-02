@@ -626,8 +626,7 @@ Item 5: Further distribution of tasks regarding the creation of mock-ups and com
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
- <p class=MsoNormal>Merve</span><span class=SpellE>Cerit</p>
-  </td>
+ <p class=MsoNormal>Merve </span><span class=SpellE>Cerit</p>
   <p class=MsoNormal>Mustafa <span class=SpellE>Do&#287;ukan </span><span class=SpellE>Ocak</p>
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
