@@ -562,21 +562,21 @@ padding:0in 0in 1.0pt 0in'>
 
 <h5 style='line-height:150%'><a name=MinuteTopicSection></a><a
 name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
-style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: General Overview of the Last Lecture and PS<o:p></o:p></span></span></h5>
+style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: Overview of the new customer requests and review of current progress toward the next milestone<o:p></o:p></span></span></h5>
 
 <h5 style='line-height:150%'><span style='mso-bookmark:MinuteTopicSection'><a
 name=MinuteDiscussion></a><a name=MinuteActionItems></a><span style='mso-fareast-font-family:
-"Times New Roman"'>Agenda Item 2: Discussion of use-case scenarios<o:p></o:p></span></span></h5>
+"Times New Roman"'>Agenda Item 2: Resolution of how "relationships" and "tags" should exist and interrelate in the project sturcture <o:p></o:p></span></span></h5>
 
 <h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 3: Discussion of milestones<o:p></o:p></span></h5>
+Item 3: The review of Group 4's progresss<o:p></o:p></span></h5>
 
 <h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 4: Distribution of tasks for Assignment 4<o:p></o:p></span></h5>
+Item 4: Further distribution of tasks regarding the creation of mock-ups and commentary of Group 4's work<o:p></o:p></span></h5>
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
-<p class=MsoNormal style='line-height:150%'>Action items are concluded as below.</p>
+<p class=MsoNormal style='line-height:150%'>The team d</p>
 
 <table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;border:none;mso-border-alt:solid windowtext .75pt;
