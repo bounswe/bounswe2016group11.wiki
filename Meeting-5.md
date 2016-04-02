@@ -515,11 +515,6 @@ table.MsoTableGrid
   style='mso-fareast-font-family:"Times New Roman";font-weight:normal'>Brainstorming
   and Decision-making</span><span style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
 
-  </td>
-  <td width="50%" valign=center style='width:.06%;padding:0in 0in 0in 0in;
-  height:26.55pt'>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
  </tr>
  <tr style='mso-yfti-irow:1;mso-yfti-lastrow:yes;page-break-inside:avoid;
   height:30.85pt'>
@@ -539,11 +534,6 @@ table.MsoTableGrid
 style=style='mso-bookmark:MinuteTopicSection';font-weight:normal;mso-bidi-font-weight:
 normal'> <span class=SpellE>Barsbey</span></span><span
   style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
-  </td>
-  <td width="0%" valign=bottom style='width:.06%;padding:0in 0in 0in 0in;
-  height:30.85pt'>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
  </tr>
 </table>
 
