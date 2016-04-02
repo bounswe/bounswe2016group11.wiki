@@ -446,6 +446,7 @@ table.MsoTableGrid
 
 <div class=WordSection1>
 
+
 <table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0 width="100%"
  style='width:100.0%;border-collapse:collapse;border:none;mso-border-bottom-alt:
  double windowtext 1.5pt;mso-yfti-tbllook:1184;mso-padding-alt:0in 0in 0in 0in;
@@ -464,7 +465,7 @@ table.MsoTableGrid
    <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;page-break-inside:avoid;
     height:.25in'>
     <w:Sdt DocPart="C203DB7006FF470FBD6987043C7A4919" Calendar="t"
-     MapToDateTime="t" CalendarType="Gregorian" Date="2016-03-04T00:00:00Z"
+     MapToDateTime="t" CalendarType="Gregorian" Date="2016-02-12T00:00:00Z"
      Title="Date" SdtTag="Date" DateFormat="MMMM d, yyyy" Lang="EN-US"
      ID="807176084">
      <td width=700 valign=top style='width:20pt;padding:0in 0in 0in 0in;
@@ -474,6 +475,10 @@ table.MsoTableGrid
     </w:Sdt>
    </tr>
    <tr style='mso-yfti-irow:1;page-break-inside:avoid;height:.25in'>
+    <td width=700 valign=top style='width:249.45pt;padding:0in 0in 0in 0in;
+    height:.25in'>
+    <p class=MeetingInformation>Time: 17.30 &#8211; 19.30</p>
+    </td>
    </tr>
    <tr style='mso-yfti-irow:2;mso-yfti-lastrow:yes;page-break-inside:avoid;
     height:.25in'>
@@ -486,6 +491,7 @@ table.MsoTableGrid
   </table>
   </td>
  </tr>
+
 </table>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
