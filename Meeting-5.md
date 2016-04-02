@@ -576,11 +576,11 @@ name=MinuteDiscussion></a><a name=MinuteActionItems></a><span style='mso-fareast
 Item 4: The review of Group 4's progresss<o:p></o:p></span></h5>
 
 <h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 5: Further distribution of tasks regarding the creation of mock-ups and commentary of Group 4's work<o:p></o:p></span></h5>
+Item 5: Further distribution of tasks regarding the creation of mockups and commentary of Group 4's work on modelling<o:p></o:p></span></h5>
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
-<p class=MsoNormal style='line-height:150%'>New customer requests were examined in light of the new customer requests. The team concluded that the team was on track regarding meeting the next milestone. The information provided on Maven and Git were discussed. The discussion of relationships and tasks evolved into a question for customers. The team felt the need for further clarification of application's structure before going on to the mock-ups, which led to a fruitful discussion. General overview and observation regarding Group 4's progress was made. After these discussions, the action items were concluded as below:</p>
+<p class=MsoNormal style='line-height:150%'>New customer requests were examined in light of the new customer requests. The team concluded that the team was on track regarding meeting the next milestone. The information provided on Maven and Git were discussed. The discussion of relationships and tasks evolved into a question for customers. The team felt the need for further clarification of application's structure before going on to the mockups, which led to a fruitful discussion. General overview and observation regarding Group 4's progress on modeling was made. After these discussions, the action items were concluded as below:</p>
 
 <table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;border:none;mso-border-alt:solid windowtext .75pt;
@@ -639,7 +639,7 @@ Item 5: Further distribution of tasks regarding the creation of mock-ups and com
   height:.7in'>
 
   </span></span></span><![endif]><span
-  style='mso-spacerun:yes'>&nbsp;</span>Preparing the mock up for the home page and related functions</p>
+  style='mso-spacerun:yes'>&nbsp;</span>Preparing the mockup for the home page and related functions</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
@@ -655,7 +655,7 @@ Item 5: Further distribution of tasks regarding the creation of mock-ups and com
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
 
-  </span></span></span><![endif]>Preparing the mock up for topic creation</p>
+  </span></span></span><![endif]>Preparing the mockup for topic creation</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
@@ -673,7 +673,7 @@ Item 5: Further distribution of tasks regarding the creation of mock-ups and com
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
   
-  </span></span></span><![endif]>Preparing the mock up for navigation among topics and posting under topics</p>
+  </span></span></span><![endif]>Preparing the mockup for navigation among topics and posting under topics</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
@@ -690,7 +690,7 @@ Item 5: Further distribution of tasks regarding the creation of mock-ups and com
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
 
-  </span></span></span><![endif]>Preparing the mock up for search function</p>
+  </span></span></span><![endif]>Preparing the mockup for search function</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
@@ -707,7 +707,7 @@ Item 5: Further distribution of tasks regarding the creation of mock-ups and com
   height:.7in'> 
 
  
-  </span></span></span><![endif]>Preparing the mock up for user pages and related functions</p>
+  </span></span></span><![endif]>Preparing the mockup for user pages and related functions</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
