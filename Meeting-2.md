@@ -474,10 +474,6 @@ table.MsoTableGrid
     </w:Sdt>
    </tr>
    <tr style='mso-yfti-irow:1;page-break-inside:avoid;height:.25in'>
-    <td width=700 valign=top style='width:249.45pt;padding:0in 0in 0in 0in;
-    height:.25in'>
-    <p class=MeetingInformation>Time: 17.30 &#8211; 19:30</p>
-    </td>
    </tr>
    <tr style='mso-yfti-irow:2;mso-yfti-lastrow:yes;page-break-inside:avoid;
     height:.25in'>
