@@ -1,4 +1,4 @@
-### Sequence Diagram 1
+### Search Sequence Diagram 
 
 **Actor:**  Guest or Registered User
 
@@ -14,9 +14,9 @@
 * System returns the result to the user and shows the result.
 
 
-<img src="https://github.com/bounswe/bounswe2016group11/blob/master/photos/Search%20Diagram%20-%20New%20Page.jpeg" height=250 />
+<img src="https://github.com/bounswe/bounswe2016group11/blob/master/photos/Search%20Diagram%20-%20New%20Page.png" height=250 />
 
-### Sequence Diagram 2
+### Content Creation Sequence Diagram 
 
 **Actor:**  Registered User
 
@@ -34,7 +34,7 @@
 
 
 <img src="https://github.com/bounswe/bounswe2016group11/blob/master/photos/tagging%20sequence%20diagram.jpeg" height=250 />
-### Sequence Diagram 3
+### Recommendation Sequence Diagram 
 
 **Actor:**  Registered User
 
@@ -52,4 +52,4 @@
 * System pops up recommended tags for the post or the topic.
 
 
-<img src="https://github.com/bounswe/bounswe2016group11/blob/master/photos/Recommendation%20Diagram%20-%20New%20Page.jpeg" height=250 />
+<img src="https://github.com/bounswe/bounswe2016group11/blob/master/photos/Recommendation%20Diagram%20-%20New%20Page.png" height=250 />
