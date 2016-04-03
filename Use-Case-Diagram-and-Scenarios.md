@@ -53,7 +53,7 @@ Relevant Abbreviations:
 
 RLU-WB-MA: | Recommendation |
 --- | --- 
-Actors | Registered and Logged in User, Project Website or mobile application 
+Actors | Guest or Registered and Logged in User, Project Website or mobile application
 Description | A logged in user may want to see similar recommended topics to the ones he has viewed and posted recently as well as currently popular topics. The information transmitted shall be a number of topics presented visually as a map in the home screen.
 Data | A group of recommended topics
 Stimulus | Recommendations are turned on in user settings and the user can see them in the home page.
@@ -74,7 +74,7 @@ Post-Conditions|
 
 GU-WB-MA: | Search |
 --- | --- 
-Actors | Guest User, Project Website or mobile application
+Actors | Guest or Registered and Logged in User, Project Website or mobile application
 Description | A guest user may want to search the website in order to see topics that he finds interesting. The returned information can be sorted by multiple factors, including location, accuracy and views.
 Data | Topics that relate to the inputted search term(s).
 Stimulus | Guest user enters the term(s) they would like to use to find topics in a search bar, along with a drop-down menu for sorting preference.
@@ -85,7 +85,7 @@ Comments | The drop-down menu of sorting preferences will contain user specific 
 
 Use Case Name: | Search |
 --- | --- 
-Actors | Guest User, Project Website or mobile application
+Actors | Guest or Registered and Logged in User, Project Website or mobile application
 Pre-conditions | 
 Normal Flow of Events | 
 Extensions | 
@@ -106,7 +106,7 @@ Comments | Anybody can add tags to a post; in this case the focus is placed on t
 
 Use Case Name: | Tagging |
 --- | --- 
-Actors | Guest User, Project Website or mobile application
+Actors | Guest or Registered and Logged in User, Project Website or mobile application
 Pre-conditions | 
 Normal Flow of Events | 
 Extensions | 
