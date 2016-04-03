@@ -37,21 +37,11 @@ _Prerequirement(includes)_: Enter reason
 
 For our use case scenarios, an emphasis was placed on the most crucial use cases: Recommendation, Search and Tagging of Related Topics. Before the scenarios, one may also find the corresponding Use Case Descriptions below.
 
-Relevant Abbreviations:
-
-**GU**: **G**uest **U**ser
-
-**RLU**: **R**egistered and **L**ogged in **U**ser
-
-**WB**: **W**e**b**site
-
-**MA**: **M**obile **A**pplication
-
 ###Use Case Description: Recommendation
 
 Use Case Name: | Recommendation |
 --- | --- 
-Actors(Primary and Supporting) | GU, RLU, WB, MA
+Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application
 Description | A logged in user may want to see similar recommended topics to the ones he has viewed and posted recently as well as currently popular topics. The information transmitted shall be a number of topics presented visually as a map in the home screen.
 Data | A group of recommended topics
 Stimulus | Recommendations are turned on in user settings and the user can see them in the home page.
@@ -62,7 +52,7 @@ Comments | The logged in user shall have personalized recommendations, whereas a
 
 Use Case Name: | Recommendation|
 --- | --- 
-Actors(Primary and Supporting) | GU, RLU, WB, MA
+Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application
 Pre-conditions | 
 Normal Flow of Events | 
 Extensions | 
@@ -72,7 +62,7 @@ Post-Conditions|
 
 Use Case Name: | Search |
 --- | --- 
-Actors(Primary and Supporting) | GU, RLU, WB, MA
+Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application
 Description | A guest user may want to search the website in order to see topics that he finds interesting. The returned information can be sorted by multiple factors, including location, accuracy and views.
 Data | Topics that relate to the inputted search term(s).
 Stimulus | Guest user enters the term(s) they would like to use to find topics in a search bar, along with a drop-down menu for sorting preference.
@@ -83,7 +73,7 @@ Comments | The drop-down menu of sorting preferences will contain user specific 
 
 Use Case Name: | Search |
 --- | --- 
-Actors(Primary and Supporting) | GU, RLU, WB, MA
+Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application
 Pre-conditions | 
 Normal Flow of Events | 
 Extensions | 
@@ -93,7 +83,7 @@ Post-Conditions|
 
 Use Case Name: | Tagging |
 --- | --- 
-Actors(Primary and Supporting) | GU, RLU, WB, MA
+Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application
 Description | A logged in user who has recently posted a topic, may want to add a tag that he has just though of to his original post. The information added my be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject more rich with new information.
 Data | A tag determined by the poster
 Stimulus | User command issued by the original poster on the original post.
@@ -104,7 +94,7 @@ Comments | Anybody can add tags to a post; in this case the focus is placed on t
 
 Use Case Name: | Tagging |
 --- | --- 
-Actors(Primary and Supporting) | GU, RLU, WB, MA
+Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application
 Pre-conditions | 
 Normal Flow of Events | 
 Extensions | 
