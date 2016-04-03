@@ -49,6 +49,7 @@ Relevant Abbreviations:
 
 **MA**: **M**obile **A**pplication
 
+##Description of the Use Cases
 
 RLU-WB-MA: | Recommendation |
 --- | --- 
