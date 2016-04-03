@@ -50,6 +50,8 @@ RLU-WB-MA: | Recommendation |
 
 ###Use Case Scenario: Recommendation
 
+Use Case Name: | Recommendation |
+--- | --- 
 **Actors** | Registered and Logged in User, Project Website or mobile application 
 **Pre-conditions** | The user has not turned off the recommendation function.
 | The user has searched for/visited/tagged/posted in topics before.
