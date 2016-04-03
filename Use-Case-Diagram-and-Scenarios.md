@@ -75,12 +75,18 @@ Use Case Name: | Search |
 --- | --- 
 Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application
 Pre-conditions | The system is up and working properly. 
-Normal Flow of Events | 
-Extensions | - There is no such topic, user or tag corresponding to the search input.
-           | - User may not be satisfied with search results, thus she can scroll down or upload more to see other results. 
-Post-Conditions| - For registered and logged in user, this search is added to her search history.  
-               | - For registered and logged in user, her search sorting preferences are kept for the next time.
-               | - The search statistics of the system is updated.
+Normal Flow of Events | Guest or Registered and logged in user enters keyword to the search bar which is available at all pages of the system.  
+                      | The system gets the the keyword and search it in tags,users and topics database. 
+                      | The system gives the results according to users' last preferences. For guest users, results are sorted as topics, users and tags respectively.
+                      | User can change the sorting options in order to see results in a customized way.
+                      | User clicks on a result.
+                      | User is directed to the page belongs to that particular result by the system.
+
+Extensions | There is no such topic, user or tag corresponding to the search input.
+           | User may not be satisfied with search results, thus she can scroll down or upload more to see other results. 
+Post-Conditions| For registered and logged in user, this search is added to her search history.  
+               | For registered and logged in user, her search sorting preferences are kept for the next time.
+               | The search statistics of the system is updated.
               
 
 ###Use Case Description: Tagging
