@@ -97,23 +97,29 @@ Use Case Name: | Search |
                     | The search statistics of the system is updated.
               
 
+
 ###Use Case Description: Tagging
 
 Use Case Name: | Tagging |
 --- | --- 
-**Actors (Primary and Supporting)** | Registered and Logged in User, Project Website and Mobile Application
-**Description** | A logged in user may want to add a tag that he has just thought of to her post. The information added may be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject more rich with new information.
-**Data** | A tag determined by the poster.
-**Stimulus** | User command issued by the original poster on the original post.
-**Response** | The tag has been added to the post
-**Comments** | Only post owners can add tags to their post while they are creating or editing it. 
+Actors (Primary and Supporting) | Registered and Logged in User, Project Website and Mobile Application
+Description | A logged in user may want to add a tag that he has just thought of to her post. The information added may be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject richer with new information.
+Data | A tag determined by the poster.
+Stimulus | User command issued by the original poster on the original post.
+Response | Tag has been added to the post.
+Comments | Only Registered and Logged in Users, more specifically, post owners can add tags to their post while they are creating or editing it. 
 
 ###Use Case Scenario: Tagging
 
 Use Case Name: | Tagging |
 --- | --- 
-Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application
-Pre-conditions | 
+Actors (Primary and Supporting) | Registered and Logged in User, Project Website and Mobile Application
+Pre-conditions        | The system is up and working properly.
+	              | User has a post, or she is creating a new post.
 Normal Flow of Events | 
-Extensions | 
-Post-Conditions| 
+                      |
+                      |
+                      |
+Extensions | The tag which user trying to enter has been entered before in the same post.
+Post-Conditions| The system adds the tag to the tag database.
+               | The system adds the tag to the list of topic tags.
