@@ -35,7 +35,7 @@ _Prerequirement(includes)_: Enter reason
 
 #**Use Case Scenarios**
 
-For our use case scenarios, an emphasis was placed on the most crucial use cases: Recommendation, Search and Tagging of Related Topics.
+For our use case scenarios, an emphasis was placed on the most crucial use cases: Recommendation, Search and Tagging of Related Topics. Before the scenarios, one may also find the corresponding Use Case Descriptions below.
 
 Relevant Abbreviations:
 
@@ -68,6 +68,14 @@ Data | Topics that relate to the inputted search term(s).
 Stimulus | Guest user enters the term(s) they would like to use to find topics in a search bar, along with a drop-down menu for sorting preference.
 Response | User is directed to a search page containing a list of topics that were found to be relevant to the provided terms.
 Comments | The drop-down menu of sorting preferences will contain user specific options(my location, my posts, etc.) for registered and logged in users but not for guest users.
+
+Use Case Name: | Search |
+--- | --- 
+Actors | Guest User, Project Website or mobile application
+Pre-conditions | 
+Normal Flow of Events | 
+Extensions | 
+Post-Conditions| 
 
 OP-WB-MA: | Tagging |
 --- | --- 
