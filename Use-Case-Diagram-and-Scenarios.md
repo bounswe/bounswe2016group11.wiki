@@ -63,9 +63,9 @@ Post-Conditions|
 Use Case Name: | Search |
 --- | --- 
 Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application
-Description | A guest user may want to search the website in order to see topics that he finds interesting. The returned information can be sorted by multiple factors, including location, accuracy and views.
-Data | Topics that relate to the inputted search term(s).
-Stimulus | Guest user enters the term(s) they would like to use to find topics in a search bar, along with a drop-down menu for sorting preference.
+Description | A guest user or Registered and Logged in may want to search the website in order to see topics,users and tags that he finds interesting. The returned information can be sorted by multiple factors, including location, accuracy and views.
+Data | Topics,users and tags that relate to the inputted search term(s).
+Stimulus | User enters the term(s) they would like to use to find topics in a search bar, along with a drop-down menu for sorting preference.
 Response | User is directed to a search page containing a list of topics that were found to be relevant to the provided terms.
 Comments | The drop-down menu of sorting preferences will contain user specific options(my location, my posts, etc.) for registered and logged in users but not for guest users.
 
