@@ -75,8 +75,8 @@ Use Case Name: | Search |
 --- | --- |
 Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application |
 Pre-conditions | The system is up and working properly. |
-Normal Flow of Events | * Guest or Registered and logged in user enters keyword to the search bar which is available at all pages of the system.  
-                       The system gets the the keyword and search it in tags,users and topics database. |
+Normal Flow of Events | Guest or Registered and logged in user enters keyword to the search bar which is available at all pages of the system.  
+The system gets the the keyword and search it in tags,users and topics database.
                       | The system gives the results according to users' last preferences. For guest users, results are                  sorted as topics, users and tags respectively.
                       | User can change the sorting options in order to see results in a customized way.
                       | User clicks on a result.
