@@ -50,7 +50,7 @@ Relevant Abbreviations:
 **MA**: **M**obile **A**pplication
 
 
-Description - RLU-WB-MA: | Recommendation |
+Description/RLU-WB-MA: | Recommendation |
 --- | --- 
 Actors | Registered and Logged in User, Project Website or mobile application 
 Description | A logged in user may want to see similar recommended topics to the ones he has viewed recently. The information transmitted will be a list of recommended topics of variable length.
@@ -59,7 +59,7 @@ Stimulus | Recommendations are turned on in user settings and the user can view 
 Response | User is directed to the topic page selected from the list.
 Comments | The logged in user will have more personalized recommendations versus a guest user. A user must be able to turn this function on or off.
 
-Description - GU-WB-MA: | Search |
+Description/GU-WB-MA: | Search |
 --- | --- 
 Actors | Guest User, Project Website or mobile application
 Description | A guest user may want to search the website in order to see topics that he finds interesting. The returned information can be sorted by multiple factors, including location, accuracy and views.
@@ -68,7 +68,7 @@ Stimulus | Guest user enters the term(s) they would like to use to find topics i
 Response | User is directed to a search page containing a list of topics that were found to be relevant to the provided terms.
 Comments | The drop-down menu of sorting preferences will contain user specific options(my location, my posts, etc.) for registered and logged in users but not for guest users.
 
-Scenario - Use Case Name: | Search |
+Scenario/Use Case Name: | Search |
 --- | --- 
 Actors | Guest User, Project Website or mobile application
 Pre-conditions | 
@@ -76,7 +76,7 @@ Normal Flow of Events |
 Extensions | 
 Post-Conditions| 
 
-Description - OP-WB-MA: | Tagging |
+Description/OP-WB-MA: | Tagging |
 --- | --- 
 Actors | owner of the post, Project Website or mobile application
 Description | A logged in user who has recently posted a topic, may want to add a tag that he has just though of to his original post. The information added my be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject more rich with new information.
