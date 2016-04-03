@@ -102,12 +102,12 @@ Use Case Name: | Search |
 
 Use Case Name: | Tagging a Post |
 --- | --- 
-Actors (Primary and Supporting) | Registered and Logged in User, Project Website and Mobile Application
-Description | A logged in user may want to add a tag that he has just thought of to her post. The information added may be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject richer with new information.
-Data | A tag determined by the poster.
-Stimulus | User command issued by the original poster on the original post.
-Response | Tag has been added to the post.
-Comments | Only Registered and Logged in Users, more specifically, post owners can add tags to their post while they are creating or editing it. Tagging function is also applicable to topics (i.e. users can tag topics as well). The tagging in this case proceeds similarly.
+**Actors (Primary and Supporting)** | Registered and Logged in User, Project Website and Mobile Application
+**Description** | A logged in user may want to add a tag that he has just thought of to her post. The information added may be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject richer with new information.
+**Data** | A tag determined by the poster.
+**Stimulus** | User command issued by the original poster on the original post.
+**Response** | Tag has been added to the post.
+**Comments** | Only Registered and Logged in Users, more specifically, post owners can add tags to their post while they are creating or editing it. Tagging function is also applicable to topics (i.e. users can tag topics as well). The tagging in this case proceeds similarly.
 
 ###Use Case Scenario: Tagging a Post
 
