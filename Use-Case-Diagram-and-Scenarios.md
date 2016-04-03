@@ -41,7 +41,7 @@ For our use case scenarios, an emphasis was placed on the most crucial use cases
 
 RLU-WB-MA: | Recommendation |
 --- | --- 
-**Actors** | Registered and Logged in User, Project Website or mobile application 
+**Actors (Primary and Supporting)** | Registered and Logged in User, Project Website or mobile application 
 **Description** | A logged in user may want to see similar recommended topics to the ones he has viewed and posted recently as well as currently popular topics. The information transmitted shall be a number of topics presented visually as a map in the main home screen.
 **Data** | A group of recommended topics
 **Stimulus** | Recommendations are turned on in user settings and the user can see them in the home page.
@@ -52,7 +52,7 @@ RLU-WB-MA: | Recommendation |
 
 Use Case Name: | Recommendation |
 --- | --- 
-**Actors**         | Registered and Logged in User, Project Website or mobile application 
+**Actors (Primary and Supporting)**         | Registered and Logged in User, Project Website or mobile application 
 **Pre-conditions** | The user has not turned off the recommendation function.
                    | The user has searched for/visited/tagged/posted in topics before.
                    | The user has logged in unproblematically.
