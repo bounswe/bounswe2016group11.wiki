@@ -21,4 +21,4 @@
 ### Activity Diagram 9: Visit a user page
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20-%20Activity%20Diagram%20-%20Visit%20a%20user%20page.png?raw=true)
 ### Activity Diagram 10: Activity Diagram for Unregistered Users
-![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20-%20Activity%20Diagram%20-%20Non-user%20main%20diagram.png?raw=true)
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20-%20Activity%20Diagram%20-%20Non-user%20main%20diagram_.png?raw=true)
