@@ -43,17 +43,15 @@ Relevant Abbreviations:
 
 **RLU**: **R**egistered and **L**ogged in **U**ser
 
-**OP**: **O**wner of **P**ost
-
 **WB**: **W**e**b**site
 
 **MA**: **M**obile **A**pplication
 
 ###Use Case Description: Recommendation
 
-RLU-WB-MA: | Recommendation |
+Use Case Name: | Recommendation |
 --- | --- 
-Actors | Guest or Registered and Logged in User, Project Website or mobile application
+Actors(Primary and Supporting) | GU, RLU, WB, MA
 Description | A logged in user may want to see similar recommended topics to the ones he has viewed and posted recently as well as currently popular topics. The information transmitted shall be a number of topics presented visually as a map in the home screen.
 Data | A group of recommended topics
 Stimulus | Recommendations are turned on in user settings and the user can see them in the home page.
@@ -64,7 +62,7 @@ Comments | The logged in user shall have personalized recommendations, whereas a
 
 Use Case Name: | Recommendation|
 --- | --- 
-Actors | Guest User, Project Website or mobile application
+Actors(Primary and Supporting) | GU, RLU, WB, MA
 Pre-conditions | 
 Normal Flow of Events | 
 Extensions | 
@@ -72,9 +70,9 @@ Post-Conditions|
 
 ###Use Case Description: Search
 
-GU-WB-MA: | Search |
+Use Case Name: | Search |
 --- | --- 
-Actors | Guest or Registered and Logged in User, Project Website or mobile application
+Actors(Primary and Supporting) | GU, RLU, WB, MA
 Description | A guest user may want to search the website in order to see topics that he finds interesting. The returned information can be sorted by multiple factors, including location, accuracy and views.
 Data | Topics that relate to the inputted search term(s).
 Stimulus | Guest user enters the term(s) they would like to use to find topics in a search bar, along with a drop-down menu for sorting preference.
@@ -85,7 +83,7 @@ Comments | The drop-down menu of sorting preferences will contain user specific 
 
 Use Case Name: | Search |
 --- | --- 
-Actors | Guest or Registered and Logged in User, Project Website or mobile application
+Actors(Primary and Supporting) | GU, RLU, WB, MA
 Pre-conditions | 
 Normal Flow of Events | 
 Extensions | 
@@ -93,9 +91,9 @@ Post-Conditions|
 
 ###Use Case Description: Tagging
 
-OP-WB-MA: | Tagging |
+Use Case Name: | Tagging |
 --- | --- 
-Actors | owner of the post, Project Website or mobile application
+Actors(Primary and Supporting) | GU, RLU, WB, MA
 Description | A logged in user who has recently posted a topic, may want to add a tag that he has just though of to his original post. The information added my be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject more rich with new information.
 Data | A tag determined by the poster
 Stimulus | User command issued by the original poster on the original post.
@@ -106,7 +104,7 @@ Comments | Anybody can add tags to a post; in this case the focus is placed on t
 
 Use Case Name: | Tagging |
 --- | --- 
-Actors | Guest or Registered and Logged in User, Project Website or mobile application
+Actors(Primary and Supporting) | GU, RLU, WB, MA
 Pre-conditions | 
 Normal Flow of Events | 
 Extensions | 
