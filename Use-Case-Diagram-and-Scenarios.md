@@ -52,20 +52,20 @@ RLU-WB-MA: | Recommendation |
 
 Use Case Name: | Recommendation |
 --- | --- 
-**Actors** | Registered and Logged in User, Project Website or mobile application 
+**Actors**         | Registered and Logged in User, Project Website or mobile application 
 **Pre-conditions** | The user has not turned off the recommendation function.
-| The user has searched for/visited/tagged/posted in topics before.
-| The user has logged in unproblematically.
-| The home page has been loaded unproblematically.
+                   | The user has searched for/visited/tagged/posted in topics before.
+                   | The user has logged in unproblematically.
+                   | The home page has been loaded unproblematically.
 **Normal Flow of Events** | The user logs in without a problem and arrives at the landing page.
-| In the main part of the home page, the user sees a number of recommendations, along with their respective 2 - 3 related topic.
-| The user can scroll further to see more recommended topics.
-| User can click on one of the recommended topic to jump into the conversation.
-**Extensions** | User is newly registered thus has no registered personal preference - The page directs the participant to the search bar and the popular topics section on the sidebar to enter the conversation.
-| User has turned the recommendations off - The main page displays the popular topics in the main page instead of the sidebar.
-| User is not satisfied with the recommended topics - He/she can see more by scrolling.
-Post-conditions | If the user visits any of the pages, her/his navigation history is updated, as well as her/his future recommendations.
-| If the user visits any of the pages, the web-sites statistics regarding the topic visit and user history are updated.
+                          | In the main part of the home page, the user sees a number of recommendations, along with their respective 2 - 3 related topic.
+                          | The user can scroll further to see more recommended topics.
+                          | User can click on one of the recommended topic to jump into the conversation.
+**Extensions**            | User is newly registered thus has no registered personal preference - The page directs the participant to the search bar and the popular topics section on the sidebar to enter the conversation.
+                          | User has turned the recommendations off - The main page displays the popular topics in the main page instead of the sidebar.
+                          | User is not satisfied with the recommended topics - He/she can see more by scrolling.
+**Post-conditions**       | If the user visits any of the pages, her/his navigation history is updated, as well as her/his future recommendations.
+                          | If the user visits any of the pages, the web-sites statistics regarding the topic visit and user history are updated.
 
 ###Use Case Description: Search
 
