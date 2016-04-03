@@ -50,27 +50,27 @@ Relevant Abbreviations:
 **MA**: **M**obile **A**pplication
 
 
-RLU-MA: | Recommendation |
+RLU-WB-MA: | Recommendation |
 --- | --- 
-Actors | Registered and Logged in User, mobile application 
+Actors | Registered and Logged in User, Project Website or mobile application 
 Description | A logged in user may want to see similar recommended topics to the ones he has viewed recently. The information transmitted will be a list of recommended topics of variable length.
 Data | List of recommended topics
 Stimulus | Recommendations are turned on in user settings and the user can view the recommended topics area.
 Response | User is directed to the topic page selected from the list.
 Comments | The logged in user will have more personalized recommendations versus a guest user. A user must be able to turn this function on or off.
 
-GU-WB: | Search |
+GU-WB-MA: | Search |
 --- | --- 
-Actors | Guest User, project website
+Actors | Guest User, Project Website or mobile application
 Description | A guest user may want to search the website in order to see topics that he finds interesting. The returned information can be sorted by multiple factors, including location, accuracy and views.
 Data | Topics that relate to the inputted search term(s).
 Stimulus | Guest user enters the term(s) they would like to use to find topics in a search bar, along with a drop-down menu for sorting preference.
 Response | User is directed to a search page containing a list of topics that were found to be relevant to the provided terms.
 Comments | The drop-down menu of sorting preferences will contain user specific options(my location, my posts, etc.) for registered and logged in users but not for guest users.
 
-OP-WB: | Tagging |
+OP-WB-MA: | Tagging |
 --- | --- 
-Actors | owner of the post, website
+Actors | owner of the post, Project Website or mobile application
 Description | A logged in user who has recently posted a topic, may want to add a tag that he has just though of to his original post. The information added my be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject more rich with new information.
 Data | A tag determined by the poster
 Stimulus | User command issued by the original poster on the original post.
