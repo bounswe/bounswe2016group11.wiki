@@ -88,7 +88,7 @@ Description | A logged in user may want to add a tag that he has just thought of
 Data | A tag determined by the poster.
 Stimulus | User command issued by the original poster on the original post.
 Response | The tag has been added to the post
-Comments | Anybody can add tags to a post; in this case the focus is placed on the owner of the post rather than a user who has read the post. 
+Comments | Only post owners can add tags to their post while they are creating or editing it. 
 
 ###Use Case Scenario: Tagging
 
