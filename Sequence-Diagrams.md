@@ -16,7 +16,7 @@
 
 <img src="https://github.com/bounswe/bounswe2016group11/blob/master/photos/Search%20Diagram%20-%20New%20Page.png" height=250 />
 
-### Content Creation Sequence Diagram 
+### Tagging Sequence Diagram 
 
 **Actor:**  Registered User
 
