@@ -1,7 +1,4 @@
-Welcome to the Wiki Page of Project CCMD: Collaborative Concept Mapping and Discovery. Enjoy!
-
-## Project Name ##
-Collaborative Concept Mapping and Discovery
+Welcome to the Wiki Page of **Project CCMD: Collaborative Concept Mapping and Discovery**.
 
 ## Project Description ##
 
