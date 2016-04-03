@@ -4,7 +4,7 @@
 
 ### Milestone Reports
 
-[Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--1-:-Finalization-of-Requirements)
+* [Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--1-:-Finalization-of-Requirements)
 
 ### Group 11 Members
 
@@ -19,11 +19,11 @@
 
 ###Meeting Minutes
 
-* [12.02.16](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
-* [04.03.16](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-2)
-* [11.03.16] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-3)
-* [25.03.16] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-4)
-* [01.04.16] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-5)
+* [Meeting 1] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
+* [Meeting 2] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-2)
+* [Meeting 3] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-3)
+* [Meeting 4] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-4)
+* [Meeting 5] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-5)
 
 ### Project Description
 
