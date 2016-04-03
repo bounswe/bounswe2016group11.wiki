@@ -98,28 +98,31 @@ Use Case Name: | Search |
               
 
 
-###Use Case Description: Tagging
+###Use Case Description: Tagging a Post
 
-Use Case Name: | Tagging |
+Use Case Name: | Tagging a Post |
 --- | --- 
 Actors (Primary and Supporting) | Registered and Logged in User, Project Website and Mobile Application
 Description | A logged in user may want to add a tag that he has just thought of to her post. The information added may be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject richer with new information.
 Data | A tag determined by the poster.
 Stimulus | User command issued by the original poster on the original post.
 Response | Tag has been added to the post.
-Comments | Only Registered and Logged in Users, more specifically, post owners can add tags to their post while they are creating or editing it. 
+Comments | Only Registered and Logged in Users, more specifically, post owners can add tags to their post while they are creating or editing it. Tagging function is also applicable to topics (i.e. users can tag topics as well). The tagging in this case proceeds similarly.
 
-###Use Case Scenario: Tagging
+###Use Case Scenario: Tagging a Post
 
-Use Case Name: | Tagging |
+Use Case Name: | Tagging a Post |
 --- | --- 
-Actors (Primary and Supporting) | Registered and Logged in User, Project Website and Mobile Application
-Pre-conditions        | The system is up and working properly.
+**Actors (Primary and Supporting)** | Registered and Logged in User, Project Website and Mobile Application
+**Pre-conditions**        | The system is up and working properly.
 	              | User has a post, or she is creating a new post.
-Normal Flow of Events | 
-                      |
-                      |
-                      |
-Extensions | The tag which user trying to enter has been entered before in the same post.
-Post-Conditions| The system adds the tag to the tag database.
+**Normal Flow of Events** | User enters her post.
+                      | User enters the tags she wants to associate with the post in a separate dialog box.
+                      | User later may change, add, or delete tags within her post.
+**Extensions** | The tag which user trying to enter has been entered before in the same post.
+           | The tag the user wants to add is either too short or too long.
+           | The user wants to add too much tags to the post.
+**Post-Conditions** | The system adds the tag to the tag database.
                | The system adds the tag to the list of topic tags.
+               | The system adds the tag to the tags of the topic, which affects system's suggestions as to which topics might be related.
+               | The system adds the tag to the users' list of tags, affecting her future recommendations from the system.
