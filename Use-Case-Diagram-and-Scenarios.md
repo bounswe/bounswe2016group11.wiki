@@ -54,11 +54,14 @@ Relevant Abbreviations:
 RLU-WB-MA: | Recommendation |
 --- | --- 
 Actors | Registered and Logged in User, Project Website or mobile application 
-Description | A logged in user may want to see similar recommended topics to the ones he has viewed recently. The information transmitted will be a list of recommended topics of variable length.
-Data | List of recommended topics
-Stimulus | Recommendations are turned on in user settings and the user can view the recommended topics area.
+Description | A logged in user may want to see similar recommended topics to the ones he has viewed and posted recently as well as currently popular topics. The information transmitted shall be a number of topics presented visually as a map in the home screen.
+Data | A group of recommended topics
+Stimulus | Recommendations are turned on in user settings and the user can see them in the home page.
 Response | User is directed to the topic page selected from the list.
-Comments | The logged in user will have more personalized recommendations versus a guest user. A user must be able to turn this function on or off.
+Comments | The logged in user shall have personalized recommendations, whereas a guest user shall not. A user must be able to turn this function on or off. If the user turns recommendation feature off, he/she shall be presented only with popular topics, in an unpersonalized fashion.
+
+###Use Case Scenario: Recommendation
+
 
 ###Use Case Description: Search
 
