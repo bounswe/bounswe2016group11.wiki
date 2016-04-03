@@ -41,29 +41,29 @@ For our use case scenarios, an emphasis was placed on the most crucial use cases
 
 RLU-WB-MA: | Recommendation |
 --- | --- 
-Actors | Registered and Logged in User, Project Website or mobile application 
-Description | A logged in user may want to see similar recommended topics to the ones he has viewed and posted recently as well as currently popular topics. The information transmitted shall be a number of topics presented visually as a map in the main home screen.
-Data | A group of recommended topics
-Stimulus | Recommendations are turned on in user settings and the user can see them in the home page.
-Response | User is directed to the topic page selected from the list.
-Comments | The logged in user shall have personalized recommendations, whereas a guest user shall not. If the user turns recommendation feature off, he/she shall be presented only with popular topics, in an unpersonalized fashion. The unregistered visitors shall see the popular topics in the main part of the home page, much like a registered user who has turned off the recommendations function.
+**Actors** | Registered and Logged in User, Project Website or mobile application 
+**Description** | A logged in user may want to see similar recommended topics to the ones he has viewed and posted recently as well as currently popular topics. The information transmitted shall be a number of topics presented visually as a map in the main home screen.
+**Data** | A group of recommended topics
+**Stimulus** | Recommendations are turned on in user settings and the user can see them in the home page.
+**Response** | User is directed to the topic page selected from the list.
+**Comments** | The logged in user shall have personalized recommendations, whereas a guest user shall not. If the user turns recommendation feature off, he/she shall be presented only with popular topics, in an unpersonalized fashion. The unregistered visitors shall see the popular topics in the main part of the home page, much like a registered user who has turned off the recommendations function.
 
 ###Use Case Scenario: Recommendation
 
-Actors | Registered and Logged in User, Project Website or mobile application 
-Pre-conditions | The user has not turned off the recommendation function.
-The user has searched for/visited/tagged/posted in topics before.
-The user has logged in unproblematically.
-The home page has been loaded unproblematically.
-Normal Flow of Events | The user logs in without a problem and arrives at the landing page.
-In the main part of the home page, the user sees a number of recommendations, along with their respective 2 - 3 related topic.
-The user can scroll further to see more recommended topics.
-User can click on one of the recommended topic to jump into the conversation.
-Extensions | User is newly registered thus has no registered personal preference - The page directs the participant to the search bar and the popular topics section on the sidebar to enter the conversation.
-User has turned the recommendations off - The main page displays the popular topics in the main page instead of the sidebar.
-User is not satisfied with the recommended topics - He/she can see more by scrolling.
+**Actors** | Registered and Logged in User, Project Website or mobile application 
+**Pre-conditions** | The user has not turned off the recommendation function.
+| The user has searched for/visited/tagged/posted in topics before.
+| The user has logged in unproblematically.
+| The home page has been loaded unproblematically.
+**Normal Flow of Events** | The user logs in without a problem and arrives at the landing page.
+| In the main part of the home page, the user sees a number of recommendations, along with their respective 2 - 3 related topic.
+| The user can scroll further to see more recommended topics.
+| User can click on one of the recommended topic to jump into the conversation.
+**Extensions** | User is newly registered thus has no registered personal preference - The page directs the participant to the search bar and the popular topics section on the sidebar to enter the conversation.
+| User has turned the recommendations off - The main page displays the popular topics in the main page instead of the sidebar.
+| User is not satisfied with the recommended topics - He/she can see more by scrolling.
 Post-conditions | If the user visits any of the pages, her/his navigation history is updated, as well as her/his future recommendations.
-If the user visits any of the pages, the web-sites statistics regarding the topic visit and user history are updated.
+| If the user visits any of the pages, the web-sites statistics regarding the topic visit and user history are updated.
 
 ###Use Case Description: Search
 
