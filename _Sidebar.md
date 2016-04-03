@@ -1,10 +1,12 @@
 ### Home
 
-
 * [Home](https://github.com/bounswe/bounswe2016group11/wiki)
 
-### Group 11 Members
+### Milestone Reports
 
+[Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--1-:-Finalization-of-Requirements)
+
+### Group 11 Members
 
 * [Büşra Öziş](Büşra Öziş)
 * [Deniz Çelik](Deniz Çelik)
@@ -16,7 +18,6 @@
 * [Özgür Akyazı](Özgür Akyazı)
 
 ###Meeting Minutes
-***
 
 * [12.02.16](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
 * [04.03.16](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-2)
@@ -25,12 +26,10 @@
 * [01.04.16] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-5)
 
 ### Project Description
-***
 
 * [Project Name and Description](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description)
 
 ### Documentation
-***
 
 * [Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)  
 * [A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)  
