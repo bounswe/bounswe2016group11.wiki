@@ -79,7 +79,8 @@ Normal Flow of Events |
 Extensions | - There is no such topic, user or tag corresponding to the search input.
            | - User may not be satisfied with search results, thus she can scroll down or upload more to see other results. 
 Post-Conditions| For registered and logged in user, this search is added to her search history.  
-                For registered and logged in user, her search sorting preferences are kept for the next time.
+               | For registered and logged in user, her search sorting preferences are kept for the next time.
+               | The search statistics of the system is updated.
               
 
 ###Use Case Description: Tagging
