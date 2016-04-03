@@ -83,11 +83,11 @@ Post-Conditions|
 
 Use Case Name: | Tagging |
 --- | --- 
-Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application
-Description | A logged in user who has recently posted a topic, may want to add a tag that he has just though of to his original post. The information added my be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject more rich with new information.
-Data | A tag determined by the poster
+Actors (Primary and Supporting) | Registered and Logged in User, Project Website and Mobile Application
+Description | A logged in user may want to add a tag that he has just thought of to her post. The information added may be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject more rich with new information.
+Data | A tag determined by the poster.
 Stimulus | User command issued by the original poster on the original post.
-Response | Confirmation that the tag has been added to the post.
+Response | The tag has been added to the post
 Comments | Anybody can add tags to a post; in this case the focus is placed on the owner of the post rather than a user who has read the post. 
 
 ###Use Case Scenario: Tagging
