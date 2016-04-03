@@ -71,42 +71,42 @@ Use Case Name: | Recommendation |
 
 Use Case Name: | Search |
 --- | --- 
-Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application
-Description | A guest user or Registered and Logged in may want to search the website in order to see topics,users and tags that he finds interesting. The returned information can be sorted by multiple factors, including location, accuracy and views.
-Data | Topics,users and tags that relate to the inputted search term(s).
-Stimulus | User enters the term(s) they would like to use to find topics in a search bar, along with a drop-down menu for sorting preference.
-Response | User is directed to a search page containing a list of topics that were found to be relevant to the provided terms.
-Comments | The drop-down menu of sorting preferences will contain user specific options(my location, my posts, etc.) for registered and logged in users but not for guest users.
+**Actors (Primary and Supporting)** | Guest or Registered and Logged in User, Project Website and Mobile Application
+**Description** | A guest user or Registered and Logged in may want to search the website in order to see topics,users and tags that he finds interesting. The returned information can be sorted by multiple factors, including location, accuracy and views.
+**Data** | Topics,users and tags that relate to the inputted search term(s).
+**Stimulus** | User enters the term(s) they would like to use to find topics in a search bar, along with a drop-down menu for sorting preference.
+**Response** | User is directed to a search page containing a list of topics that were found to be relevant to the provided terms.
+**Comments** | The drop-down menu of sorting preferences will contain user specific options(my location, my posts, etc.) for registered and logged in users but not for guest users.
 
 ###Use Case Scenario: Search
 
 Use Case Name: | Search |
 --- | --- 
-Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application
-Pre-conditions | The system is up and working properly. 
-Normal Flow of Events | Guest or Registered and logged in user enters keyword to the search bar which is available at all pages of the system.  
-                      | The system gets the the keyword and search it in tags,users and topics database. 
-                      | The system gives the results according to users' last preferences. For guest users, results are                  sorted as topics, users and tags respectively.
-                      | User can change the sorting options in order to see results in a customized way.
-                      | User clicks on a result.
-                      | User is directed to the page belongs to that particular result by the system.
-Extensions | There is no such topic, user or tag corresponding to the search input.
-           | User may not be satisfied with search results, thus she can scroll down or upload more to see other results. 
-Post-Conditions| For registered and logged in user, this search is added to her search history.  
-               | For registered and logged in user, her search sorting preferences are kept for the next time.
-               | The search statistics of the system is updated.
+**Actors (Primary and Supporting)** | Guest or Registered and Logged in User, Project Website and Mobile Application
+**Pre-conditions** | The system is up and working properly. 
+**Normal Flow of Events** | Guest or Registered and logged in user enters keyword to the search bar which is available at all pages of the system.  
+                          | The system gets the the keyword and search it in tags,users and topics database. 
+                          | The system gives the results according to users' last preferences. For guest users, results are sorted as topics, users and tags respectively.
+                          | User can change the sorting options in order to see results in a customized way.
+                          | User clicks on a result.
+                          | User is directed to the page belongs to that particular result by the system.
+**Extensions** | There is no such topic, user or tag corresponding to the search input.
+               | User may not be satisfied with search results, thus she can scroll down or upload more to see other results. 
+**Post-Conditions** | For registered and logged in user, this search is added to her search history.  
+                    | For registered and logged in user, her search sorting preferences are kept for the next time.
+                    | The search statistics of the system is updated.
               
 
 ###Use Case Description: Tagging
 
 Use Case Name: | Tagging |
 --- | --- 
-Actors (Primary and Supporting) | Registered and Logged in User, Project Website and Mobile Application
-Description | A logged in user may want to add a tag that he has just thought of to her post. The information added may be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject more rich with new information.
-Data | A tag determined by the poster.
-Stimulus | User command issued by the original poster on the original post.
-Response | The tag has been added to the post
-Comments | Only post owners can add tags to their post while they are creating or editing it. 
+**Actors (Primary and Supporting)** | Registered and Logged in User, Project Website and Mobile Application
+**Description** | A logged in user may want to add a tag that he has just thought of to her post. The information added may be a tag that clarifies a part of the topic or a tag that adds relates the topic to a new a subject more rich with new information.
+**Data** | A tag determined by the poster.
+**Stimulus** | User command issued by the original poster on the original post.
+**Response** | The tag has been added to the post
+**Comments** | Only post owners can add tags to their post while they are creating or editing it. 
 
 ###Use Case Scenario: Tagging
 
