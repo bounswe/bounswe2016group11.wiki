@@ -76,8 +76,8 @@ Use Case Name: | Search |
 Actors (Primary and Supporting) | Guest or Registered and Logged in User, Project Website and Mobile Application
 Pre-conditions | The system is up and working properly. 
 Normal Flow of Events | 
-Extensions | * There is no such topic, user or tag corresponding to the search input.
-           | * User may not be satisfied with search results, thus she can scroll down or upload more to see other results. 
+Extensions | - There is no such topic, user or tag corresponding to the search input.
+           | - User may not be satisfied with search results, thus she can scroll down or upload more to see other results. 
 Post-Conditions| 
 
 ###Use Case Description: Tagging
