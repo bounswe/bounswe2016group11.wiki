@@ -69,7 +69,7 @@ Stimulus | Guest user enters the term(s) they would like to use to find topics i
 Response | User is directed to a search page containing a list of topics that were found to be relevant to the provided terms.
 Comments | The drop-down menu of sorting preferences will contain user specific options(my location, my posts, etc.) for registered and logged in users but not for guest users.
 
-Use Case Name: | Search |
+Scenario - Use Case Name: | Search |
 --- | --- 
 Actors | Guest User, Project Website or mobile application
 Pre-conditions | 
