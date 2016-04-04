@@ -8,10 +8,10 @@ We are aiming to build a crowdsourcing application to create a collaborative fil
 
 ##Project Developments##
 
-**Development 5: Mockups and Design Review of Group 4**
+**Development 5: Mockups and Peer Review**
 
 [Mockups for the Project](https://github.com/bounswe/bounswe2016group11/wiki/Mockups-for-the-Project)  
-[Review of Group 4's Design Progress](https://github.com/bounswe/bounswe2016group11/wiki/Review-of-Group-4's-Design-Progress)
+[Peer Review - Group 4](https://github.com/bounswe/bounswe2016group11/wiki/Peer-Review-for-Group-4)
 
 **Development 4: UML Diagrams**  
 
