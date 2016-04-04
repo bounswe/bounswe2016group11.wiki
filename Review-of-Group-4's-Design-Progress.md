@@ -1,1 +1,0 @@
-**Review of Group 4's Design Progress**
