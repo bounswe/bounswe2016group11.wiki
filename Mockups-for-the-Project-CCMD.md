@@ -44,10 +44,10 @@ The user decided to create a topic.
 
 ###8. Search
 
+The user decided to search for a topic/post/user.
+
 ![NotFoundMockUp](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_6.png)
 
-
-The user decided to search for a topic/post/user.
 
 
 
