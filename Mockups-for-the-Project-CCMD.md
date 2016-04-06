@@ -19,11 +19,13 @@ The user clicked to a neighboring topic. Now the topic "Feminism" is in focus. M
 
 The user now clicked once more onto the topic and now she is inside the topic and can see the posts, their grading, other users' rections etc. Notice that user can create a topic (Image 7), click 'zoom out' and go to the zoomed out version of the same topic (Image 2), do a search (Image 8), or click on a user name and go to the user page (Image 6)
 
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_4.png)
 
 ###5. Create a Post
 
 The user now decided to create a post to contribute to the discussion. User can finish the post, and click 'post' to join the discussion. Or she can use the functionalities described in heading 4.
 
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_5.png)
 
 ###6. User Page
 
