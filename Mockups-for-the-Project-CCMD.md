@@ -1,3 +1,48 @@
 **Below are the mockups for the Project CCMD. Please note that numbers provided in red are not part of the mockups but are there to provide connection between images.**
 
 ###1. Home Screen
+
+Home screen is the page that the user lands when she starts using the web site (here the view is presented after login). The topics that the user sees in the middle are a combination of popular topics and those recommended for the user. For example, see that the user is seeing "Women's Rights in the Workplace" and "Feminism" in the map, although they are not in the popular topics list (for a non-registered user, this screen just shows the popular topics, and the feed on the top just reports posts from popular users).
+
+
+###2. Focusing on a Topic, Zoomed Out
+
+Here the user clicked on one of the circles, "Women's Rights in the Workplace". Now this topic is in focus. See that this topic has come to the center of the screen. Now, more connections of this topic is seen. The user can also see the popular tags and number of posts & users under the topic name.
+
+
+###3. Moving on to Another Topic
+
+The user clicked to a neighboring topic. Now the topic "Feminism" is in focus. More of its connections are seen, so are its most popular tags, and other statistics.
+
+
+###4. Focusing on a Topic, Zoomed In
+
+The user now clicked once more onto the topic and now she is inside the topic and can see the posts, their grading, other users' rections etc.
+
+
+###5. Create a Post
+
+The user now decided to create a post to contribute to the discussion.
+
+
+###6. User Page
+
+While navigating the discussions (or after some search), the user clicked on a user's profile.
+
+
+###7. Create a Topic
+
+The user decided to create a topic.
+
+
+###8. Search
+
+The user decided to search for a topic/post/user.
+
+
+
+
+
+
+
+
