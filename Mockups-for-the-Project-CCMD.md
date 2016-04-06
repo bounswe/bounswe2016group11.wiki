@@ -4,6 +4,7 @@
 
 Home screen is the page that the user lands when she starts using the web site (here the view is presented after login). The topics that the user sees in the middle are a combination of popular topics and those recommended for the user. For example, see that the user is seeing "Women's Rights in the Workplace" and "Feminism" in the map, although they are not in the popular topics list (for a non-registered user, this screen just shows the popular topics, and the feed on the top just reports posts from popular users).
 
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_1.png)
 
 ###2. Focusing on a Topic, Zoomed Out
 
