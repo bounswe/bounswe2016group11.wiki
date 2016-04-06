@@ -30,7 +30,7 @@ The user now decided to create a post to contribute to the discussion. User can 
 ###6. User Page
 
 While navigating the discussions (or after some search), the user clicked on a user's profile.
-
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/userpage.png)
 
 ###7. Create a Topic
 
