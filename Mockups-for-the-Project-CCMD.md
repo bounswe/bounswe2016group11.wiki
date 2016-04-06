@@ -37,6 +37,7 @@ While navigating the discussions (or after some search), the user clicked on a u
 
 The user decided to create a topic.
 
+![NotFoundMockUp](https://github.com/bounswe/bounswe2016group11/blob/master/photos/PageCreationMockU.png)
 
 ###8. Search
 
