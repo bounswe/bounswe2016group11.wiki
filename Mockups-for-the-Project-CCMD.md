@@ -25,7 +25,7 @@ The user now clicked once more onto the topic and now she is inside the topic an
 
 The user now decided to create a post to contribute to the discussion. User can finish the post, and click 'post' to join the discussion. Or she can use the functionalities described in heading 4.
 
-![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_5.png)
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_5_.png)
 
 ###6. User Page
 
