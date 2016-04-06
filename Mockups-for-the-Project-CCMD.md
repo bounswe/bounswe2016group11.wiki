@@ -17,7 +17,7 @@ The user clicked to a neighboring topic. Now the topic "Feminism" is in focus. M
 
 ###4. Focusing on a Topic, Zoomed In
 
-The user now clicked once more onto the topic and now she is inside the topic and can see the posts, their grading, other users' rections etc.
+The user now clicked once more onto the topic and now she is inside the topic and can see the posts, their grading, other users' rections etc. Notice that user can create a topic (Image 7), click 'zoom out' and go to the zoomed out version of the same topic (Image 2), do a search (Image 8), or click on a user name and go to the user page (Image 6)
 
 
 ###5. Create a Post
