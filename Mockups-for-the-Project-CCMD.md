@@ -10,11 +10,13 @@ Home screen is the page that the user lands when she starts using the web site (
 
 Here sthe user clicked on one of the circles, "Women's Rights in the Workplace". Now this topic is in focus. See that this topic has come to the center of the screen. Now, more connections of this topic is seen. The user can also see the popular tags and number of posts & users under the topic name. With one more click, the user can zoom into the topic (Image 4).
 
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_2.png)
 
 ###3. Moving on to Another Topic
 
 The user clicked to a neighboring topic. Now the topic "Feminism" is in focus. More of its connections are seen, so are its most popular tags, and other statistics. Note that the user can go back to the previous topic, or visit any other topic.
 
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_3.png)
 
 ###4. Focusing on a Topic, Zoomed In
 
