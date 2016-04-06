@@ -6,7 +6,7 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 
 **Development 5: Mockups and Peer Review**
 
-[Mockups for the Project](https://github.com/bounswe/bounswe2016group11/wiki/Mockups-for-the-Project)  
+[Mockups for the Project](https://github.com/bounswe/bounswe2016group11/wiki/Mockups-for-the-Project-CCMD)  
 [Peer Review - Group 4](https://github.com/bounswe/bounswe2016group11/wiki/Peer-Review-for-Group-4)
 
 **Development 4: UML Diagrams**  
