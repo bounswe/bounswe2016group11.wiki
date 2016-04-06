@@ -22,7 +22,7 @@ The user now clicked once more onto the topic and now she is inside the topic an
 
 ###5. Create a Post
 
-The user now decided to create a post to contribute to the discussion.
+The user now decided to create a post to contribute to the discussion. User can finish the post, and click 'post' to join the discussion. Or she can use the functionalities described in heading 4.
 
 
 ###6. User Page
