@@ -2,7 +2,7 @@
 
 Please see our Project Plan below. It is created by using GanttPro. Please keep in mind that this is the first updated initial plan of our project, and it will definitely be updated regularly. Milestones are marked with diamonds in the full version of our plan. You can also see our milestone reports from our main wiki page.
 
-Below is a screenshot of our plan. To see our full plan, click [here](https://raw.githubusercontent.com/bounswe/bounswe2016group11/master/photos/gantt-chart-full.png). To download the Excel version, click [here](https://github.com/bounswe/bounswe2016group11/blob/master/Plan.xlsx).
+Below is a screenshot of our plan. To see our full plan, click [here](https://raw.githubusercontent.com/bounswe/bounswe2016group11/master/photos/gantt-chart-full.png). To download the Excel version, click [here](https://github.com/bounswe/bounswe2016group11/blob/master/Group%2011%20(2).xlsx).
 
 ![Screenshot](https://github.com/bounswe/bounswe2016group11/blob/master/photos/gantt_chart_new.png)
 
