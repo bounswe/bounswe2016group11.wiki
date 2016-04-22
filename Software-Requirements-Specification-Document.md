@@ -70,7 +70,9 @@ searching, see Requirements 2.9 and 2.10).
 
        * 2.2.2.4.	Registered users shall be able to find information within the web page as to content from which media/web sites are supported.
 
-    * 2.2.3.	Posts may pertain to a topic or to another post (under a topic).
+    * 2.2.3.	Each posts shall pertain to a topic.
+        
+       * 2.2.3.1. Additionally, user shall be able to indicate that the post pertains to other additional topics without changing the original topic that the post belongs to.
 
     * 2.2.4.	Any registered user shall be able to contribute a summary of a post if they find it too lengthy and worthy of summarization.
 
