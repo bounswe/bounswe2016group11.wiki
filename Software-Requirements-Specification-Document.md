@@ -118,7 +118,7 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.5.3.      Registered users shall be able to navigate to a different topic / discussion by clicking on to another topic that is connected to the current topic with one or more arrows.
 
-    * 2.5.4.      The direction of the arrow shall mimic that of a sentence, that is, when a user indicates a relationship in the form of \<Topic A\> is \<related to\> \<Topic B\>, the direction of the arrow shall be from Topic A to Topic B, and vice versa.
+    * 2.5.4.      The direction of the arrow shall mimic that of a sentence, that is, when a user indicates a relationship in the form of \<Topic A\> is \<related to\> \<Topic B\>, the direction of the arrow shall be from Topic A to Topic B, and vice versa (also see Requirement 2.4.4).
 
 * **2.6.	Any registered user shall be able to suggest that a post needs editing for grammar, content, and clarity.**
 
@@ -192,8 +192,17 @@ searching, see Requirements 2.9 and 2.10).
     * 2.12.3.	Registered users shall be able to undo their reaction to a post.
 
 
-* **2.13.	The system shall be organized such that registered users shall see the topic they selected to view in the middle of the screen, where posts that pertain to it are presented chronologically from top to bottom.**
+* **2.13.	While navigating the application, the users shall be able to see topics as written inside circles, and circles connected to each other with arrows as described in Requirements 2.5.1 through 2.5.4.
 
+    * 2.13.1.   When a user clicks on any of the topics, this topic shall become "in focus", that is, the circle encompassing the topic shall navigate to the center of the screen, and more information regarding the topic (i.e. number of posts, number of posters, popular tags) shall be shown.
+
+         * 2.13.1.1. In this case, other topics that are related most closely to the current topic shall be presented around this topic, with arrows showing the most popular relationships among these topics.
+
+    * 2.13.2.   When a topic is "in focus", if the user clicks on another topic on the screen, the previous topic shall no longer be "in focus", with the newly clicked topic now being "in focus".
+
+    * 2.13.3.   When a topic is "in focus", if the user clicks once more onto the topic, the views of the circles shall disappear, and the user shall be directed to the discussion page under the topic, where the user shall be able to see posts pertaining to the topic.
+
+        * 2.13.3.1. When viewing a discussion under a topic, if a user clicks the "zoom out" button, the user shall again be directed to the view with the current topic being "in focus", as described in Requirement 2.13.1.
 
 * **2.14.	Registered users shall be able to see related topics and posts in a suggested area of the home page.**
 
