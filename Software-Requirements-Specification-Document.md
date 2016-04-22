@@ -138,7 +138,7 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.9.1.	In the search result, topics shall be listed via semantic search using tags and topic names.
 
-    * 2.9.2.	Search preferences shall be customizable (time of creation, popularity, location etc.).
+    * 2.9.2.	Search preferences shall be customisable (time of creation, popularity, location etc.).
 
         * 2.9.2.1.	Users shall be able to search posts by location.
 
