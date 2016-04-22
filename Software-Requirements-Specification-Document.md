@@ -206,11 +206,13 @@ searching, see Requirements 2.9 and 2.10).
 
         * 2.13.3.2. In the "discussion page" of a topic, if a user clicks the "zoom out" button, the user shall again be directed to the view with the current topic being "in focus", as described in Requirement 2.13.1.
 
-* **2.14.	Registered users shall be able to see related topics and posts in a suggested area of the home page.**
+* **2.14.	Registered users shall be able to see recommended and popular topics, and posts from the users they follow in the home page.**
 
-    * 2.14.1. 	Registered users shall be able to modify the criteria for relevancy
+    * 2.14.1. 	Registered users shall be able to modify the criteria for relevancy.
 
-    * 2.14.2.	Registered users shall be able to turn this feature on or off
+    * 2.14.2.	Registered users shall be able to turn this feature on or off.
+
+    * 2.14.3.   Nonregistered users shall only see popular topics.
 
 * **2.15.	Users shall be able to see trending topics**
 
