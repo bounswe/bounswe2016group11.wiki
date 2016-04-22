@@ -102,19 +102,19 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.4.1.	Registered users shall be able to specify the relationship between a current topic and others without additional navigation.
 
-    * 2.4.2.	When examining a topic, registered users shall be able to see the topics that are related to this topic, with the strength of the relationship (i.e. how much other people were likely to indicate this relationship) shall be visible (See requirements regarding visualisation and interface, Requirements 2.5).
+    * 2.4.2.	When examining a topic, registered users shall be able to see the topics that are related to this topic, with the strength of the relationship (i.e. how much other people were likely to indicate this relationship) shall be visible (See requirements regarding visualization and interface, Requirements 2.5).
 
     * 2.4.3.	Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.10 through 2.16)
 
-* **2.5.	The relations between any two topics shall be indicated with a line that connects the two topics.**
+    * 2.4.4.    When a registered user is attempting to define a relationship, the user shall be asked to provide the direction and the type of the relationship as in <Topic A> is <related to> <Topic B>, where Topic A and Topic B are any two topics, relation is of a user-defined type, and with it being possible to reverse the relationship by exchanging the positions of Topic A and Topic B.
+
+* **2.5.	The relations between any two topics shall be indicated with one or more arrows that connects the two topics, with arrows carrying visible tags that denote the type of the relationship.**
 
     * 2.5.1.      The topic names shall be represented inside circles.
 
-    * 2.5.2.      The topics that are most related to the current topic shall be shown as connected to the current topic with a visible line.
+    * 2.5.2.      The width of the arrows shall indicate the relationship strength between the two topics, with thicker arrows indicating stronger relationships.
 
-        * 2.5.2.1. The width of the line shall indicate the relationship strength between the two topics, with thicker lines indicating stronger relationships.
-
-    * 2.5.3.      Registered users shall be able to navigate to a different topic / discussion by clicking on to another topic that is connected to the current topic with a line.
+    * 2.5.3.      Registered users shall be able to navigate to a different topic / discussion by clicking on to another topic that is connected to the current topic with one or more arrows.
 
 * **2.6.	Any registered user shall be able to suggest that a post needs editing for grammar, content, and clarity.**
 
