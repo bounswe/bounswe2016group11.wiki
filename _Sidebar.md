@@ -24,6 +24,7 @@
 * [Meeting 3] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-3)
 * [Meeting 4] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-4)
 * [Meeting 5] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-5)
+* [Meeting 6] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-6)
 
 ### Customer Meetings
 
