@@ -27,6 +27,8 @@
 
 ### Customer Meetings
 
+* [Customer Meeting 1](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-1)
+
 ### Project Description
 
 * [Project Name and Description](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description)
