@@ -104,11 +104,9 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.4.1.	Registered users shall be able to specify the relationship between a current topic and others without additional navigation.
 
-    * 2.4.2.	When examining a topic, registered users shall be able to see the topics that are related to this topic, with the strength of the relationship (i.e. how much other people were likely to indicate this relationship) shall be visible (See requirements regarding visualization and interface, Requirements 2.5).
+    * 2.4.2.	Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.10 through 2.16)
 
-    * 2.4.3.	Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.10 through 2.16)
-
-    * 2.4.4.    When a registered user is attempting to define a relationship, the user shall be asked to provide the direction and the type of the relationship as in \<Topic A\> is \<related to\> \<Topic B\>, where Topic A and Topic B are any two topics, relation is of a user-defined type, and with it being possible to reverse the relationship by exchanging the positions of Topic A and Topic B.
+    * 2.4.3.    When a registered user is attempting to define a relationship, the user shall be asked to provide the direction and the type of the relationship as in \<Topic A\> is \<related to\> \<Topic B\>, where Topic A and Topic B are any two topics, relation is of a user-defined type, and with it being possible to reverse the relationship by exchanging the positions of Topic A and Topic B.
 
 * **2.5.	The relations between any two topics shall be indicated with one or more arrows that connects the two topics, with arrows carrying visible tags that denote the type of the relationship.**
 
