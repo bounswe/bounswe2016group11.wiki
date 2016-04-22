@@ -181,7 +181,7 @@ searching, see Requirements 2.9 and 2.10).
 
         * 2.11.5.3.	Interested users can click the posts to link to the actual discussion page.
 
-* **2.12.	Registered users shall be able to react to posts with a list of emotions (which are Happy, Sad, Excited, Angry, Anxious).**
+* **2.12.	Registered users shall be able to react to posts with a list of emotions (which are Happy, Sad, Surprised, Angry).**
 
     * 2.12.1.	The reaction buttons shall be close to the original post.
 
