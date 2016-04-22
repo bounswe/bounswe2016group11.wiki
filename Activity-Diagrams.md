@@ -9,7 +9,7 @@
 ### Activity Diagram 3: Introduce a Topic
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20-%20Activity%20Diagram%20-%20Introduce%20a%20topic.png?raw=true)
 ### Activity Diagram 4: Search for a Topic or Post
-![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20-%20Activity%20Diagram%20-%20Search%20for%20a%20topic_post.png?raw=true)
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20-%20Activity%20Diagram%20-%20Search%20for%20a%20topic__post.png?raw=true)
 ### Activity Diagram 5: Introduce Relationship(s) from a Topic to Other Topic(s)
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/Group%2011%20-%20Activity%20Diagram%20-%20Indicate%20a%20relationship%20from%20one%20topic%20to%20another%20topic.png?raw=true)
 ### Activity Diagram 6: Tag a Topic or Post
