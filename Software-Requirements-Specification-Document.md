@@ -192,9 +192,11 @@ searching, see Requirements 2.9 and 2.10).
 
 * **2.13.	While navigating the application, the users shall be able to see topics as written inside circles, and circles connected to each other with arrows as described in Requirements 2.5.1 through 2.5.4.**
 
-    * 2.13.1.   When a user clicks on any of the topics, this topic shall become "in focus", that is, the circle encompassing the topic shall navigate to the center of the screen, and more information regarding the topic (i.e. number of posts, number of posters, popular tags) shall be shown.
+    * 2.13.1.   When a user clicks on any of the topics represented by circles, this topic shall become "in focus", that is, the circle encompassing the topic shall navigate to the center of the screen, 
 
-         * 2.13.1.1. In this case, other topics that are related most closely to the current topic shall be presented around this topic, with arrows showing the most popular relationships among these topics.
+         * 2.13.1.1. When a topic is "in focus", more information regarding the topic (i.e. number of posts, number of posters, popular tags) shall be shown.
+
+         * 2.13.1.2. When a topic is "in focus", other topics that are related most closely to the current topic shall be presented around this topic, with arrows showing the most popular relationships among these topics.
 
     * 2.13.2.   When a topic is "in focus", if the user clicks on another topic on the screen, the previous topic shall no longer be "in focus", with the newly clicked topic now being "in focus".
 
