@@ -468,7 +468,7 @@ table.MsoTableGrid
      ID="807176084">
      <td width=700 valign=top style='width:20pt;padding:0in 0in 0in 0in;
      height:.25in'>
-     <p class=MeetingInformation>Date: April 1, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
+     <p class=MeetingInformation>Date: March 25, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
      </td>
     </w:Sdt>
    </tr>
@@ -503,7 +503,7 @@ table.MsoTableGrid
   height:26.55pt'>
   <h3 style='margin-right:28.9pt'><span style='mso-fareast-font-family:"Times New Roman"'>Meeting
   called by: </span></h3><span style='mso-fareast-font-family:"Times New Roman";
-  font-weight:normal'>All Group Members</span><span style='mso-fareast-font-family:
+  font-weight:normal'>All Group Members and Alp Kındırlıoğlu</span><span style='mso-fareast-font-family:
   "Times New Roman"'><o:p></o:p></span>
   
   </td>
@@ -560,181 +560,24 @@ padding:0in 0in 1.0pt 0in'>
 
 <h5 style='line-height:150%'><a name=MinuteTopicSection></a><a
 name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
-style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: Overview of the new customer requests and review of current progress toward the next milestone<o:p></o:p></span></span></h5>
+style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: Overview of the project<o:p></o:p></span></span></h5>
+
 
 <h5 style='line-height:150%'><a name=MinuteTopicSection></a><a
 name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
-style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 2: Overview of new, customer provided inofrmation on Maven and Git<o:p></o:p></span></span></h5>
+style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 2: Q&A part for the project and get the detailed information about the topics, tags, and relations<o:p></o:p></span></span></h5>
 
-<h5 style='line-height:150%'><span style='mso-bookmark:MinuteTopicSection'><a
-name=MinuteDiscussion></a><a name=MinuteActionItems></a><span style='mso-fareast-font-family:
-"Times New Roman"'>Agenda Item 3: Resolution of how "relationships" and "tags" should exist and interrelate in the project sturcture <o:p></o:p></span></span></h5>
-
-<h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 4: The review of Group 4's progresss<o:p></o:p></span></h5>
-
-<h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 5: Further distribution of tasks regarding the creation of mockups and commentary of Group 4's work on modelling<o:p></o:p></span></h5>
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
-<p class=MsoNormal style='line-height:150%'>New customer requests were examined in light of the new customer requests. The team concluded that the team was on track regarding meeting the next milestone. The information provided on Maven and Git were discussed. The discussion of relationships and tasks evolved into a question for customers. The team felt the need for further clarification of application's structure before going on to the mockups, which led to a fruitful discussion. General overview and observation regarding Group 4's progress on modeling was made. After these discussions, the action items were concluded as below:</p>
+<p class=MsoNormal style='line-height:150%'>During this meeting, as group members, we understand the requirements and the description of the project. Due to the lack of information in the project description, we thought we know what we should do, however, thanks to Alp we have, now, a clear vision about the project. Also, the importance of the communication, as Suzan Üsküdarlı emphasized in the class, is realized. Some novel topics discussed during the meeting: </p>
 
-<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
- style='border-collapse:collapse;border:none;mso-border-alt:solid windowtext .75pt;
- mso-yfti-tbllook:1184;mso-padding-alt:0in 0in 0in 0in'>
- <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;height:.7in'>
-  <td width=500 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <h3><span style='mso-fareast-font-family:"Times New Roman"'>Action items<o:p></o:p></span></h3>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
-  <td width=400 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <h3><span style='mso-fareast-font-family:"Times New Roman"'>Person
-  responsible<o:p></o:p></span></h3>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <h3><span style='mso-fareast-font-family:"Times New Roman"'>Deadline<o:p></o:p></span></h3>
-  </td>
- </tr>
- <tr style='mso-yfti-irow:1;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  
-  </span></span></span><![endif]>Corresponding with the customers in order to clarification the issue regarding the concepts of relationships and tags</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-   
-<p class=MsoNormal>All team members</span></p>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>In the meeting</p>
-  </td>
-  </td>
- </tr>
 
- <tr style='mso-yfti-irow:2;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  </span></span></span><![endif]>Preparing the first of review of Group 4's progress, especially modelling</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
- <p class=MsoNormal>Merve </span><span class=SpellE>Cerit</p>
-  <p class=MsoNormal>Mustafa <span class=SpellE>Do&#287;ukan </span><span class=SpellE>Ocak</p>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23.59, April 03, Sunday</p>
-  </td>
- </tr>
- <tr style='mso-yfti-irow:3;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
+* When two different topics have the same topic in common(which is upvoted  a lot), then they will be related to each other. At home screen, there will be a visible bond between them. And there are more than 1 tag in common, then the number of bonds could be increased, however they could be merged in the case of an abstraction(i.e zoom out).
 
-  </span></span></span><![endif]><span
-  style='mso-spacerun:yes'>&nbsp;</span>Preparing the mockup for the home page and related functions</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-<p class=MsoNormal>Mustafa Erdoğan</span></p>
-  
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23.59, April 03, Sunday</p>
-  </td>
- </tr>
- <tr style='mso-yfti-irow:4;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
+* General flow of the topics, comments, and their interactions.
 
-  </span></span></span><![endif]>Preparing the mockup for topic creation</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-<p class=MsoNormal>Özgür Akyazı</span></p>
 
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23.59, April 03, Sunday</p>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
- </tr>
- <tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  
-  </span></span></span><![endif]>Preparing the mockup for navigation among topics and posting under topics</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>Deniz Eren Çelik</span></p>
-<p class=MsoNormal>Melih Barsbey</span></p>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23.59, April 03, Sunday</p>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
- </tr>
-<tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-
-  </span></span></span><![endif]>Preparing the mockup for search function</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>Mehmet Özdemir</span></p>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23.59, April 03, Sunday</p>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
- </tr>
-<tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'> 
-
- 
-  </span></span></span><![endif]>Preparing the mockup for user pages and related functions</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>Büşra Öziş</span></p>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23.59, April 03, Sunday</p>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
- </tr>
-<tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  
-  </span></span></span><![endif]>Review and further editing of deliverables</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-<p class=MsoNormal>All team members</p>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23:59, April 05, Tuesday </p>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
- </tr>
-
-</table>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
