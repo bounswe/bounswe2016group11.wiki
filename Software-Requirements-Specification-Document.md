@@ -116,6 +116,8 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.5.3.      Registered users shall be able to navigate to a different topic / discussion by clicking on to another topic that is connected to the current topic with one or more arrows.
 
+    * 2.5.4.      The direction of the arrow shall mimic that of a sentence, that is, when a user indicates a relationship in the form of \<Topic A> is <related to> <Topic B>, the direction of the arrow shall be from Topic A to Topic B, and vice versa.
+
 * **2.6.	Any registered user shall be able to suggest that a post needs editing for grammar, content, and clarity.**
 
     * 2.6.1.	Registered users shall be able to highlight and comment sections that need editing using a dedicated interface, which shall be forwarded to the poster.
