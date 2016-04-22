@@ -200,9 +200,11 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.13.2.   When a topic is "in focus", if the user clicks on another topic on the screen, the previous topic shall no longer be "in focus", with the newly clicked topic now being "in focus".
 
-    * 2.13.3.   When a topic is "in focus", if the user clicks once more onto the topic, the views of the circles shall disappear, and the user shall be directed to the discussion page under the topic, where the user shall be able to see posts pertaining to the topic.
+    * 2.13.3.   When a topic is "in focus", if the user clicks once more onto the topic, the views of the circles shall disappear, and the user shall be directed to the "discussion page" belonging to the topic.
 
-        * 2.13.3.1. When viewing a discussion under a topic, if a user clicks the "zoom out" button, the user shall again be directed to the view with the current topic being "in focus", as described in Requirement 2.13.1.
+        * 2.13.3.1 In the "discussion page" of a topic, the user shall be able to see posts pertaining to the topic.
+
+        * 2.13.3.2. In the "discussion page" of a topic, if a user clicks the "zoom out" button, the user shall again be directed to the view with the current topic being "in focus", as described in Requirement 2.13.1.
 
 * **2.14.	Registered users shall be able to see related topics and posts in a suggested area of the home page.**
 
