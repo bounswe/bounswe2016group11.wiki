@@ -94,12 +94,6 @@ searching, see Requirements 2.9 and 2.10).
 
         * 2.3.4.3.	Registered users shall be able to tag multiple people to ask for their contribution.
 
-    * 2.3.5.	Registered users shall be able to tag posts to link concepts, topics, people and locations
-
-        * 2.3.5.1.	The system shall be able to automatically find relationships.
-
-        * 2.3.5.2.	The system shall be able to show relationships as indicated in 2.5.2
-
 * **2.4.	Any registered user shall be able to indicate that a “relationship” exists between two or more topics.**
 
     * 2.4.1.	Registered users shall be able to specify the relationship between a current topic and others without additional navigation.
