@@ -564,19 +564,12 @@ padding:0in 0in 1.0pt 0in'>
 name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
 style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: Overview of the new customer requests and review of current progress toward the next milestone<o:p></o:p></span></span></h5>
 
-<h5 style='line-height:150%'><a name=MinuteTopicSection></a><a
-name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
-style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 2: Overview of new, customer provided inofrmation on Maven and Git<o:p></o:p></span></span></h5>
-
 <h5 style='line-height:150%'><span style='mso-bookmark:MinuteTopicSection'><a
 name=MinuteDiscussion></a><a name=MinuteActionItems></a><span style='mso-fareast-font-family:
-"Times New Roman"'>Agenda Item 3: Resolution of how "relationships" and "tags" should exist and interrelate in the project sturcture <o:p></o:p></span></span></h5>
+"Times New Roman"'>Agenda Item 2: Resolution of how "relationships" and "tags" should exist and interrelate in the project sturcture <o:p></o:p></span></span></h5>
 
 <h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 4: The review of Group 4's progresss<o:p></o:p></span></h5>
-
-<h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 5: Further distribution of tasks regarding the creation of mockups and commentary of Group 4's work on modelling<o:p></o:p></span></h5>
+Item 3: Distribution of tasks<o:p></o:p></span></h5>
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
@@ -605,16 +598,16 @@ Item 5: Further distribution of tasks regarding the creation of mockups and comm
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
   
-  </span></span></span><![endif]>Corresponding with the customers in order to clarification the issue regarding the concepts of relationships and tags</p>
+  </span></span></span><![endif]>Updating of the requirements due to previous inconcsistencies</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
    
-<p class=MsoNormal>All team members</span></p>
+<p class=MsoNormal>Mustafa Erdoğan<br>Melih Barsbey </span></p>
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>In the meeting</p>
+  <p class=MsoNormal>23.59, <br>April 27 <br> Wed. </p>
   </td>
   </td>
  </tr>
@@ -622,16 +615,15 @@ Item 5: Further distribution of tasks regarding the creation of mockups and comm
  <tr style='mso-yfti-irow:2;height:.7in'>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  </span></span></span><![endif]>Preparing the first of review of Group 4's progress, especially modelling</p>
+  </span></span></span><![endif]>Preparing and uploading the 1.st and 2.nd customer meetings and, the 6. meeting</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
- <p class=MsoNormal>Merve </span><span class=SpellE>Cerit</p>
-  <p class=MsoNormal>Mustafa <span class=SpellE>Do&#287;ukan </span><span class=SpellE>Ocak</p>
+ <p class=MsoNormal>Özgür </span><span class=SpellE>Akyazı</p>
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, April 03, Sunday</p>
+  <p class=MsoNormal>23.59, <br>April 27 <br> Wed. </p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:3;height:.7in'>
@@ -639,102 +631,30 @@ Item 5: Further distribution of tasks regarding the creation of mockups and comm
   height:.7in'>
 
   </span></span></span><![endif]><span
-  style='mso-spacerun:yes'>&nbsp;</span>Preparing the mockup for the home page and related functions</p>
+  style='mso-spacerun:yes'>&nbsp;</span>Updating the plan, by adding details about the implementation, and also add new necessary milestones. Also, writing the milestone report.</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-<p class=MsoNormal>Mustafa Erdoğan</span></p>
+<p class=MsoNormal>Deniz Çelik</span></p>
   
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, April 03, Sunday</p>
+  <p class=MsoNormal>23.59, <br>April 27 <br> Wed. </p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:4;height:.7in'>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
 
-  </span></span></span><![endif]>Preparing the mockup for topic creation</p>
+  </span></span></span><![endif]>Updating the mockups already created, in order to be consistent with the corrected project description</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-<p class=MsoNormal>Özgür Akyazı</span></p>
+<p class=MsoNormal>Büşra Öziş <br>Merve Cerit <br> Mustafa Doğukan Ocak</span></p>
 
   </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23.59, April 03, Sunday</p>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
- </tr>
- <tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
   
-  </span></span></span><![endif]>Preparing the mockup for navigation among topics and posting under topics</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>Deniz Eren Çelik</span></p>
-<p class=MsoNormal>Melih Barsbey</span></p>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23.59, April 03, Sunday</p>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
- </tr>
-<tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-
-  </span></span></span><![endif]>Preparing the mockup for search function</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>Mehmet Özdemir</span></p>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23.59, April 03, Sunday</p>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
- </tr>
-<tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'> 
-
- 
-  </span></span></span><![endif]>Preparing the mockup for user pages and related functions</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>Büşra Öziş</span></p>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23.59, April 03, Sunday</p>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
- </tr>
-<tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  
-  </span></span></span><![endif]>Review and further editing of deliverables</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-<p class=MsoNormal>All team members</p>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23:59, April 05, Tuesday </p>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
- </tr>
 
 </table>
 
