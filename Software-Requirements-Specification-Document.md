@@ -216,6 +216,14 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.14.4.	Non-registered users shall only see popular topics.
 
+* **2.15.	Registered users shall be able to receive recommendations about other topics and users.**
+
+    * 2.15.1.	Registered users shall be able to see recommendations spontaneously after each login.
+
+    * 2.15.2.	Registered users shall be able to ask for more recommendations at any time.
+
+    * 2.15.3.	Registered users shall be able to change the time resolution of the recommended content.**
+
 * **2.16.	Registered users shall be able to create a profile so that people can learn about the user and their contributions.**
 
     * 2.16.1. 	User profiles shall have room to include their contact information.
@@ -271,14 +279,6 @@ searching, see Requirements 2.9 and 2.10).
     * 2.22.2.	Users shall be able to share/recommend content via other media such as email or social networks.
 
     * 2.22.3.	Users shall be able to see the number of times a post is recommended.
-
-* **2.23.	Users shall be able to receive recommendations about other topics and users.**
-
-    * 2.23.1.	Users shall be able to see recommendations spontaneously after each login.
-
-    * 2.23.2.	Users shall be able to ask for more recommendations at any time.
-
-* **2.24.	Users shall be able to change the time resolution of the recommended content.**
 
 
 ####Non-functional Requirements
