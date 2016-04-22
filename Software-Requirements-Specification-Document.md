@@ -150,7 +150,7 @@ searching, see Requirements 2.9 and 2.10).
 
    * 2.9.3.	Multiple search preferences at a time shall be available to the user.
 
-   * 2.9.4.	Searching in a post shall be available, instead of searching all the content of the web  site.
+   * 2.9.4.	Searching in a topic shall be available, instead of searching all the content of the web  site.
 
 * **2.10.	The users shall be able to search the registered users to see their profile and contributions to the site.**
 
