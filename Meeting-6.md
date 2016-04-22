@@ -598,7 +598,7 @@ Item 3: Distribution of tasks<o:p></o:p></span></h5>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
   
-  </span></span></span><![endif]>Updating of the requirements due to previous inconcsistencies</p>
+  </span></span></span><![endif]>Updating of the requirements due to previous inconsistencies</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
