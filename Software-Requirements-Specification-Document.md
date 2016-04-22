@@ -66,7 +66,7 @@ searching, see Requirements 2.9 and 2.10).
        * 2.2.2.1.	Outside content may take the form of tweets, videos, pictures news stories, blog posts.
        * 2.2.2.2.	Any registered user shall be able to introduce outside content with just entering the link to a dedicated interface (to the tweet, video, etc.)
 
-       * 2.2.2.3.	Registered users shall be able to see the contents of the link in the post without the need of traveling to the source site, within the length constraints set by the web site administration.
+       * 2.2.2.3.	Registered users shall be able to see the contents of the link in the post without the need of traveling to the source site, within the length constraints set by the application administration.
 
        * 2.2.2.4.	Registered users shall be able to find information within the web page as to content from which media/web sites are supported.
 
@@ -134,11 +134,11 @@ searching, see Requirements 2.9 and 2.10).
 
 * **2.8.	Any registered user shall be able to see a topic's original poster and top contributors on the page of pertaining to the topic.**
 
-* **2.9.	The content of the web site (which consists of topics, comments, users, tags, concepts) shall be searchable by the users.**
+* **2.9.	The content of the application (which consists of topics, comments, users, tags, concepts) shall be searchable by the users.**
 
     * 2.9.1.	In the search result, topics shall be listed via semantic search using tags and topic names.
 
-    * 2.9.2.	Search preferences shall be customizable(Time of creation, popularity, location etc.).
+    * 2.9.2.	Search preferences shall be customizable (time of creation, popularity, location etc.).
 
         * 2.9.2.1.	Users shall be able to search posts by location.
 
@@ -150,7 +150,7 @@ searching, see Requirements 2.9 and 2.10).
 
    * 2.9.3.	Multiple search preferences at a time shall be available to the user.
 
-   * 2.9.4.	Searching in a topic shall be available, instead of searching all the content of the web  site.
+   * 2.9.4.	Searching in a topic shall be available, instead of searching all the content of the application.
 
 * **2.10.	The users shall be able to search the registered users to see their profile and contributions to the site.**
 
