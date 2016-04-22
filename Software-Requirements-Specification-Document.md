@@ -240,7 +240,7 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.18.2.	The current site administrator shall respond to questions and concerns within 24 hours of reception.
 
-* **2.19.	Administrators shall be able to access to insider information**
+* **2.19.	Administrators shall be able to access to information that is not available to the registered and non-registered users.**
 
     * 2.19.1.	Administrators shall be able to access to popular topics
 
