@@ -469,21 +469,21 @@ table.MsoTableGrid
      ID="807176084">
      <td width=700 valign=top style='width:20pt;padding:0in 0in 0in 0in;
      height:.25in'>
-     <p class=MeetingInformation>Date: April 1, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
+     <p class=MeetingInformation>Date: April 17, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
      </td>
     </w:Sdt>
    </tr>
    <tr style='mso-yfti-irow:1;page-break-inside:avoid;height:.25in'>
     <td width=700 valign=top style='width:249.45pt;padding:0in 0in 0in 0in;
     height:.25in'>
-    <p class=MeetingInformation>Time: 18.05 &#8211; 19:45</p>
+    <p class=MeetingInformation>Time: 13.00 &#8211; 14:25</p>
     </td>
    </tr>
    <tr style='mso-yfti-irow:2;mso-yfti-lastrow:yes;page-break-inside:avoid;
     height:.25in'>
     <td width=700 valign=top style='width:249.45pt;padding:0in 0in 0in 0in;
     height:.25in'>
-    <p class=MeetingInformation>Location: Roof Cafeteria, <span class=SpellE>Boğaziçi</span> <span
+    <p class=MeetingInformation>Location: Kuzey Study, <span class=SpellE>Boğaziçi</span> <span
     class=SpellE>University</span>, Istanbul</p>
     </td>
    </tr>
@@ -522,7 +522,7 @@ table.MsoTableGrid
   height:30.85pt'>
   <h3><span style='mso-fareast-font-family:"Times New Roman"'>Timekeeper: </span></h3><span
   class=SpellE><span style='mso-fareast-font-family:"Times New Roman";
-  font-weight:normal'>Melih</span></span><span style='mso-bookmark:MinuteTopicSection';font-weight:normal'> <span class=SpellE>Barsbey</span></span><span
+  font-weight:normal'>Deniz</span></span><span style='mso-bookmark:MinuteTopicSection';font-weight:normal'> <span class=SpellE>Çelik</span></span><span
   style='mso-bookmark:MinuteTopicSection'><o:p></o:p></span>
   </td>
  
@@ -530,9 +530,9 @@ table.MsoTableGrid
   height:30.85pt'>
   <h3><span style='mso-fareast-font-family:"Times New Roman"'>Note taker: </span></h3><span
   class=SpellE><span style='mso-fareast-font-family:"Times New Roman";
-  font-weight:normal'>Melih</span></span><span
+  font-weight:normal'>Mustafa</span></span><span
 style=style='mso-bookmark:MinuteTopicSection';font-weight:normal;mso-bidi-font-weight:
-normal'> <span class=SpellE>Barsbey</span></span><span
+normal'> <span class=SpellE>Erdoğan</span></span><span
   style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
  </tr>
 </table>
@@ -580,7 +580,7 @@ Item 5: Further distribution of tasks regarding the creation of mockups and comm
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
-<p class=MsoNormal style='line-height:150%'>New customer requests were examined in light of the new customer requests. The team concluded that the team was on track regarding meeting the next milestone. The information provided on Maven and Git were discussed. The discussion of relationships and tasks evolved into a question for customers. The team felt the need for further clarification of application's structure before going on to the mockups, which led to a fruitful discussion. General overview and observation regarding Group 4's progress on modeling was made. After these discussions, the action items were concluded as below:</p>
+<p class=MsoNormal style='line-height:150%'>The action items were concluded as below:</p>
 
 <table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;border:none;mso-border-alt:solid windowtext .75pt;
