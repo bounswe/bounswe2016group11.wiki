@@ -212,15 +212,9 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.14.2.	Registered users shall be able to turn this feature on or off.
 
-    * 2.14.3.   Nonregistered users shall only see popular topics.
+    * 2.14.3.   Registered users shall be able to see popular topics based on location.
 
-* **2.15.	Users shall be able to see trending topics**
-
-    * 2.15.1.	Users shall be able to see trending topics  and posts according to their popularity
-
-    * 2.15.2.	Users shall be able to see trending topics on their homepage or on a separate section called trending topics.
-
-    * 2.15.3.	Users shall be able to see trending topics based on location.
+    * 2.14.4.	Non-registered users shall only see popular topics.
 
 * **2.16.	Registered users shall be able to create a profile so that people can learn about the user and their contributions.**
 
