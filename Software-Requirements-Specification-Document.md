@@ -192,7 +192,7 @@ searching, see Requirements 2.9 and 2.10).
     * 2.12.3.	Registered users shall be able to undo their reaction to a post.
 
 
-* **2.13.	While navigating the application, the users shall be able to see topics as written inside circles, and circles connected to each other with arrows as described in Requirements 2.5.1 through 2.5.4.
+* **2.13.	While navigating the application, the users shall be able to see topics as written inside circles, and circles connected to each other with arrows as described in Requirements 2.5.1 through 2.5.4.**
 
     * 2.13.1.   When a user clicks on any of the topics, this topic shall become "in focus", that is, the circle encompassing the topic shall navigate to the center of the screen, and more information regarding the topic (i.e. number of posts, number of posters, popular tags) shall be shown.
 
