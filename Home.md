@@ -42,6 +42,7 @@ Also: See our member pages and group meeting minutes below.
 3. [Meeting 3 - 11.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-3)
 4. [Meeting 4 - 25.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-4)
 5. [Meeting 5 - 01.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-5)
+6. [Meeting 6 - 17.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-6)
 
 ## Group 11 Members ##
 * [Büşra Öziş](Büşra Öziş)
