@@ -156,7 +156,7 @@ searching, see Requirements 2.9 and 2.10).
 
    * 2.10.1.	Registered users shall be able to hide themselves from being resulted at the search page.
 
-   * 2.10.2.	Non-english character sets shall be available for the user search.
+   * 2.10.2.	Non-English character sets shall be available for the user search.
 
 
 * **2.11.	Users shall be able to grade the accuracy of a post.**
@@ -202,9 +202,11 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.13.3.   When a topic is "in focus", if the user clicks once more onto the topic, the views of the circles shall disappear, and the user shall be directed to the "discussion page" belonging to the topic.
 
-        * 2.13.3.1 In the "discussion page" of a topic, the user shall be able to see posts pertaining to the topic.
+        * 2.13.3.1. In the "discussion page" of a topic, the user shall be able to see posts pertaining to the topic.
 
-        * 2.13.3.2. In the "discussion page" of a topic, if a user clicks the "zoom out" button, the user shall again be directed to the view with the current topic being "in focus", as described in Requirement 2.13.1.
+        * 2.13.3.2. In the "discussion page" of a topic, the user shall be able to see posts belonging to other topics, yet indicated by the poster to be also related to the current topic, as described in Requirement 2.2.3.1.
+
+        * 2.13.3.3. In the "discussion page" of a topic, if a user clicks the "zoom out" button, the user shall again be directed to the view with the current topic being "in focus", as described in Requirement 2.13.1.       
 
 * **2.14.	Registered users shall be able to see recommended and popular topics, and posts from the users they follow in the home page.**
 
