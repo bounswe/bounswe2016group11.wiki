@@ -74,10 +74,6 @@ searching, see Requirements 2.9 and 2.10).
         
        * 2.2.3.1. Additionally, user shall be able to indicate that the post pertains to other additional topics without changing the original topic that the post belongs to.
 
-    * 2.2.4.	Any registered user shall be able to contribute a summary of a post if they find it too lengthy and worthy of summarization.
-
-        * 2.2.4.1.	The summary for a post shall be accessible through a link placed on the post.
-
 * **2.3.	Registered users shall be able to mark topics and posts with strings of limited length called “tags”.**
 
     * 2.3.1.	Any registered user shall be able to add tags to a topic or post without additional navigation.
@@ -85,14 +81,6 @@ searching, see Requirements 2.9 and 2.10).
     * 2.3.2.	Any registered user shall be able to see tags that a topic or post received without additional navigation.
 
     * 2.3.3.	Registered users shall be able to search for topics and posts using tags.
-
-    * 2.3.4.	Registered users shall be able tag users to a topic. 
-
-        * 2.3.4.1	Registered users shall be able to change their notification settings.
-
-        * 2.3.4.2.	Registered users shall be able to prevent themselves from being tagged.
-
-        * 2.3.4.3.	Registered users shall be able to tag multiple people to ask for their contribution.
 
 * **2.4.	Any registered user shall be able to indicate that a “relationship” exists between two or more topics.**
 
@@ -112,21 +100,11 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.5.4.      The direction of the arrow shall mimic that of a sentence, that is, when a user indicates a relationship in the form of \<Topic A\> is \<related to\> \<Topic B\>, the direction of the arrow shall be from Topic A to Topic B, and vice versa (also see Requirement 2.4.3).
 
-* **2.6.	Any registered user shall be able to suggest that a post needs editing for grammar, content, and clarity.**
-
-    * 2.6.1.	Registered users shall be able to highlight and comment sections that need editing using a dedicated interface, which shall be forwarded to the poster.
-
-    * 2.6.2.	The owner of the post shall be able to accept or reject the changes suggested by other users.
-
-    * 2.6.3.	The owner of the post shall be able to see the name/reputation of the person suggesting edits. (See requirements regarding user functionality, Requirement 2.10 through 2.16)
-
 * **2.7.	Any administrator shall be able to merge two or more topics that they find those to be too close to each other content wise.**
 
     * 2.7.1.	The topic that now hosts the topics that were merged shall contain a warning notifying the registered users of the merging.
 
     * 2.7.2.	If a merging happens, the posts from all merged topics shall be pooled and chronologically organized.
-
-* **2.8.	Any registered user shall be able to see a topic's original poster and top contributors on the page of pertaining to the topic.**
 
 * **2.9.	The content of the application (which consists of topics, comments, users, tags, concepts) shall be searchable by the users.**
 
@@ -252,9 +230,7 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.19.3.	Administrators shall be able to access to the top searches
 
-* **2.20.	Registered users shall be able to deactivate their account.**
-
-    * 2.20.1.	Registered users shall be able to delete their account
+* **2.20.	Registered users shall be able to delete their account. **
 
 * **2.21.	System administrators shall be able to ban users who contribute meaningless content to topics or spam topics.**
 
