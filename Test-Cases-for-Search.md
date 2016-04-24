@@ -140,3 +140,19 @@
 |7) Type location|location "Sweden"||||
 |8) Click Search button.||||||
 |9) View results.||A page which displays a list of posts will be loaded. Post1 will be at the top. Post3 will follow it.||||
+
+**TEST CASE ID:** ??
+
+**Title:** Searching posts in a topic by user.
+
+**Related Requirements:** 2.9
+
+**Preconditions:** Topic "Jennifer Aniston" in the topic database, post1 created by user "Mary Anthony", post2 created by user "Joshua Bowie", post3 created by user "Amy London" under "Jennifer Aniston"
+
+
+| Steps | Data | Expected Result | Actual Result | P/F | Comments |
+| --- | --- | --- | --- | --- | --- |
+|1) Find Search Bar in the topic page.||||||
+|2) Type username|username "Joshua"|A search result screen will pop up under Search bar and post2 with user Joshua Bowie will be displayed.||||
+|3) Click Search Button.||||||
+|4) View results.||A page which displays a list of posts will be displayed. Post2 will be at the top.||||
