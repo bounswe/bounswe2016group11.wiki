@@ -49,3 +49,20 @@
 |3) Check "latest posted"||||||
 |4) Click Save Button.||Home Page will be loaded.||||
 
+**TEST CASE ID:** ??
+
+**Title:** A Registered User Searches for a Topic and Finds it.
+
+**Related Requirements:** 2.9
+
+**Precondition 1:** Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
+**Precondition 2:** User is logged in.
+**Precondition 3:** Search Preference of user is "latest posted".
+
+
+| Steps | Data | Expected Result | Actual Result | P/F | Comments |
+| --- | --- | --- | --- | --- | --- |
+|1) Registered user finds Search Bar on the current page.||||||
+|2) Registered user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Aniston". Below the Search Bar, a search results screen pops up. "Jennifer Aniston", "Jennifer Lawrence" and "Jennifer Lopez" are listed respectively on search results screen."||||
+|3) Registered user chooses "Jennifer Lopez" from the search results screen.||In the search bar, "Jennifer Lopez" appears.||||
+|4) Registered user clicks Search button.||A topic page associated with "Jennifer Lopez" will be loaded.||||
