@@ -30,3 +30,22 @@
 |2) Guest user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Lawrence". Below the Search Bar, a search results screen pops up. "Jennifer Lawrence", "Jennifer Aniston" and "Jennifer Lopez are listed respectively on search results screen."||||
 |3) Guest user goes on typing keyword.|keyword "Jennifer Lee"|Autocomplete does not offer anything. Search results screen is empty. In the search bar, "Jennifer Lee" appears.||||
 |4) Guest user clicks Search button.||A page that contains a text "no such a result" will be loaded. This page will contain a HomePage button.||||
+
+
+**TEST CASE ID:** ??
+
+**Title:** A Registered User Sets Her/His Search Preferences 
+
+**Related Requirements:** 2.9
+
+**Precondition 1:** Time of creation, latest posted, highest rated and location exist as preferences.
+**Precondition 2:** User is logged in the system.
+
+
+| Steps | Data | Expected Result | Actual Result | P/F | Comments |
+| --- | --- | --- | --- | --- | --- |
+|1) Find navigation bar on the current page.||||||
+|2) Find Search Preferences Button and click it.||Search Preferences Page will be loaded. Time of creation, latest posted, highest rated and location options will be displayed with check boxes.||||
+|3) Check "latest posted"||||||
+|4) Click Save Button.||Home Page will be loaded.||||
+
