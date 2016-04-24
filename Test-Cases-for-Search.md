@@ -1,4 +1,4 @@
-**TEST CASE ID:** ??
+**TEST CASE ID:** 1
 
 **Title:** A Guest User Searches for a Topic and Finds it.
 
@@ -15,7 +15,7 @@
 |4) Guest user clicks Search button.||A topic page associated with "Jennifer Lopez" will be loaded.||||
 
 
-**TEST CASE ID:** ??
+**TEST CASE ID:** 2
 
 **Title:** A Guest User Searches for a Topic and Fails to Find it.
 
@@ -32,7 +32,7 @@
 |4) Guest user clicks Search button.||A page that contains a text "no such a result" will be loaded. This page will contain a HomePage button.||||
 
 
-**TEST CASE ID:** ??
+**TEST CASE ID:** 3
 
 **Title:** A Registered User Sets Her/His Search Preferences 
 
@@ -49,7 +49,7 @@
 |3) Check "latest posted"||||||
 |4) Click Save Button.||Home Page will be loaded.||||
 
-**TEST CASE ID:** ??
+**TEST CASE ID:** 4
 
 **Title:** A Registered User Searches for a Topic and Finds it.
 
@@ -67,7 +67,7 @@
 |3) Registered user chooses "Jennifer Lopez" from the search results screen.||In the search bar, "Jennifer Lopez" appears.||||
 |4) Registered user clicks Search button.||A topic page associated with "Jennifer Lopez" will be loaded.||||
 
-**TEST CASE ID:** ??
+**TEST CASE ID:** 5
 
 **Title:** A Registered User Searches for a Topic and Fails to Find it.
 
@@ -85,7 +85,7 @@
 |3) Registered user goes on typing keyword.|keyword "Jennifer Lee"|Autocomplete does not offer anything. Search results screen is empty. In the search bar, "Jennifer Lee" appears.||||
 |4) Registered user clicks Search button.||A page that contains a text "no such a result" will be loaded. This page will contain a HomePage button.||||
 
-**TEST CASE ID:** ??
+**TEST CASE ID:** 6
 
 **Title:** A Registered User Searches for a Topic with a Search History.
 
@@ -104,7 +104,7 @@
 |3) Registered user chooses "Jennifer Aniston" from the search results screen.||In the search bar, "Jennifer Aniston" appears.||||
 |4) Registered user clicks Search button.||A topic page associated with "Jennifer Aniston" will be loaded.||||
 
-**TEST CASE ID:** ??
+**TEST CASE ID:** 7
 
 **Title:** Any User Searches for a Registered User.
 
@@ -120,7 +120,7 @@
 |3) Go on typing user name|user name "Mary Anthony"|No names will be visible on search results screen.||||
 |4) Click Search button.||A User Page associated with user "Mary Anthony" will be loaded.||||
 
-**TEST CASE ID:** ??
+**TEST CASE ID:** 8
 
 **Title:** Searching posts in a topic by location.
 
@@ -141,7 +141,7 @@
 |8) Click Search button.||||||
 |9) View results.||A page which displays a list of posts will be loaded. Post1 will be at the top. Post3 will follow it.||||
 
-**TEST CASE ID:** ??
+**TEST CASE ID:** 9
 
 **Title:** Searching posts in a topic by user.
 
