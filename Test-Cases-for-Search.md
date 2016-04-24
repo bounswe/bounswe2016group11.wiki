@@ -119,3 +119,24 @@
 |2) Type user name|user name "Mary"|A search result screen will pop up under Search bar and Mary Smith will be displayed.||||
 |3) Go on typing user name|user name "Mary Anthony"|No names will be visible on search results screen.||||
 |4) Click Search button.||A User Page associated with user "Mary Anthony" will be loaded.||||
+
+**TEST CASE ID:** ??
+
+**Title:** Searching posts in a topic by location.
+
+**Related Requirements:** 2.9
+
+**Preconditions:** Topic "Eurovision Song Contest" in the topic database, post1 with location "Sweden", post2 with location "Europe", post3 with location "Ericsson Globe,Stockholm" under "Eurovision Song Contest"
+
+
+| Steps | Data | Expected Result | Actual Result | P/F | Comments |
+| --- | --- | --- | --- | --- | --- |
+|1) Find Search Bar in the topic page.||||||
+|2) Type location|location "Europe"|||||
+|3) Click Search Button.||||||
+|4) View results.||A page which displays a list of posts will be displayed. Post2 will be at the top. Post1 and Post3 will follow it respectively.||||
+|5) Return to topic page.||||||
+|6) Find Search Bar in the topic page.||||||
+|7) Type location|location "Sweden"||||
+|8) Click Search button.||||||
+|9) View results.||A page which displays a list of posts will be loaded. Post1 will be at the top. Post3 will follow it.||||
