@@ -66,3 +66,56 @@
 |2) Registered user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Aniston". Below the Search Bar, a search results screen pops up. "Jennifer Aniston", "Jennifer Lawrence" and "Jennifer Lopez" are listed respectively on search results screen."||||
 |3) Registered user chooses "Jennifer Lopez" from the search results screen.||In the search bar, "Jennifer Lopez" appears.||||
 |4) Registered user clicks Search button.||A topic page associated with "Jennifer Lopez" will be loaded.||||
+
+**TEST CASE ID:** ??
+
+**Title:** A Registered User Searches for a Topic and Fails to Find it.
+
+**Related Requirements:** 2.9
+
+**Precondition 1:** Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
+**Precondition 2:** User is logged in.
+**Precondition 3:** Search Preference of user is "latest posted".
+
+
+| Steps | Data | Expected Result | Actual Result | P/F | Comments |
+| --- | --- | --- | --- | --- | --- |
+|1) Registered user finds Search Bar on the current page.||||||
+|2) Registered user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Aniston". Below the Search Bar, a search results screen pops up. "Jennifer Aniston", "Jennifer Lawrence" and "Jennifer Lopez" are listed respectively on search results screen."||||
+|3) Registered user goes on typing keyword.|keyword "Jennifer Lee"|Autocomplete does not offer anything. Search results screen is empty. In the search bar, "Jennifer Lee" appears.||||
+|4) Registered user clicks Search button.||A page that contains a text "no such a result" will be loaded. This page will contain a HomePage button.||||
+
+**TEST CASE ID:** ??
+
+**Title:** A Registered User Searches for a Topic with a Search History.
+
+**Related Requirements:** 2.9
+
+**Precondition 1:** Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
+**Precondition 2:** User is logged in.
+**Precondition 3:** Search Preference of user is "latest posted".
+**Precondition 4:** "Jennifer Lopez" was searched before by this user.
+
+
+| Steps | Data | Expected Result | Actual Result | P/F | Comments |
+| --- | --- | --- | --- | --- | --- |
+|1) Registered user finds Search Bar on the current page.||||||
+|2) Registered user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Lopez". Below the Search Bar, a search results screen pops up. "Jennifer Lopez" in bold characters, "Jennifer Aniston" and "Jennifer Lawrence" in normal characters are listed respectively on search results screen."||||
+|3) Registered user chooses "Jennifer Aniston" from the search results screen.||In the search bar, "Jennifer Aniston" appears.||||
+|4) Registered user clicks Search button.||A topic page associated with "Jennifer Aniston" will be loaded.||||
+
+**TEST CASE ID:** ??
+
+**Title:** Any User Searches for a Registered User.
+
+**Related Requirements:** 2.10
+
+**Preconditions:** Mary Smith and Mary Anthony with preference not to be resulted exist in User database.
+
+
+| Steps | Data | Expected Result | Actual Result | P/F | Comments |
+| --- | --- | --- | --- | --- | --- |
+|1) Find Search bar on the current page.||||||
+|2) Type user name|user name "Mary"|A search result screen will pop up under Search bar and Mary Smith will be displayed.||||
+|3) Go on typing user name|user name "Mary Anthony"|No names will be visible on search results screen.||||
+|4) Click Search button.||A User Page associated with user "Mary Anthony" will be loaded.||||
