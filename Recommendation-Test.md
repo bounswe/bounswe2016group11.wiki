@@ -57,7 +57,7 @@ In that moment the most popular topics are "Child Protection" and "Insecure Life
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
-|1) Registered User opens the home screen||The popular topics written in the home page are "Child Protection" and "Insecure Life". Also there is no recommended topics and posts to the non registered user.||||
+|1) User opens the home screen||The popular topics written in the home page are "Child Protection" and "Insecure Life". Also there is no recommended topics and posts to the non registered user.||||
 
 
 **TEST CASE ID:** 5
@@ -66,7 +66,7 @@ In that moment the most popular topics are "Child Protection" and "Insecure Life
 
 **Related Requirements:** 2.13
 
-**Preconditions:** A user logs in in the system.	
+**Preconditions:** User opens the homepage, system is up and running.	
 
 There are recommended topics for the user whose names are ""How long should I sleep?"" and ""The Evolution"" , and, the recommended users to follow are ""atillat"" and, ""stephenhawkng"".		
 
@@ -83,7 +83,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 
 **Related Requirements:** 2.13
 
-**Preconditions:** A user logs in the system.
+**Preconditions:** User opens the homepage, system is up and running.
 There are recommended topics for the user whose names are ""Found Happiness?"" and ""Batman Dark Knight Rises"" , and, the recommended users to follow are ""kamuran"" and, ""korolasica"". The topics ""Batman Dark Knight Rises"" is opened in 2012. 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
