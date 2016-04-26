@@ -25,16 +25,16 @@
 
 **Preconditions:**  
 **1)** The user is registered and logged in.  
-**2)** A topic (Hillary Clinton) exists in the system with no posts, and two tags.
+**2)** A topic (Hillary Clinton) exists in the system with no posts, and two tags which are //Primaries and //Wifey.
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) The user clicks the related link to create a new topic.||Registered user is presented with the topic creation screen.||||
-|2) Registered user enters the topic name she desires. | Topic name is "Donald Trump" |||||||
-|3) Registered user clicks on tags segment to provide tags for the topic.||Three semantically related tags are suggested, depending on the situation of the remote database at the moment e.g. //2016Elections //RepublicanParty //Primaries ||||
-|4) Registered user clicks on one of the tags (e.g. //2016Elections) to add the tag.||The tag is added.||||
+|2) Registered user enters the topic name. | Topic name is "Donald Trump" |||||||
+|3) Registered user clicks on tags segment to provide tags for the topic.||Three semantically related tags are suggested, depending on the situation of the remote database at the moment, which are//2016Elections //RepublicanParty //Primaries ||||
+|4) Registered user clicks on the tag //2016Elections to add the tag.|2016Elections|The tag is added.||||
 |5) The user clicks on the relevant part to add a relationship ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Hillary Clinton is suggested as a potential second referent||||
-|6) The user accepts the Hillary Clinton suggestion and enters a relationship, and closes the add relationship window affirmatively | The relationship entered is \<Donald Trump\> \<may compete with\> \<Hillary Clinton\> | The user is directed back to the topic creation screen. The newly added relationship is visible on the screen.||||
+|6) The user accepts the Hillary Clinton suggestion and enters a relationship, and closes the add relationship window affirmatively | The relationship entered is \<Donald Trump\> \<may compete with\> \<Hillary Clinton\> | The user is directed back to the topic creation screen. The newly added relationship is visible on the screen under the part of relationships.||||
 |7) The user leaves the check box for "Add Post" empty and clicks "OK" to finalize topic creation. ||The user is directed to the global view with the topic Donald Trump in focus. Close by, the topic Hillary Clinton is seen, with an arrow extending from Donald Trump to Hillary Clinton, on which it writes "may compete with".||||
 
 **TEST CASE ID:** 3
@@ -45,12 +45,12 @@
 
 **Preconditions:**  
 **1)** The user is registered and logged in.  
-**2)** Two topics (Hillary Clinton, Donald Trump) exist in the system.
+**2)** Two topics (Hillary Clinton, Donald Trump) exist in the system with no posts.
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) The user clicks the related link to create a new topic.||Registered user is presented with the topic creation screen.||||
-|2) Registered user enters the topic name she desires. | Topic name is "Hillary Clinton" |||||||
+|2) Registered user enters the topic name. | Topic name is "Hillary Clinton" |||||||
 |3) The user leaves the check box for "Add Post" empty and clicks "OK" to finalize topic creation ||The user is warned that this topic already exists, and is directed to the discussion page for Hillary Clinton (which is currently empty).||||
 
 **TEST CASE ID:** 4
@@ -66,14 +66,14 @@
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) The user clicks the related link to create a new topic.||Registered user is presented with the topic creation screen.||||
-|2) Registered user enters the topic name she desires. | Topic name is "Barack Obama" |||||||
-|3) Registered user clicks on tags segment to provide tags for the topic.||Three semantically related tags are suggested, depending on the situation of the remote database at the moment e.g. //Retirement //USA //Elections2016 ||||
+|2) Registered user enters the topic name. | Topic name is "Barack Obama" |||||||
+|3) Registered user clicks on tags segment to provide tags for the topic.||Three semantically related tags are suggested, depending on the situation of the remote database at the moment, which are //Retirement //USA //Elections2016 ||||
 |4) The user ignores the suggestions and adds one tag by typing. | Enters "//ExPresidents". |The tag //ExPresidents is added.||||
 |5) The user clicks on the relevant part to add a relationship ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Donald Trump and Hillary Clinton is suggested as potential second referents||||
 |6) The user leaves the check box for "Add Post" empty and clicks "OK" to finalize topic creation ||The user is directed to the global view with the topic Hillary Clinton in focus (to see what "in focus" means, see the 1.4 Dictionary in the [Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)||||
-|7) The user accepts the Donald Trump suggestion and enters a relationship, and closes the add relationship window affirmatively | The relationship entered is \<Donald Trump\> \<does not like\> \<Barack Obama\> | The user is directed back to the topic creation screen. The newly added relationship is visible on the screen.||||
+|7) The user accepts the Donald Trump suggestion and enters a relationship, and closes the add relationship window affirmatively.| The relationship entered is \<Donald Trump\> \<does not like\> \<Barack Obama\> | The user is directed back to the topic creation screen. The newly added relationship is visible on the screen.||||
 |8) The user fills in the check box for "Add Post" and clicks "OK" to finalize topic creation ||The user is directed to the discussion page of the newly created topic Barack Obama, with new post creation dialog box open.||||
-|9) The user fills in the post with text | The text entered is: "I think Barack Obama is having great fun watching the 2016 election process!".|The user sees her post on top of the discussion page under the topic Barack Obama.||||
+|9) The user fills in the post with text.| The text entered is: "I think Barack Obama is having great fun watching the 2016 election process!".|The user sees her post on top of the discussion page under the topic Barack Obama.||||
 
 
 
