@@ -85,7 +85,7 @@
 
 **Preconditions:**  
 **1)** The user is registered and logged in.  
-**2)** Three topics (Hillary Clinton, Donald Trump,Barack Obama) exist in the system.
+**2)** Three topics (Hillary Clinton, Donald Trump,Barack Obama) exist in the system.  
 **3)** Two relationships \<Donald Trump\> \<does not like\> \<Barack Obama\>, \<Donald Trump\> \<may compete with\> \<Hillary Clinton\> exist in the system.
 
 
@@ -103,7 +103,7 @@
 
 **Preconditions:**  
 **1)** The user is registered and logged in.  
-**2)** Three topics (Hillary Clinton, Donald Trump,Barack Obama) exist in the system.
+**2)** Three topics (Hillary Clinton, Donald Trump,Barack Obama) exist in the system.  
 **3)** Three relationships \<Donald Trump\> \<does not like\> \<Barack Obama\>, \<Donald Trump\> \<may compete with\> \<Hillary Clinton\> and \<Hillary Clinton\> \<competed before\> \<Barack Obama\> exist in the system.
 
 
@@ -122,7 +122,7 @@
 
 **Preconditions:**  
 **1)** The user is registered and logged in.  
-**2)** Three topics (Hillary Clinton, Donald Trump,Barack Obama) exist in the system.
+**2)** Three topics (Hillary Clinton, Donald Trump,Barack Obama) exist in the system.  
 **3)** Three relationships \<Donald Trump\> \<does not like\> \<Barack Obama\>, \<Donald Trump\> \<may compete with\> \<Hillary Clinton\> and \<Hillary Clinton\> \<competed before\> \<Barack Obama\> exist in the system.
 
 
