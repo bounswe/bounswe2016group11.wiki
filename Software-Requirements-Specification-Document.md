@@ -182,7 +182,7 @@ searching, see Requirements 2.9 and 2.10).
 
         * 2.11.3.2. In the "discussion page" of a topic, the user shall be able to see posts belonging to other topics, yet indicated by the poster to be also related to the current topic, as described in Requirement 2.2.3.1.
 
-        * 2.11.3.3. In the "discussion page" of a topic, if a user clicks the "zoom out" button, the user shall again be directed to the global view with the current topic being "in focus", as described in Requirement 2.13.1.       
+        * 2.11.3.3. In the "discussion page" of a topic, if a user clicks the "zoom out" button, the user shall again be directed to the global view with the current topic being "in focus", as described in Requirement 2.11.1.       
 
 * **2.12.	Registered users shall be able to see recommended and popular topics, and posts from the users they follow in the home page.**
 
