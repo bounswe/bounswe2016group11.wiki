@@ -6,7 +6,7 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 
 **Development 6: Test Cases**
 
-[Test Cases](https://github.com/bounswe/bounswe2016group11/wiki/Test-Cases)
+[Test Plan](https://github.com/bounswe/bounswe2016group11/wiki/Test-Cases)
 
 **Development 5: Mockups and Peer Review**
 
