@@ -95,8 +95,26 @@
 |2) The user clicks on the relevant part to add a relationship. ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Donald Trump and Barack Obama are suggested as a potential second referent.||||||
 |3)The user accepts the Barack Obama suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is <Hillary Clinton> <competed before> <Barack Obama>|The user is directed back to the topic Hillary Clinton in focus. The newly added relationship is visible on the screen.||||
 
-
 **TEST CASE ID:** 6
+
+**Title:** A Registered User Strengthen a Relationship Between Two Topics
+
+**Related Requirements:** 2.4, 2.5
+
+**Preconditions:**  
+**1)** The user is registered and logged in.  
+**2)** Three topics (Hillary Clinton, Donald Trump,Barack Obama) exist in the system.
+**3)** Three relationships \<Donald Trump\> \<does not like\> \<Barack Obama\>, \<Donald Trump\> \<may compete with\> \<Hillary Clinton\> and \<Hillary Clinton\> \<competed before\> \<Barack Obama\> exist in the system.
+
+
+| Steps | Data | Expected Result | Actual Result | P/F | Comments |
+| --- | --- | --- | --- | --- | --- |
+|1) The user clicks to a topic in "global page".|Hillary Clinton|The user is directed to the topic Hillary Clinton in focus.||||
+|2) The user clicks on the relevant part to add a relationship. ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Donald Trump and Barack Obama are suggested as a potential second referent.||||||
+|3)The user accepts the Barack Obama suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is <Hillary Clinton> <competed before> <Barack Obama>|The user is directed back to the topic Hillary Clinton in focus. The added relationship is visible on the screen by thicker arrow.||||
+
+
+**TEST CASE ID:** 7
 
 **Title:** A Registered User Introduces a reverse Relationship Between Two Existing Topics that Have Relation Before
 
