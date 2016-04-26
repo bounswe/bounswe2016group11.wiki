@@ -32,9 +32,9 @@
 |3) User clicks to Yes||User is redirected the guest user homepage, Sign up and Log in buttons can be seen at the top right.||||
 |4) User clicks Log in|user credentials|A pop-up window appears with the text "Error, please sign up first."||||
 
-**TEST CASE ID:** 2
+**TEST CASE ID:** 3
 
-**Title:** Deleting the account
+**Title:** Canceling the action related to deleting the account
 
 **Related Requirements:** 2.18
 
@@ -45,6 +45,6 @@
 | --- | --- | --- | --- | --- | --- |
 |1) User clicks to 'Settings' at the bottom left of the homepage.||Settings list is appeared with the options: Delete my account, Change the language||||
 |2) User chooses Delete my account||A pop-up window appears with the text "Do you approve permanently deleting your account?" and the options Yes and No||||
-|3) User clicks to No.||User is redirected her profile.||||
+|3) User clicks to No.||User is redirected to her profile.||||
 
 
