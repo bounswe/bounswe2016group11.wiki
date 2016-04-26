@@ -9,22 +9,22 @@
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) User finds the input area on the topic page.||||||
-|2) User types 'My Initial post! yay!' and click 'post'.|input "Post Input"|||||
-|2) User clicks 'post'.|input 'My Initial post! yay!'|The post is added to the current topic and shown in the topic page.||||
+|2) User enters text and click 'post'.|'My Initial post! yay!' |||||
+|3) User clicks 'post'.||The post is added to the current topic and shown in the topic page.||||
 
 **TEST CASE ID:** 2
 
-**Title:** A Registered User posts 'hello from Ukraine!' Tweet to a Topic.
+**Title:** A Registered User posts a Tweet to a Topic.
 
 **Related Requirements:** 2.2
 
-**Precondition 1:** The tweet that will be posted exists.   
-**Precondition 2:** User is logged in.
+**Precondition 1:** System is up and running. The tweet that will be posted exists.   
+**Precondition 2:** User is logged in, and her account is linked with her Twitter.
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
-|1) User finds the 'link' input area on the topic page."||||
+|1) User clicks to 'Link' on the topic page."|||A text area pops up.|
 |2) User types the link of the tweet to the area.|keyword: the link of the tweet|||||
 |3) User clicks post.|the link of the tweet|The tweet is posted to the related topic and shown in the topic page||||
 
