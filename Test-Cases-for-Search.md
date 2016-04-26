@@ -39,6 +39,7 @@
 **Related Requirements:** 2.9
 
 **Precondition 1:** Time of creation, latest posted, highest rated and location exist as preferences.
+
 **Precondition 2:** User is logged in the system.
 
 
@@ -56,7 +57,9 @@
 **Related Requirements:** 2.9
 
 **Precondition 1:** Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
+
 **Precondition 2:** User is logged in.
+
 **Precondition 3:** Search Preference of user is "latest posted".
 
 
@@ -74,7 +77,9 @@
 **Related Requirements:** 2.9
 
 **Precondition 1:** Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
+
 **Precondition 2:** User is logged in.
+
 **Precondition 3:** Search Preference of user is "latest posted".
 
 
@@ -92,8 +97,11 @@
 **Related Requirements:** 2.9
 
 **Precondition 1:** Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
+
 **Precondition 2:** User is logged in.
+
 **Precondition 3:** Search Preference of user is "latest posted".
+
 **Precondition 4:** "Jennifer Lopez" was searched before by this user.
 
 
