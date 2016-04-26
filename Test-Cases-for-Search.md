@@ -4,7 +4,7 @@
 
 **Related Requirements:** 2.7
 
-**Preconditions:** Topic with name "Jennifer Lopez" which has been searched 10 times before by any user, topic with name "Jennifer Lawrence" searched 15 times before by any user, topic with name "Jennifer Aniston" searched 14 times before by any user exist in topic database.
+**Preconditions:** System is up and running. Topic with name "Jennifer Lopez" which has been searched 10 times before by any user, topic with name "Jennifer Lawrence" searched 15 times before by any user, topic with name "Jennifer Aniston" searched 14 times before by any user exist in topic database.
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
@@ -21,7 +21,7 @@
 
 **Related Requirements:** 2.7
 
-**Preconditions:** Topic with name "Jennifer Lopez" which has been searched 10 times before by any user, topic with name "Jennifer Lawrence" searched 15 times before by any user, topic with name "Jennifer Aniston" searched 14 times before by any user exist in topic database.
+**Preconditions:** System is up and running. Topic with name "Jennifer Lopez" which has been searched 10 times before by any user, topic with name "Jennifer Lawrence" searched 15 times before by any user, topic with name "Jennifer Aniston" searched 14 times before by any user exist in topic database.
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
@@ -38,7 +38,7 @@
 
 **Related Requirements:** 2.7
 
-**Precondition 1:** Time of creation, latest posted, highest rated and location exist as preferences.
+**Precondition 1:** System is up and running. Time of creation, latest posted, highest rated and location exist as preferences.
 
 **Precondition 2:** User is logged in the system.
 
@@ -56,7 +56,7 @@
 
 **Related Requirements:** 2.7
 
-**Precondition 1:** Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
+**Precondition 1:** System is up and running. Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
 
 **Precondition 2:** User is logged in.
 
@@ -76,7 +76,7 @@
 
 **Related Requirements:** 2.7
 
-**Precondition 1:** Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
+**Precondition 1:**System is up and running. Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
 
 **Precondition 2:** User is logged in.
 
@@ -96,7 +96,7 @@
 
 **Related Requirements:** 2.7
 
-**Precondition 1:** Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
+**Precondition 1:**System is up and running. Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
 
 **Precondition 2:** User is logged in.
 
@@ -118,7 +118,7 @@
 
 **Related Requirements:** 2.8
 
-**Preconditions:** Mary Smith and Mary Anthony with preference not to be resulted exist in User database.
+**Preconditions:** Mary Smith and Mary Anthony(with preference not to be resulted) exist in User database.
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
@@ -134,7 +134,7 @@
 
 **Related Requirements:** 2.7
 
-**Preconditions:** Topic "Eurovision Song Contest" in the topic database, post1 with location "Sweden", post2 with location "Europe", post3 with location "Ericsson Globe,Stockholm" under "Eurovision Song Contest"
+**Preconditions:**System is up and running. Topic "Eurovision Song Contest" in the topic database, post1 with location "Sweden", post2 with location "Europe", post3 with location "Ericsson Globe,Stockholm" under "Eurovision Song Contest"
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
@@ -155,7 +155,7 @@
 
 **Related Requirements:** 2.7
 
-**Preconditions:** Topic "Jennifer Aniston" in the topic database, post1 created by user "Mary Anthony", post2 created by user "Joshua Bowie", post3 created by user "Amy London" under "Jennifer Aniston"
+**Preconditions:**System is up and running. Topic "Jennifer Aniston" in the topic database, post1 created by user "Mary Anthony", post2 created by user "Joshua Bowie", post3 created by user "Amy London" under "Jennifer Aniston"
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
