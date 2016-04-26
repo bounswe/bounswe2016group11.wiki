@@ -4,4 +4,4 @@
 
 [Test Cases for Posts](https://github.com/bounswe/bounswe2016group11/wiki/Test-Cases-for-Posts)
 
-[Test Cases for Recommendation](https://github.com/bounswe/bounswe2016group11/wiki/Recommendation-Test)
+[Test Cases for Recommendation](https://github.com/bounswe/bounswe2016group11/wiki/Test-Cases-for-Recommendation)
