@@ -74,3 +74,42 @@
 |7) The user accepts the Donald Trump suggestion and enters a relationship, and closes the add relationship window affirmatively | The relationship entered is \<Donald Trump\> \<does not like\> \<Barack Obama\> | The user is directed back to the topic creation screen. The newly added relationship is visible on the screen.||||
 |8) The user fills in the check box for "Add Post" and clicks "OK" to finalize topic creation ||The user is directed to the discussion page of the newly created topic Barack Obama, with new post creation dialog box open.||||
 |9) The user fills in the post with text | The text entered is: "I think Barack Obama is having great fun watching the 2016 election process!".|The user sees her post on top of the discussion page under the topic Barack Obama.||||
+
+
+
+**TEST CASE ID:** 5
+
+**Title:** A Registered User Introduces a Relationship Between Two Existing Topics
+
+**Related Requirements:** 2.4, 2.5
+
+**Preconditions:**  
+**1)** The user is registered and logged in.  
+**2)** Three topics (Hillary Clinton, Donald Trump,Barack Obama) exist in the system.
+**3)** Two relationships \<Donald Trump\> \<does not like\> \<Barack Obama\>, \<Donald Trump\> \<may compete with\> \<Hillary Clinton\> exist in the system.
+
+
+| Steps | Data | Expected Result | Actual Result | P/F | Comments |
+| --- | --- | --- | --- | --- | --- |
+|1) The user clicks to a topic in "global page".|Hillary Clinton|The user is directed to the topic Hillary Clinton in focus.||||
+|2) The user clicks on the relevant part to add a relationship. ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Donald Trump and Barack Obama are suggested as a potential second referent.||||||
+|3)The user accepts the Barack Obama suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is <Hillary Clinton> <competed before> <Barack Obama>|The user is directed back to the topic Hillary Clinton in focus. The newly added relationship is visible on the screen.||||
+
+
+**TEST CASE ID:** 6
+
+**Title:** A Registered User Introduces a reverse Relationship Between Two Existing Topics that Have Relation Before
+
+**Related Requirements:** 2.4, 2.5
+
+**Preconditions:**  
+**1)** The user is registered and logged in.  
+**2)** Three topics (Hillary Clinton, Donald Trump,Barack Obama) exist in the system.
+**3)** Three relationships \<Donald Trump\> \<does not like\> \<Barack Obama\>, \<Donald Trump\> \<may compete with\> \<Hillary Clinton\> and \<Hillary Clinton\> \<competed before\> \<Barack Obama\> exist in the system.
+
+
+| Steps | Data | Expected Result | Actual Result | P/F | Comments |
+| --- | --- | --- | --- | --- | --- |
+|1) The user clicks to a topic in "global page".|Barack Obama|The user is directed to the topic Barack Obama in focus.||||
+|2) The user clicks on the relevant part to add a relationship. ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Donald Trump and Hillary Clinton are suggested as a potential second referent.||||||
+|3)The user accepts the Donald Trump suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is \<Barack Obama\> \<is the man of\> \<Donald Trump\>|The user is directed back to the topic Barack Obama in focus. The newly added relationship is visible on the screen.||||
