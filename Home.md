@@ -48,6 +48,10 @@ Also: See our member pages and group meeting minutes below.
 5. [Meeting 5 - 01.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-5)
 6. [Meeting 6 - 17.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-6)
 
+## Customer Meetings ##
+1. [Customer Meeting 1 - 25.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-1)
+2. [Customer Meeting 2 - 07.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-2)
+
 ## Group 11 Members ##
 * [Büşra Öziş](Büşra Öziş)
 * [Deniz Çelik](Deniz Çelik)
