@@ -8,4 +8,3 @@
 
 [Test Cases for User Profiles](https://github.com/bounswe/bounswe2016group11/wiki/Test-Cases-for-User-Profiles)
 
-[Test Cases for Administrator Actions](https://github.com/bounswe/bounswe2016group11/wiki/Test-Cases-for-Administrator-Actions)
