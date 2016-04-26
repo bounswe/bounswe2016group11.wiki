@@ -130,4 +130,4 @@
 | --- | --- | --- | --- | --- | --- |
 |1) The user clicks to a topic in "global page".|Barack Obama|The user is directed to the topic Barack Obama in focus.||||
 |2) The user clicks on the relevant part to add a relationship. ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Donald Trump and Hillary Clinton are suggested as a potential second referent.||||||
-|3)The user accepts the Donald Trump suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is \<Barack Obama\> \<is the man of\> \<Donald Trump\>|The user is directed back to the topic Barack Obama in focus. The newly added relationship is visible on the screen.||||
+|3)The user accepts the Donald Trump suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is \<Barack Obama\> \<was the man of\> \<Donald Trump\>|The user is directed back to the topic Barack Obama in focus. The newly added relationship is visible on the screen.||||
