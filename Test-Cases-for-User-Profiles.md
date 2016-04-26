@@ -1,18 +1,18 @@
 **TEST CASE ID:** 1
 
-**Title:** A Guest User Searches for a Topic and Finds it.
+**Title:** Creation of Profile.
 
-**Related Requirements:** 2.7
+**Related Requirements:** 2.14
 
-**Preconditions:** System is up and running. Topic with name "Jennifer Lopez" which has been searched 10 times before by any user, topic with name "Jennifer Lawrence" searched 15 times before by any user, topic with name "Jennifer Aniston" searched 14 times before by any user exist in topic database.
+**Preconditions:** System is up and running. A user registers with the name Tester and logs in.
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
-|1) Guest user finds Search Bar on the current page.||||||
-|2) Guest user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Lawrence". Below the Search Bar, a search results screen pops up. "Jennifer Lawrence", "Jennifer Aniston" and "Jennifer Lopez are listed respectively on search results screen."||||
-|3) Guest user chooses "Jennifer Lopez" from the search results screen.||In the search bar, "Jennifer Lopez" appears.||||
-|4) Guest user clicks Search button.||A topic page associated with "Jennifer Lopez" will be loaded.||||
+|1) User clicks to 'Profile' at the bottom left of the homepage.||A profile template is open with username:Tester||||
+|2) User clicks to profil picture area.||A list is appeared with the options 1-See 2-Change||||
+|3) User clicks to Change.||A window pops up with the upload button.||||
+|4) User enters the link.|link: https://www.google.com.tr/search?q=profile+photos&tbm=isch&imgil=MRkhaaXe7sJabM%253A%|A cat picture is appeared as profile picture.||
 
 
 **TEST CASE ID:** 2
