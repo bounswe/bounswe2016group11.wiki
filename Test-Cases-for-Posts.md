@@ -24,9 +24,9 @@
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
-|1) User clicks to 'Link' on the topic page."|||A text area pops up.|
-|2) User types the link of the tweet to the area.|keyword: the link of the tweet|||||
-|3) User clicks post.|the link of the tweet|The tweet is posted to the related topic and shown in the topic page||||
+|1) User clicks to 'Link' on the topic page."||A text area pops up.||
+|2) User types the link of the tweet to the area.|link: https://twitter.com/business/status/725055152114245632|||||
+|3) User clicks post.||The tweet is posted to the related topic and shown in the topic page as a post.||||
 
 
 **TEST CASE ID:** 3
