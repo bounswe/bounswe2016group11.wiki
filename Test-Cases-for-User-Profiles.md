@@ -1,6 +1,6 @@
 **TEST CASE ID:** 1
 
-**Title:** Creation of Profile.
+**Title:** Creation of Profile
 
 **Related Requirements:** 2.14
 
@@ -12,7 +12,8 @@
 |1) User clicks to 'Profile' at the bottom left of the homepage.||A profile template is open with username:Tester||||
 |2) User clicks to profil picture area.||A list is appeared with the options 1-See 2-Change||||
 |3) User clicks to Change.||A window pops up with the upload button.||||
-|4) User enters the link.|link: https://www.google.com.tr/search?q=profile+photos&tbm=isch&imgil=MRkhaaXe7sJabM%253A%|A cat picture is appeared as profile picture.||
+|4) User enters the link.|link: https://www.google.com.tr/isch&imgil=MRkhaaXe7sJabM%253A%|A cat picture is appeared as profile picture.||
+|5) User clicks to 'Info' under the profile picture and writes, and clicks 'OK.'|'Animals and kids<3, I love pink.'|Under the profile picture, the area 'Info' is appeared with the given data 'Animals and kids<3,I love pink'.||   
 
 
 **TEST CASE ID:** 2
