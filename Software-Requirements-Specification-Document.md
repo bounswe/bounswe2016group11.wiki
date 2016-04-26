@@ -96,7 +96,7 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.4.3.    When a registered user is attempting to define a relationship, the user shall be asked to provide the direction and the type of the relationship as in \<Topic A\> is \<related to\> \<Topic B\>, where Topic A and Topic B are any two topics, relation is of a user-defined type, and with it being possible to reverse the relationship by exchanging the positions of Topic A and Topic B.
 
-* **2.5.	In the "global view" of the application, the relations between any two topics shall be indicated with one or more arrows that connects the two topics, with arrows carrying visible strings that denote the type of the relationship. (For what "global view" is, see Requirement 2.13 and 1.4 Definitions).**
+* **2.5.	In the "global view" of the application, the relations between any two topics shall be indicated with one or more arrows that connects the two topics, with arrows carrying visible strings that denote the type of the relationship. (For what "global view" is, see Requirement 2.11 and 1.4 Definitions).**
 
     * 2.5.1.      The topic names shall be represented inside circles.
 
