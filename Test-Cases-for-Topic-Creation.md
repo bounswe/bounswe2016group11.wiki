@@ -15,5 +15,4 @@
 |3) Registered user clicks on tags segment to provide tags for the topic.||Three semantically related tags are suggested, depending on the situation of the remote database at the moment e.g. //DonaldTrump //BernieSanders //2016Elections ||||
 |4) Registered user clicks on one of the tags (e.g. //2016Elections) to add the tag.||The tag is added.||||
 |5) The user adds one more tag by typing. | Enters "//Democracy". |The tag //Democracy is added.||||
-|6) ||||||
-|7) The user leaves the parts "Add Relationships" and "Add Post" empty and clicks "OK" to finalize topic creation ||The user is directed to the global view with the topic Hillary Clinton in focus (that is the user shall see a circle with the name Hillary Clinton written inside, and tags //2016 Elections and //Democracy presented, and with No. of posts: 0, and No. of posters: 0.||||
+|6) The user leaves the parts "Add Relationships" and "Add Post" empty and clicks "OK" to finalize topic creation ||The user is directed to the global view with the topic Hillary Clinton in focus (that is the user shall see a circle with the name Hillary Clinton written inside, and tags //2016 Elections and //Democracy presented, and with No. of posts: 0, and No. of posters: 0.||||
