@@ -28,9 +28,11 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
  **User:**  People who participate in the system who can contribute to the discussion in a variety of ways such as by introducing topics, posting to topics, making comments, tagging, grading posts etc. The users shall need to be registered to use the system.
 
- **Topic:** The main concept under which the content on the system shall be organized. Topics are user-typed strings that work as the title to an ongoing discussion/conversation (which consist of \"posts\", see below).
+ **Topic:** The main concept under which the content on the system shall be organized. Topics are user-typed strings that work as the title to an ongoing discussion/conversation (which consist of "posts", see below).
 
- **\"Global view\" of the application
+ **"Global view" of the application:** This is the main view of the application, where topics are presented inside circles, and the relations between topics are denoted with arrows.
+
+ **In focus:** A topic that is "in focus" is a topic that is in a special situation in the global view. When a user clicks on a topic in the global view, circle of the topic is highlighted and moved to the center of the screen, more information regarding the topic is presented inside the circle (e.g. tags, number of posts and posters), and topics related to the current topic are shown around the topic with relations denoted by arrows - this is what being "in focus" is. Only one topic can be "in focus" at once.
 
  **Post:** Specific contributions of content to a topic enclosed into a block, containing the user's details and the date and time it was submitted.
 
@@ -58,7 +60,7 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
     * 2.2.1.	Comments shall be input consisting of a string.
 
-       * 2.2.1.1.	The users shall be able to mark their comments as \“questions\”.
+       * 2.2.1.1.	The users shall be able to mark their comments as “questions”.
 
        * 2.2.1.2.	The users shall be able to search for questions within a topic (for other functionalities regarding 
 searching, see Requirements 2.9 and 2.10).
@@ -180,7 +182,7 @@ searching, see Requirements 2.9 and 2.10).
 
         * 2.13.3.2. In the "discussion page" of a topic, the user shall be able to see posts belonging to other topics, yet indicated by the poster to be also related to the current topic, as described in Requirement 2.2.3.1.
 
-        * 2.13.3.3. In the "discussion page" of a topic, if a user clicks the "zoom out" button, the user shall again be directed to the view with the current topic being "in focus", as described in Requirement 2.13.1.       
+        * 2.13.3.3. In the "discussion page" of a topic, if a user clicks the "zoom out" button, the user shall again be directed to the global view with the current topic being "in focus", as described in Requirement 2.13.1.       
 
 * **2.14.	Registered users shall be able to see recommended and popular topics, and posts from the users they follow in the home page.**
 
