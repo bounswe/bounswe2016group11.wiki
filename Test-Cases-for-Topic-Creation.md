@@ -6,7 +6,7 @@
 
 **Preconditions:**  
 **1)** The user is registered.  
-**2)** No topic currently exists in the system.
+**2)** No topics and no relationships currently exist in the system.
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
