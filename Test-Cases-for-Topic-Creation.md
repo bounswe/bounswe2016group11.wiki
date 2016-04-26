@@ -93,7 +93,7 @@
 | --- | --- | --- | --- | --- | --- |
 |1) The user clicks to a topic in "global page".|Hillary Clinton|The user is directed to the topic Hillary Clinton in focus.||||
 |2) The user clicks on the relevant part to add a relationship. ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Donald Trump and Barack Obama are suggested as a potential second referent.||||||
-|3)The user accepts the Barack Obama suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is <Hillary Clinton> <competed before> <Barack Obama>|The user is directed back to the topic Hillary Clinton in focus. The newly added relationship is visible on the screen.||||
+|3)The user accepts the Barack Obama suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is \<Hillary Clinton\> \<competed before\> \<Barack Obama\>|The user is directed back to the topic Hillary Clinton in focus. The newly added relationship is visible on the screen.||||
 
 **TEST CASE ID:** 6
 
@@ -111,7 +111,7 @@
 | --- | --- | --- | --- | --- | --- |
 |1) The user clicks to a topic in "global page".|Hillary Clinton|The user is directed to the topic Hillary Clinton in focus.||||
 |2) The user clicks on the relevant part to add a relationship. ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Donald Trump and Barack Obama are suggested as a potential second referent.||||||
-|3)The user accepts the Barack Obama suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is <Hillary Clinton> <competed before> <Barack Obama>|The user is directed back to the topic Hillary Clinton in focus. The added relationship is visible on the screen by thicker arrow.||||
+|3)The user accepts the Barack Obama suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is \<Hillary Clinton\> \<competed before\> \<Barack Obama\>|The user is directed back to the topic Hillary Clinton in focus. The added relationship is visible on the screen by thicker arrow.||||
 
 
 **TEST CASE ID:** 7
