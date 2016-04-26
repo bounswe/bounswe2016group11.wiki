@@ -168,7 +168,7 @@ searching, see Requirements 2.9 and 2.10).
 
 * **2.13.	While navigating the application, the users shall be able to see topics as written inside circles, and circles connected to each other with arrows as described in Requirements 2.5.1 through 2.5.4. This view is called the "global view" of the application (See 1.4 Definitions).**
 
-    * 2.13.1.   When a user clicks on any of the topics represented by circles, this topic shall become "in focus", that is, the circle encompassing the topic shall navigate to the center of the screen, 
+    * 2.13.1.   When a user clicks on any of the topics represented by circles, this topic shall become "in focus", that is, the circle encompassing the topic shall navigate to the center of the screen and shall be highlighted (see 1.4 Definitions).
 
          * 2.13.1.1. When a topic is "in focus", more information regarding the topic (i.e. number of posts, number of posters, popular tags) shall be shown.
 
