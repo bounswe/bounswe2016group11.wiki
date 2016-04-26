@@ -4,7 +4,7 @@
 
 **Related Requirements:** 2.2
 
-**Preconditions:** User is logged in.
+**Preconditions:**System is up and running. User is logged in.
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
