@@ -31,11 +31,11 @@
 
 **TEST CASE ID:** 3
 
-**Title:** A Registered User Adds 'bloody engineering' Tag to a Post 
+**Title:** A Registered User Adds a Tag to a Post 
 
 **Related Requirements:** 2.3
 
-**Precondition 1:** The post exists.   
+**Precondition 1:** System is up and running. The post 'Idk why I chose this area' exists.   
 **Precondition 2:** The post does not have the tag that will be added.   
 **Precondition 3:** User is logged in.
 
@@ -43,8 +43,8 @@
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) User finds the 'Enter Tags' input area.||||||
-|2) User types ''bloody engineering' to that area.|keyword: tag name|||||
-|3) User clicks 'add tag'|tag name|The post is associated with the given tag name and shown on the post||||
+|2) User types the tag to that area.|keyword: //bloodyengineering|||||
+|3) User clicks 'add tag'||The post is associated with the given tag name and shown under the post.||||
 
 **TEST CASE ID:** 4
 
@@ -52,13 +52,14 @@
 
 **Related Requirements:** 2.9
 
-**Precondition 1:** The post exists.
+**Precondition 1:**System is up and running. The post 'I love McDonalds' exists.
+**Precondition 2:** User is logged in.
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
-|1) User finds Accuracy on the current page.||||||
-|2) User clicks 'up' button.|'up' grade|The post will be graded affirmatively.|||
+|1) User finds Accuracy on the current page, under the 'I love Mcdonalds' post.||||||
+|2) User clicks 'up' button.|'up' grade|Green arrow is appeared under the post.|||
 
 **TEST CASE ID:** 5
 
@@ -66,15 +67,15 @@
 
 **Related Requirements:** 2.9
 
-**Precondition 1:** The post exists.   
+**Precondition 1:** System is up and running. The post 'OMG' exists.   
 **Precondition 2:** The post was grades affirmatively from the user.
-**Precondition 2:** User logged in.
+**Precondition 3:** User logged in.
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
-|1) User finds Accuracy on the current page.||||||
-|2) User clicks 'up' button.|'up' grade|The grade is removed from the post.|||
+|1) User finds Accuracy on the current page under the post 'OMG'.||||||
+|2) User clicks 'up' button.|'up' grade|The grade is removed from the post, green arrow under the post turns grey.|||
 
 **TEST CASE ID:** 6
 
@@ -82,13 +83,13 @@
 
 **Related Requirements:** 2.10
 
-**Precondition 1:** The post exists.
-
+**Precondition 1:** System is up and running. The post 'RTE is my love' exists.
+**Precondition 2:** The user is logged in.
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
-|1) User finds 'Reactions'.||||||
-|2) User clicks 'angry' reaction button.|'angry' reaction|The angry reaction is added to the post and the count of the angry reaction that is shown on the post is incremented||||
+|1) User finds 'Reactions' under the post 'RTE is my love'.||||||
+|2) User clicks 'angry' reaction button.|'angry' reaction face|The angry face is added under post and the count of the angry reaction that is shown on the post is incremented.||||
 
 **TEST CASE ID:** 7
 
@@ -96,28 +97,28 @@
 
 **Related Requirements:** 2.10
 
-**Precondition 1:** The post exists.   
+**Precondition 1:** System is up and running. The post 'artık ödev yapmak istemiyorum' exists.   
 **Precondition 1:** The 'angry' emotion was added by the user.   
 **Precondition 1:** User logged in.
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
-|1) User finds 'Reactions'.||||||
-|2) User clicks 'angry' reaction button.|'angry' reaction|The angry reaction is removed from the post and the count of the angry reaction that is shown on the post is decremented||||
+|1) User finds 'Reactions'under the post.||||||
+|2) User clicks 'angry' reaction button.|'angry' reaction face|The angry face is removed from the post and the count of the angry reaction that is shown on the post is decremented||||
 
 **TEST CASE ID:** 8
 
-**Title:** A Registered User Deletes his/her "What a nice day!" post.
+**Title:** A Registered User Deletes his/her post.
 
 **Related Requirements:** 2.15
 
-**Precondition 1:** The post exists.
+**Precondition 1:** System is up and running. The post 'What a nice day!'exists.
 **Precondition 2:** User is logged in.
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
-|1) Registered user finds the post in the related topic page or the user profile page.||||||
-|2) Registered user clicks more.|more option|Options of the post are listed.||||
+|1) Registered user finds the post in the related topic page 'today' or the her own user profile page by clicking profile button.||||||
+|2) Registered user clicks 'more' under the post 'What a nice day!'.|more option|Options of the post are listed.||||
 |3) Registered user chooses 'delete' from the option list.|delete action|The post is removed from the related topic page and the user profile page.||||
