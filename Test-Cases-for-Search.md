@@ -2,7 +2,7 @@
 
 **Title:** A Guest User Searches for a Topic and Finds it.
 
-**Related Requirements:** 2.9
+**Related Requirements:** 2.7
 
 **Preconditions:** Topic with name "Jennifer Lopez" which has been searched 10 times before by any user, topic with name "Jennifer Lawrence" searched 15 times before by any user, topic with name "Jennifer Aniston" searched 14 times before by any user exist in topic database.
 
@@ -19,7 +19,7 @@
 
 **Title:** A Guest User Searches for a Topic and Fails to Find it.
 
-**Related Requirements:** 2.9
+**Related Requirements:** 2.7
 
 **Preconditions:** Topic with name "Jennifer Lopez" which has been searched 10 times before by any user, topic with name "Jennifer Lawrence" searched 15 times before by any user, topic with name "Jennifer Aniston" searched 14 times before by any user exist in topic database.
 
@@ -36,7 +36,7 @@
 
 **Title:** A Registered User Sets Her/His Search Preferences 
 
-**Related Requirements:** 2.9
+**Related Requirements:** 2.7
 
 **Precondition 1:** Time of creation, latest posted, highest rated and location exist as preferences.
 
@@ -54,7 +54,7 @@
 
 **Title:** A Registered User Searches for a Topic and Finds it.
 
-**Related Requirements:** 2.9
+**Related Requirements:** 2.7
 
 **Precondition 1:** Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
 
@@ -74,7 +74,7 @@
 
 **Title:** A Registered User Searches for a Topic and Fails to Find it.
 
-**Related Requirements:** 2.9
+**Related Requirements:** 2.7
 
 **Precondition 1:** Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
 
@@ -94,7 +94,7 @@
 
 **Title:** A Registered User Searches for a Topic with a Search History.
 
-**Related Requirements:** 2.9
+**Related Requirements:** 2.7
 
 **Precondition 1:** Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
 
@@ -116,7 +116,7 @@
 
 **Title:** Any User Searches for a Registered User.
 
-**Related Requirements:** 2.10
+**Related Requirements:** 2.8
 
 **Preconditions:** Mary Smith and Mary Anthony with preference not to be resulted exist in User database.
 
@@ -132,7 +132,7 @@
 
 **Title:** Searching posts in a topic by location.
 
-**Related Requirements:** 2.9
+**Related Requirements:** 2.7
 
 **Preconditions:** Topic "Eurovision Song Contest" in the topic database, post1 with location "Sweden", post2 with location "Europe", post3 with location "Ericsson Globe,Stockholm" under "Eurovision Song Contest"
 
@@ -153,7 +153,7 @@
 
 **Title:** Searching posts in a topic by user.
 
-**Related Requirements:** 2.9
+**Related Requirements:** 2.7
 
 **Preconditions:** Topic "Jennifer Aniston" in the topic database, post1 created by user "Mary Anthony", post2 created by user "Joshua Bowie", post3 created by user "Amy London" under "Jennifer Aniston"
 
@@ -170,7 +170,7 @@
 
 **Title:** Searching posts in a topic by tag.
 
-**Related Requirements:** 2.9
+**Related Requirements:** 2.7
 
 **Preconditions:** Topic "Jennifer Aniston" in the topic database, post1 tagged "//friends, //rachelgreene", post2 tagged "//bruce//almighty, //friends", post3 tagged "//beauty,//bradpitt" under "Jennifer Aniston"
 
