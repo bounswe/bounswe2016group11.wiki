@@ -122,3 +122,18 @@
 |1) Registered user finds the post in the related topic page 'today' or the her own user profile page by clicking profile button.||||||
 |2) Registered user clicks 'more' under the post 'What a nice day!'.|more option|Options of the post are listed.||||
 |3) Registered user chooses 'delete' from the option list.|delete action|The post is removed from the related topic page and the user profile page.||||
+
+**TEST CASE ID:** 9
+
+**Title:** A Registered User Reports an Entry
+
+**Related Requirements:** 2.19
+
+**Precondition 1:** System is up and running. The post 'fu nigga i hate you!'exists.
+**Precondition 2:** User is logged in.
+
+
+| Steps | Data | Expected Result | Actual Result | P/F | Comments |
+| --- | --- | --- | --- | --- | --- |
+|1) User clicks 'report' under the post 'fu nigga i hate you!'||A pop-up window appears with the list of options: Inappropriate content, Spam, Strong Language, Racism||||
+|2)User clicks Racism.||'This post is reported, thank you.' text appears.||||
