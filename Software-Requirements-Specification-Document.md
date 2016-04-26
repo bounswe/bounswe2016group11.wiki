@@ -34,6 +34,8 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
  **In focus:** A topic that is "in focus" is a topic that is in a special situation in the global view. When a user clicks on a topic in the global view, circle of the topic is highlighted and moved to the center of the screen, more information regarding the topic is presented inside the circle (e.g. tags, number of posts and posters), and topics related to the current topic are shown around the topic with relations denoted by arrows - this is what being "in focus" is. Only one topic can be "in focus" at once.
 
+ **Discussion page:** Discussion page is the page that belongs to a topic. Posts regarding the topic are shown in this screen - the users can post under this topic from this screen. The discussion page of a topic can be reached through a variety of ways.
+
  **Post:** Specific contributions of content to a topic enclosed into a block, containing the user's details and the date and time it was submitted.
 
  **Relationship:** Links built among two or more concepts by the users.
