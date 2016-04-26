@@ -4,7 +4,8 @@
 
 **Related Requirements:** 2.1
 
-**Preconditions:** **1)** The user is registered.  **2)** No topic currently exists in the system.
+**Preconditions:** **1)** The user is registered.  
+**2)** No topic currently exists in the system.
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
