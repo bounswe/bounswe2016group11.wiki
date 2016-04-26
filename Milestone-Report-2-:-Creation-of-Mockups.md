@@ -1,6 +1,6 @@
 **MILESTONE: Creation of Mockups**
 
-**DUE :  16.04.2016**
+**DUE :  12.04.2016**
 
 **PROGRESS: 100%**
 
