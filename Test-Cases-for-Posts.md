@@ -1,6 +1,6 @@
 **TEST CASE ID:** 1
 
-**Title:** A Registered User Posts a String to a Topic.
+**Title:** A Registered User Posts a 'My Initial post! yay!' to a Topic.
 
 **Related Requirements:** 2.2
 
@@ -9,12 +9,12 @@
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) User finds the input area on the topic page.||||||
-|2) User types whatever he/she wants and click 'post'.|input "Post Input"|||||
-|2) User clicks 'post'.|input "Post Input"|The post is added to the current topic and shown in the topic page.||||
+|2) User types 'My Initial post! yay!' and click 'post'.|input "Post Input"|||||
+|2) User clicks 'post'.|input 'My Initial post! yay!'|The post is added to the current topic and shown in the topic page.||||
 
 **TEST CASE ID:** 2
 
-**Title:** A Registered User posts a Tweet to a Topic.
+**Title:** A Registered User posts 'hello from Ukraine!' Tweet to a Topic.
 
 **Related Requirements:** 2.2
 
@@ -31,7 +31,7 @@
 
 **TEST CASE ID:** 3
 
-**Title:** A Registered User Adds a Tag to a Post 
+**Title:** A Registered User Adds 'bloody engineering' Tag to a Post 
 
 **Related Requirements:** 2.3
 
@@ -43,7 +43,7 @@
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) User finds the 'Enter Tags' input area.||||||
-|2) User types the tag to that area.|keyword: tag name|||||
+|2) User types ''bloody engineering' to that area.|keyword: tag name|||||
 |3) User clicks 'add tag'|tag name|The post is associated with the given tag name and shown on the post||||
 
 **TEST CASE ID:** 4
@@ -108,7 +108,7 @@
 
 **TEST CASE ID:** 8
 
-**Title:** A Registered User Deletes his/her post.
+**Title:** A Registered User Deletes his/her "What a nice day!" post.
 
 **Related Requirements:** 2.15
 
@@ -120,4 +120,4 @@
 | --- | --- | --- | --- | --- | --- |
 |1) Registered user finds the post in the related topic page or the user profile page.||||||
 |2) Registered user clicks more.|more option|Options of the post are listed.||||
-|3) Registered user chooses 'delete' from the option list.||delete action|The post is removed from the related topic page and the user profile page.|||
+|3) Registered user chooses 'delete' from the option list.|delete action|The post is removed from the related topic page and the user profile page.||||
