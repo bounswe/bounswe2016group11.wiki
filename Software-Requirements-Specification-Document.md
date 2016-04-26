@@ -230,7 +230,7 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.19.3.	Administrators shall be able to access to the top searches
 
-* **2.20.	Registered users shall be able to delete their account. **
+* **2.20.	Registered users shall be able to delete their account.**
 
 * **2.21.	System administrators shall be able to ban users who contribute meaningless content to topics or spam topics.**
 
