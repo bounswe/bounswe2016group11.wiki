@@ -5,6 +5,7 @@
 ### Milestone Reports
 
 * [Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--1-:-Finalization-of-Requirements)
+* [Milestone Report 2](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-2-:-Creation-of-Mockups)
 
 ### Group 11 Members
 
