@@ -1,3 +1,7 @@
+### Introduction
+The test documentation below represents the template for user tests from users on the alpha pre-release version(v0.9) of the system. These tests will be conducted by May 6th,2016 with the contribution of 7 users including test engineers and university students. 
+
+
 **TEST CASE ID:** 1
 
 **Title:** A Registered User Creates A New Topic
@@ -599,7 +603,6 @@ There are recommended topics for the user whose names are ""Found Happiness?"" a
 |1) User clicks to 'Settings' at the bottom left of the homepage.||Settings list is appeared with the options: Delete my account, Change the language||||
 |2) User chooses Delete my account||A pop-up window appears with the text "Do you approve permanently deleting your account?" and the options Yes and No||||
 |3) User clicks to No.||User is redirected to her profile.||||
-
 
 
 
