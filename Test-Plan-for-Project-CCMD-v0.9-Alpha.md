@@ -1,8 +1,11 @@
 ### Introduction
-The test documentation below represents the template for user tests from users on the alpha pre-release version (v0.9) of the system. 
+The test documentation below represents the template for user tests from users on the alpha pre-release version (v0.9) of the system for the Collaborative Concept Mapping and Discovery project. The list of functionalities that are to be tested can be found further on in this document, presented as cases, ranging from Case 1 to 34. The implementation of the project CCMD v0.9 will have been complete by the time of the testing.
 
-These tests will be conducted by December 15th, 2016 with the contribution of 7 users including university students. 
+These tests will be conducted between December 8th and December 15th, 2016 with the contribution of 12 users including university students. Half of testers will be conducting the tests for test cases 1 through 17, with the rest conducting the tests for the cases 18 through 35. The testers will be recruited by the project team and will be social contacts of the project group. The recruitment period will be between December 1st and December 7th, 2016. The testers will have at most minimal familiarity with the project, so that the functionalities tested can be tested from the perspective of a casual user. The test results will be analyzed and reported by a 4-member team formed from the group members. The analysis team will be conducting the analyses between December 15th and 22nd, 2016. After the analysis is completed, the project team will convene at least once between December 23rd and 30th, 2016, to discuss the potential actions necessitated by the test results.
 
+The reader of this document is invited to Project CCMD's GitHub account to observe and track the development of various aspects of Project CCMD, including the documentation and the issue system for release version 0.9: https://github.com/bounswe/bounswe2016group11.
+
+### Test Cases
 
 **TEST CASE ID:** 1
 
