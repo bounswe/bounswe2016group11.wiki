@@ -4,7 +4,7 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 
 ##Project Developments##
 
-**Development 6: Test Plan**
+**Development 6: Test Plan & AWS Page**
 
 [Test Plan](https://github.com/bounswe/bounswe2016group11/wiki/Test-Plan)  
 [Milestone Report 2](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-2:-Creation-of-Mockups)  
