@@ -2,7 +2,7 @@
 
 Please see our Project Plan below. It is created by using GanttPro. Please keep in mind that this is the first updated initial plan of our project, and it will definitely be updated regularly. Milestones are marked with diamonds in the full version of our plan. You can also see our milestone reports from our main wiki page.
 
-To see our full plan, click [here](https://raw.githubusercontent.com/bounswe/bounswe2016group11/master/photos/gantt.png). To download the Excel version, click [here](https://github.com/bounswe/bounswe2016group11/raw/master/Group%2011.xlsx).
+To see our full plan, click [here](https://raw.githubusercontent.com/bounswe/bounswe2016group11/master/photos/gantt.png) (Do not forget to zoom in!). To download the Excel version, click [here](https://github.com/bounswe/bounswe2016group11/raw/master/Group%2011.xlsx).
 
 # Responsibility Assignment Matrix
 
