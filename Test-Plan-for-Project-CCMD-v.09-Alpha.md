@@ -1,5 +1,7 @@
 ### Introduction
-The test documentation below represents the template for user tests from users on the alpha pre-release version (v0.9) of the system. These tests will be conducted by May 6th, 2016 with the contribution of 7 users including test engineers and university students. 
+The test documentation below represents the template for user tests from users on the alpha pre-release version (v0.9) of the system. 
+
+These tests will be conducted by December 15th, 2016 with the contribution of 7 users including test engineers and university students. 
 
 
 **TEST CASE ID:** 1
