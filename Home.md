@@ -4,6 +4,10 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 
 ##Project Developments##
 
+**Development 7: Individual Project Implementation**
+
+[Individual Project Implementations](https://github.com/bounswe/bounswe2016group11/wiki/Individual-Project-Implementations)
+
 **Development 6: Test Plan & AWS Page**
 
 [Test Plan](https://github.com/bounswe/bounswe2016group11/wiki/Test-Plan-for-Project-CCMD-v0.9-Alpha)  
