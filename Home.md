@@ -4,7 +4,7 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 
 ##Project Developments##
 
-**Development 7: Individual Project Implementation**
+**Development 7: Individual Project Implementations**
 
 [Individual Project Implementations](https://github.com/bounswe/bounswe2016group11/wiki/Individual-Project-Implementations)
 
