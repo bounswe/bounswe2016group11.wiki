@@ -20,7 +20,7 @@
 
 # 2. Navigating between and within topics
 
-### 2.1. The user is viewing a topic, the topic Women's Rights in the Workplace is in focus, some details regarding this topic is given. The user clicks on another topic, Feminisim.
+### 2.1. The user is viewing the topic Women's Rights in the Workplace (it is in focus), some details regarding this topic is given. The user clicks on another topic, Feminisim.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Intertopic%20%231.png)
 
