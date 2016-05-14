@@ -483,7 +483,7 @@ table.MsoTableGrid
     height:.25in'>
     <td width=700 valign=top style='width:249.45pt;padding:0in 0in 0in 0in;
     height:.25in'>
-    <p class=MeetingInformation>Location: Teras E, <span class=SpellE>Boğaziçi</span> <span
+    <p class=MeetingInformation>Location: Teras BM, <span class=SpellE>Boğaziçi</span> <span
     class=SpellE>University</span>, Istanbul</p>
     </td>
    </tr>
