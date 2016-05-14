@@ -1,18 +1,18 @@
-**Below are the mockups for the Project CCMD. Please note that numbers provided in red are not part of the mockups but are there to provide connection between images.**
+**Below are the mockups for the Project CCMD. Please note that when present, the thick blue arrow is not a part of the mockups but is there to help the reader understand where the user clicked.**
 
-###1. Home Screen
+# 1. Searching for a topic
 
 Home screen is the page that the user lands when she starts using the web site (here the view is presented after login). The topics that the user sees in the middle are a combination of popular topics and those recommended for the user. For example, see that the user is seeing "Women's Rights in the Workplace" and "Feminism" in the map, although they are not in the popular topics list (for a non-registered user, this screen just shows the popular topics, and the feed on the top just reports posts from popular users).
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_1.png)
 
-###2. Focusing on a Topic, Zoomed Out
+# 2. Navigating between and within topics
 
 Here sthe user clicked on one of the circles, "Women's Rights in the Workplace". Now this topic is in focus. See that this topic has come to the center of the screen. Now, more connections of this topic is seen. The user can also see the popular tags and number of posts & users under the topic name. With one more click, the user can zoom into the topic (Image 4).
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_2.png)
 
-###3. Moving on to Another Topic
+# 3. Posting under a topic
 
 The user clicked to a neighboring topic. Now the topic "Feminism" is in focus. More of its connections are seen, so are its most popular tags, and other statistics. Note that the user can go back to the previous topic, or visit any other topic.
 
@@ -47,7 +47,6 @@ The user decided to create a topic.
 The user decided to search for a topic/post/user.
 
 ![NotFoundMockUp](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_6.png)
-
 
 
 
