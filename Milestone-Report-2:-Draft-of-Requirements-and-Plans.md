@@ -5,18 +5,10 @@
 **PROGRESS: 100%**
 
     
-* In the Requirements Finalization milestone, Responsibility Assignment Matrix, Communication Plan, Project Plan and Requirements have been finalized. 
+* In this milestone, very first version of requirement specification document and plans have been prepared.
 
-* In addition, Use-Case Diagram, Activity Diagram and Sequence Diagram have been prepared.
+* This milestone is one the most important steps in our project, which represents our point of view after we talked to customers. However, they will change according to customer feedbacks.
 
-* Every group member had a part of these tasks and analyzed what should be done by each assignee.
+* Plans include project plan with tasks table and gantt chart, in addition to RAM and Communication Plan.
 
-* Preparing UML diagrams and updating requirements make the project-related people see clearly project functionalities and details. 
-
-* The plans show that which parts of tasks is directed by which group members, how the communication between project-related people is handled and how much time is needed to complete the tasks. 
-
-* The first action towards design phase has been taken by preparing UML models of our project.
-
-
-
- 
+* It should be kept in mind that, plans are also subject to change due to the nature of software development procedure.
