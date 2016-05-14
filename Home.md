@@ -65,6 +65,7 @@ Also: See our member pages and group meeting minutes below.
 4. [Meeting 4 - 25.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-4)
 5. [Meeting 5 - 01.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-5)
 6. [Meeting 6 - 17.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-6)
+7. [Meeting 7 - 20.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-7)
 
 ## Customer Meetings ##
 1. [Customer Meeting 1 - 25.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-1)
@@ -88,4 +89,3 @@ Also: See our member pages and group meeting minutes below.
 [Video Review: Toyota Production System 5S Just, Just in Time, Kaisen](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-Toyota-Production-System---5S-Just,-Just-in-Time,-Kaisen)  
 [Video Review: The Puzzle of Motivation](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-The-Puzzle-of-Motivation)   
 [Team Work, Communication and Lifecycles](https://github.com/bounswe/bounswe2016group11/wiki/Team-Work,-Communication-and-Lifecycles)
-
