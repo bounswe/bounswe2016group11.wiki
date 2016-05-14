@@ -70,7 +70,7 @@
 
 # 5. Visiting a user page using advanced search
 
-### 5.1. Browsing on the web site, the user decides to search for a user and see what she has been up to. So she clicks on the Advanced Search button on the bottom banner to search for this user.
+### 5.1. Browsing on the web site, the user decides to search for a user and see what this user has been up to. So she clicks on the Advanced Search button on the bottom banner to search for this user.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Advanced%20%231.png)
 
@@ -82,7 +82,7 @@
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Advanced%20%233.png)
 
-### 5.4. The user is directed to Nahide Ekengil's user page, where she can see the topics she posted the latest, the people she follows etc. The user decides to go to the topic Nahide Ekengil last posted in, so the user clicks on that topic's name (Women's Rights in the Workplace).
+### 5.4. The user is directed to Nahide Ekengil's user page, where she can see the topics Nahide posted the latest, the people she follows etc. The user decides to go to the topic Nahide last posted in, so the user clicks on that topic's name (Women's Rights in the Workplace).
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Advanced%20%234.png)
 
