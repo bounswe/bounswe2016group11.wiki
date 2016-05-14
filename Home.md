@@ -7,15 +7,17 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 **Development 7: Individual Project Implementations**
 
 [Individual Project Implementations](https://github.com/bounswe/bounswe2016group11/wiki/Individual-Project-Implementations)  
+
 [Milestone Report 6](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-6:-Web-Project-Implementation)  
 [Milestone Report 7](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-7:-Finalization-of-Design)  
 
 **Development 6: Test Plan & AWS Page**
 
-[Test Plan](https://github.com/bounswe/bounswe2016group11/wiki/Test-Plan-for-Project-CCMD-v0.9-Alpha)  
-[Milestone Report 4](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-4:-Creation-of-Mockups)  
-[Milestone Report 5](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-5:-Test-Plan-Documentation)  
+[Test Plan](https://github.com/bounswe/bounswe2016group11/wiki/Test-Plan-for-Project-CCMD-v0.9-Alpha)   
 [Link to Group 11's Amazon Web Server Page](https://github.com/bounswe/bounswe2016group11/wiki/AWS-Page)
+
+[Milestone Report 4](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-4:-Creation-of-Mockups)  
+[Milestone Report 5](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-5:-Test-Plan-Documentation) 
 
 **Development 5: Mockups and Peer Review**
 
@@ -28,14 +30,17 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 [Use Case Diagram and Scenarios](https://github.com/bounswe/bounswe2016group11/wiki/Use-Case-Diagram-and-Scenarios)  
 [Activity Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Activity-Diagrams)  
 [Sequence Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Sequence-Diagrams)  
+
 [Milestone Report 3](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--3:-Finalization-of-Requirements)
 
 **Development 3: Requirements and Project Plan**
 
 [Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)
+
 [Project Plan](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan) 
 [Communication Plan](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan)
 [RAM](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan)
+
 [Milestone Report 2](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-2:-Draft-of-Requirements-and-Plans)
 
 **Development 2: Themes/features, Personas, User Stories, Domain Analysis** 
@@ -50,6 +55,7 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 
 [Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)  
 [A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)  
+
 Also: See our member pages and group meeting minutes below.  
 
 ## Group Meetings ##
