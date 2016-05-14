@@ -37,8 +37,8 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 
 [Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)
 
-[Project Plan](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan) 
-[Communication Plan](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan)
+[Project Plan](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan), 
+[Communication Plan](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan),
 [RAM](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan)
 
 [Milestone Report 2](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-2:-Draft-of-Requirements-and-Plans)
