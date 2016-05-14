@@ -453,7 +453,7 @@ table.MsoTableGrid
  <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes'>
   <td width=500 valign=top style='width:256.1pt;border:none;border-bottom:double windowtext 1.5pt;
   padding:0in 0in 0in 0in'>
-  <h1><span style='mso-fareast-font-family:"Times New Roman"'>Group 11 Meeting-6<o:p></o:p></span></h1>
+  <h1><span style='mso-fareast-font-family:"Times New Roman"'>Group 11 Meeting-8<o:p></o:p></span></h1>
   </td>
   <td width=700 valign=top style='width=340pt;border:none;border-bottom:double windowtext 1.5pt;
   padding:0in 0in 0in 0in'>
@@ -469,21 +469,21 @@ table.MsoTableGrid
      ID="807176084">
      <td width=700 valign=top style='width:20pt;padding:0in 0in 0in 0in;
      height:.25in'>
-     <p class=MeetingInformation>Date: April 17, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
+     <p class=MeetingInformation>Date: April 28, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
      </td>
     </w:Sdt>
    </tr>
    <tr style='mso-yfti-irow:1;page-break-inside:avoid;height:.25in'>
     <td width=700 valign=top style='width:249.45pt;padding:0in 0in 0in 0in;
     height:.25in'>
-    <p class=MeetingInformation>Time: 13.00 &#8211; 14:25</p>
+    <p class=MeetingInformation>Time: 19.00 &#8211; 12.00</p>
     </td>
    </tr>
    <tr style='mso-yfti-irow:2;mso-yfti-lastrow:yes;page-break-inside:avoid;
     height:.25in'>
     <td width=700 valign=top style='width:249.45pt;padding:0in 0in 0in 0in;
     height:.25in'>
-    <p class=MeetingInformation>Location: Kuzey Study, <span class=SpellE>Boğaziçi</span> <span
+    <p class=MeetingInformation>Location: Teras E, <span class=SpellE>Boğaziçi</span> <span
     class=SpellE>University</span>, Istanbul</p>
     </td>
    </tr>
@@ -512,8 +512,7 @@ table.MsoTableGrid
   <td width="70%" valign=center style='width:70%;padding:0in 0in 0in 0in;
   height:26.55pt'>
   <h3><span style='mso-fareast-font-family:"Times New Roman"'>Type of meeting: </span></h3><span
-  style='mso-fareast-font-family:"Times New Roman";font-weight:normal'>Brainstorming
-  and Decision-making</span><span style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
+  style='mso-fareast-font-family:"Times New Roman";font-weight:normal'>Brainstorming for Project</span><span style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
 
  </tr>
  <tr style='mso-yfti-irow:1;mso-yfti-lastrow:yes;page-break-inside:avoid;
@@ -522,7 +521,7 @@ table.MsoTableGrid
   height:30.85pt'>
   <h3><span style='mso-fareast-font-family:"Times New Roman"'>Timekeeper: </span></h3><span
   class=SpellE><span style='mso-fareast-font-family:"Times New Roman";
-  font-weight:normal'>Deniz</span></span><span style='mso-bookmark:MinuteTopicSection';font-weight:normal'> <span class=SpellE>Çelik</span></span><span
+  font-weight:normal'>Büşra</span></span><span style='mso-bookmark:MinuteTopicSection';font-weight:normal'> <span class=SpellE>Öziş</span></span><span
   style='mso-bookmark:MinuteTopicSection'><o:p></o:p></span>
   </td>
  
@@ -530,9 +529,9 @@ table.MsoTableGrid
   height:30.85pt'>
   <h3><span style='mso-fareast-font-family:"Times New Roman"'>Note taker: </span></h3><span
   class=SpellE><span style='mso-fareast-font-family:"Times New Roman";
-  font-weight:normal'>Mustafa</span></span><span
+  font-weight:normal'>Merve</span></span><span
 style=style='mso-bookmark:MinuteTopicSection';font-weight:normal;mso-bidi-font-weight:
-normal'> <span class=SpellE>Erdoğan</span></span><span
+normal'> <span class=SpellE>Cerit</span></span><span
   style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
  </tr>
 </table>
@@ -562,14 +561,17 @@ padding:0in 0in 1.0pt 0in'>
 
 <h5 style='line-height:150%'><a name=MinuteTopicSection></a><a
 name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
-style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: Overview of the new customer requests and review of current progress toward the next milestone<o:p></o:p></span></span></h5>
+style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: Deciding on functions we may use<o:p></o:p></span></span></h5>
 
 <h5 style='line-height:150%'><span style='mso-bookmark:MinuteTopicSection'><a
 name=MinuteDiscussion></a><a name=MinuteActionItems></a><span style='mso-fareast-font-family:
-"Times New Roman"'>Agenda Item 2: Resolution of how "relationships" and "tags" should exist and interrelate in the project sturcture <o:p></o:p></span></span></h5>
+"Times New Roman"'>Agenda Item 2: Database choice and SPARQL <o:p></o:p></span></span></h5>
 
 <h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 3: Distribution of tasks<o:p></o:p></span></h5>
+Item 3: Learning about doxygen and junit implementation<o:p></o:p></span></h5>
+
+<h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
+Item 4: Distribution of tasks<o:p></o:p></span></h5>
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
@@ -598,16 +600,16 @@ Item 3: Distribution of tasks<o:p></o:p></span></h5>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
   
-  </span></span></span><![endif]>Updating of the requirements due to previous inconsistencies</p>
+  </span></span></span><![endif]>Searching about database connection options</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
    
-<p class=MsoNormal>Mustafa Erdoğan<br>Melih Barsbey </span></p>
+<p class=MsoNormal>Deniz Çelik<br>Doğukan Ocak </span></p>
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, <br>April 27 <br> Wed. </p>
+  <p class=MsoNormal>23.59, <br>April 29 <br> Wed. </p>
   </td>
   </td>
  </tr>
@@ -615,15 +617,15 @@ Item 3: Distribution of tasks<o:p></o:p></span></h5>
  <tr style='mso-yfti-irow:2;height:.7in'>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  </span></span></span><![endif]>Preparing and uploading the 1st and 2nd customer meetings and, the 6. meeting</p>
+  </span></span></span><![endif]>Preparing and uploading 8th meeting</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
- <p class=MsoNormal>Özgür </span><span class=SpellE>Akyazı</p>
+ <p class=MsoNormal>Merve</span><span class=SpellE>Cerit</p>
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, <br>April 27 <br> Wed. </p>
+  <p class=MsoNormal><br>May <br> Wed. </p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:3;height:.7in'>
@@ -631,27 +633,27 @@ Item 3: Distribution of tasks<o:p></o:p></span></h5>
   height:.7in'>
 
   </span></span></span><![endif]><span
-  style='mso-spacerun:yes'>&nbsp;</span>Updating the plan, by adding details about the implementation, and also add new necessary milestones. Also, writing the milestone report.</p>
+  style='mso-spacerun:yes'>&nbsp;</span>Finding a code convention to use</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-<p class=MsoNormal>Deniz Çelik</span></p>
+<p class=MsoNormal>Melih Barsbey</span></p>
   
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, <br>April 27 <br> Wed. </p>
+  <p class=MsoNormal>23.59, <br>May 6 <br> Wed. </p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:4;height:.7in'>
   <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
 
-  </span></span></span><![endif]>Updating the mockups already created, in order to be consistent with the corrected project description</p>
+  </span></span></span><![endif]>Learning about doxygen and junit and teach team</p>
   </td>
   <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-<p class=MsoNormal>Büşra Öziş <br>Merve Cerit <br> Mustafa Doğukan Ocak</span></p>
+<p class=MsoNormal>Büşra Öziş <br>Merve Cerit <br> Özgür Akyazı</span></p>
 
   </td>
   
