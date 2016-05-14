@@ -72,6 +72,7 @@ Also: See our member pages and group meeting minutes below.
 ## Customer Meetings ##
 1. [Customer Meeting 1 - 25.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-1)
 2. [Customer Meeting 2 - 07.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-2)
+3. [Customer Meeting 3 - 20.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-3)
 
 ## Group 11 Members ##
 * [Büşra Öziş](Büşra Öziş)
