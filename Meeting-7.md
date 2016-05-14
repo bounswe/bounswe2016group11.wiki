@@ -656,9 +656,16 @@ Item 4: Distribution of tasks<o:p></o:p></span></h5>
   height:.7in'>
 <p class=MsoNormal></span>All members</p>
 
+</td>
+  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+  <p class=MsoNormal>23.59, <br>April 27 <br> </p>
   </td>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p>May 6</p>
+ </tr>
+ <tr style='mso-yfti-irow:4;height:.7in'>
+  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
+  height:.7in'>
+</td>
 </table>
 <div style='mso-element:para-border-div;border:none;border-bottom:double windowtext 1.5pt;
 padding:0in 0in 1.0pt 0in'>
