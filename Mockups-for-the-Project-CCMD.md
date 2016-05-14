@@ -78,13 +78,30 @@
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Advanced%20%232.png)
 
-### 5.3. The users closest to the user's query is listed. The user recognizes that the person on the top of the list is the one she/he is looking for. The user clicks on this name to see the Nahide 
+### 5.3. The users closest to the user's query is listed. The user recognizes that the person on the top of the list is the one she/he is looking for. The user clicks on this name to see the Nahide Ekengil's user page.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Advanced%20%233.png)
 
+### 5.4. The user is directed to Nahide Ekengil's user page, where she can see the topics she posted the latest, the people she follows etc. The user decides to go to the topic Nahide Ekengil last posted in, so the user clicks on that topic's name (Women's Rights in the Workplace).
+
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Advanced%20%234.png)
+
+### 5.5. The user is directed to the topic, and those it is related to.
+
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Advanced%20%235.png)
 
 # 6. Creating a topic
 
+### 6.1. Browsing on the web site, the user decides to create a new topic. So the user clicks on the button Create a Topic on the top banner.
 
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Topic%20%231.png)
+
+### 6.2. The user is directed to the topic creation page. The user specifies the name of the topic, some tags for the topic, the other topics it is related to and the type of relationships it has with these other topics. The user then clicks on the button Publish It to create the topic.
+
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Topic%20%232.png)
+
+### 6.3. The user is directed to the newly created topic, and those that it is related to.
+
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Topic%20%233.png)
 
 
