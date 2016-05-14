@@ -10,7 +10,7 @@
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%20%232.png)
 
-### 1.3. The user is presented with the search results. The user selects the first search result.
+### 1.3. The user is presented with the search results. The user chooses to visit the topic presented in the first search result.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%20%233.png)
 
