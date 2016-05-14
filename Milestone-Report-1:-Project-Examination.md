@@ -6,8 +6,8 @@
 
 * Project Examination Milestone is completed after group members and customers talked about the general project idea and requirements. 
 
-* In the team meeting, team focused on brainstorming on teh project idea and how to design it. 
+* In the team meeting, team focused on brainstorming on the project idea and how to design it. 
 
-* All team members had some questions and, they are asked to customers.
+* All team members had some questions and, they are asked to customers in order to clarify these issues.
 
 * In general, Group 11 is ready for proceed and develop this project after completing this milestone.  
