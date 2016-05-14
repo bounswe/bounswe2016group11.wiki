@@ -8,7 +8,7 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 
 [Individual Project Implementations](https://github.com/bounswe/bounswe2016group11/wiki/Individual-Project-Implementations)  
 [Milestone Report 4](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-4:-Web-Project-Implementation)  
-[Milestone Report 5](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-5:-Requirements-and-Design-Finalisation)  
+[Milestone Report 5](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-5:-Requirements-and-Design-Finalization)  
 
 **Development 6: Test Plan & AWS Page**
 
@@ -32,7 +32,10 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 **Development 3: Requirements and Project Plan**
 
 [Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)
-[Project Plan](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan)  
+
+[Project Plan](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan) 
+[Communication Diagram]()
+[RAM]()
 [Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--1-:-Finalization-of-Requirements)
 
 
