@@ -39,7 +39,7 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 
 [RAM](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan)
 
-[Milestone Report 3](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--3-:-Finalization-of-Requirements)
+[Milestone Report 3](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--3:-Finalization-of-Requirements)
 
 **Development 2: Themes/features, Personas, User Stories, Domain Analysis** 
 
@@ -84,5 +84,4 @@ Also: See our member pages and group meeting minutes below.
 [Video Review: Toyota Production System 5S Just, Just in Time, Kaisen](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-Toyota-Production-System---5S-Just,-Just-in-Time,-Kaisen)  
 [Video Review: The Puzzle of Motivation](https://github.com/bounswe/bounswe2016group11/wiki/Video-Review:-The-Puzzle-of-Motivation)   
 [Team Work, Communication and Lifecycles](https://github.com/bounswe/bounswe2016group11/wiki/Team-Work,-Communication-and-Lifecycles)
-
 
