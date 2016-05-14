@@ -2,9 +2,9 @@
 
 Please see our Project Plan below. It is created by using Project Libre. It is the last updated version of our project plan.**Milestones are marked with diamonds**. You can also see our milestone reports from our main wiki page.
 
-To see our full plan as a list, click [here](https://raw.githubusercontent.com/bounswe/bounswe2016group11/master/photos/gantt.png)
+To see our full plan as a list, click [here](https://github.com/bounswe/bounswe2016group11/blob/master/Group%2011%20Plan.pdf)
 
-To see our full plan as a gantt chart, click [here](https://raw.githubusercontent.com/bounswe/bounswe2016group11/master/photos/gantt.png) (Do not forget to zoom in!).
+To see our full plan as a gantt chart, click [here](https://github.com/bounswe/bounswe2016group11/blob/master/Group%2011%20Plan%20Gantt.pdf) (Do not forget to zoom in!).
 
 # Responsibility Assignment Matrix
 
