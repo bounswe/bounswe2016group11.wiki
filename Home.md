@@ -32,7 +32,6 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 **Development 3: Requirements and Initial Plan**
 
 [Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)  
-
 [Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--1-:-Finalization-of-Requirements)
 
 
