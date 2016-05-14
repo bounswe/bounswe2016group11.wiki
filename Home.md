@@ -29,9 +29,10 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 [Activity Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Activity-Diagrams)  
 [Sequence Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Sequence-Diagrams)  
 
-**Development 3: Requirements and Initial Plan**
+**Development 3: Requirements and Project Plan**
 
-[Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)  
+[Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)
+[Project Plan](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan)  
 [Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--1-:-Finalization-of-Requirements)
 
 
