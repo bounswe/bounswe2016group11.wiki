@@ -35,9 +35,9 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 
 [Project Plan](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan)
  
-[Communication Diagram]()
+[Communication Plan](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan)
 
-[RAM]()
+[RAM](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan)
 
 [Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--1-:-Finalization-of-Requirements)
 
