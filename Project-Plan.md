@@ -1,8 +1,9 @@
 # Software Development Project Plan
 
-Please see our Project Plan below. It is created by using GanttPro. Please keep in mind that this is the first updated initial plan of our project, and it will definitely be updated regularly. **Milestones are marked with diamonds**. You can also see our milestone reports from our main wiki page.
+Please see our Project Plan below. It is created by using Project Libre. It is the last updated version of our project plan.**Milestones are marked with diamonds**. You can also see our milestone reports from our main wiki page.
 
-To see our full plan, click [here](https://raw.githubusercontent.com/bounswe/bounswe2016group11/master/photos/gantt.png) (Do not forget to zoom in!).
+To see our full plan as a list, click [here](https://raw.githubusercontent.com/bounswe/bounswe2016group11/master/photos/gantt.png)
+To see our full plan as a gantt chart, click [here](https://raw.githubusercontent.com/bounswe/bounswe2016group11/master/photos/gantt.png) (Do not forget to zoom in!).
 
 # Responsibility Assignment Matrix
 
