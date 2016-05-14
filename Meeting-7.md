@@ -657,11 +657,8 @@ Item 4: Distribution of tasks<o:p></o:p></span></h5>
 <p class=MsoNormal></span>All members</p>
 
   </td>
-  
 
+<p class=MsoNormal><o:p>&nbsp;</o:p>May 6</p>
 </table>
-
-<p class=MsoNormal>23.59<o:p>&nbsp;</o:p>May 6</p>
-
 <div style='mso-element:para-border-div;border:none;border-bottom:double windowtext 1.5pt;
 padding:0in 0in 1.0pt 0in'>
