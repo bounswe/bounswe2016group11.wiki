@@ -2,9 +2,13 @@
 
 # 1. Searching for a topic
 
-Home screen is the page that the user lands when she starts using the web site (here the view is presented after login). The topics that the user sees in the middle are a combination of popular topics and those recommended for the user. For example, see that the user is seeing "Women's Rights in the Workplace" and "Feminism" in the map, although they are not in the popular topics list (for a non-registered user, this screen just shows the popular topics, and the feed on the top just reports posts from popular users).
+## 1.1. The user logs in and sees the home page.
 
-![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_1.png)
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%201.png)
+
+## 1.2. The user uses the bar on the bottom to type a topic she/he is interested in and clicks the 'search' button to initiate the search.
+
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%202.png)
 
 # 2. Navigating between and within topics
 
@@ -18,19 +22,19 @@ The user clicked to a neighboring topic. Now the topic "Feminism" is in focus. M
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_3.png)
 
-###4. Focusing on a Topic, Zoomed In
+# 4. Adding a relationship
 
 The user now clicked once more onto the topic and now she is inside the topic and can see the posts, their grading, other users' rections etc. Notice that user can create a topic (Image 7), click 'zoom out' and go to the zoomed out version of the same topic (Image 2), do a search (Image 8), or click on a user name and go to the user page (Image 6)
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_4.png)
 
-###5. Create a Post
+# 5. Visiting a user page
 
 The user now decided to create a post to contribute to the discussion. User can finish the post, and click 'post' to join the discussion. Or she can use the functionalities described in heading 4.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_5_.png)
 
-###6. User Page
+# 6. Creating a topic
 
 While navigating the discussions (or after some search), the user clicked on a user's profile.
 
