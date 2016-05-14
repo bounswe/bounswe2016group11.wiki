@@ -32,9 +32,9 @@
 * [Meeting 4] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-4)
 * [Meeting 5] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-5)
 * [Meeting 6] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-6)
-* [Meeting 7](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-7)
-* [Meeting 8]()
-* [Meeting 9]()
+* [Meeting 7] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-7)
+* [Meeting 8] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-8)
+* [Meeting 9] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-9)
 
 ### Customer Meetings
 
