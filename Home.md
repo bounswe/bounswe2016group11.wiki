@@ -66,6 +66,8 @@ Also: See our member pages and group meeting minutes below.
 5. [Meeting 5 - 01.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-5)
 6. [Meeting 6 - 17.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-6)
 7. [Meeting 7 - 20.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-7)
+8. [Meeting 8 - 28.04.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-8)
+9. [Meeting 9 - 10.05.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-9)
 
 ## Customer Meetings ##
 1. [Customer Meeting 1 - 25.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-1)
