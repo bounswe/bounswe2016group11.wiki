@@ -60,21 +60,21 @@
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Relationship%20%231.png)
 
-### 4.2. The user is directed to the page where she can add a relationship. The user is asked to fill the form where she has to specify the two topics and the type of the relationship between them. After she does so, she clicks submit.
+### 4.2. The user is directed to the page where she can add a relationship. The user is presented with a form where she has to specify the two topics and the type of the relationship between them. After she does so, she clicks submit.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Relationship%20%232.png)
 
-### 4.3. The user is directed to the global view, where she can see the new relationship added, as well as the two relevant topics.
+### 4.3. The user is directed to the global view where she can see the new relationship added, as well as the two relevant topics.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Relationship%20%233.png)
 
-# 5. Visiting a user page
+# 5. Visiting a user page using advanced search
 
 ### 5.1. Browsing on the web site, the user decides to search for a user and see what she has been up to. So she clicks on the Advanced Search button on the bottom banner to search for this user.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Advanced%20%231.png)
 
-### 5.2. The user specifies the name of the user as far as she remembers. The user also specifies that what she is searching for is a user from Artvin. She then clicks Search button to initiate the search.
+### 5.2. The user is directed to the Advanced Search page. Here she specifies the name of the user as far as she remembers. The user also specifies that what she is searching for is a user from Artvin. She then clicks Search button to initiate the search.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Advanced%20%232.png)
 
@@ -92,7 +92,7 @@
 
 # 6. Creating a topic
 
-### 6.1. Browsing on the web site, the user decides to create a new topic. So the user clicks on the button Create a Topic on the top banner.
+### 6.1. Browsing on the web site, the user decides to create a new topic: Quentin Tarantino. So the user clicks on the button Create Topic on the top banner.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Topic%20%231.png)
 
