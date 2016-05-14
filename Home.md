@@ -39,7 +39,7 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 
 [RAM](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan)
 
-[Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--1-:-Finalization-of-Requirements)
+[Milestone Report 3](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--3-:-Finalization-of-Requirements)
 
 **Development 2: Themes/features, Personas, User Stories, Domain Analysis** 
 
