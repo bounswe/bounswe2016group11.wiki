@@ -475,7 +475,7 @@ table.MsoTableGrid
    <tr style='mso-yfti-irow:1;page-break-inside:avoid;height:.25in'>
     <td width=700 valign=top style='width:249.45pt;padding:0in 0in 0in 0in;
     height:.25in'>
-    <p class=MeetingInformation>Time: 19.00 &#8211; 20.20</p>
+    <p class=MeetingInformation>Time: 13.00 &#8211; 15.00</p>
     </td>
    </tr>
    <tr style='mso-yfti-irow:2;mso-yfti-lastrow:yes;page-break-inside:avoid;
@@ -511,7 +511,7 @@ table.MsoTableGrid
   <td width="70%" valign=center style='width:70%;padding:0in 0in 0in 0in;
   height:26.55pt'>
   <h3><span style='mso-fareast-font-family:"Times New Roman"'>Type of meeting: </span></h3><span
-  style='mso-fareast-font-family:"Times New Roman";font-weight:normal'>Clarifying the description of project</span><span style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
+  style='mso-fareast-font-family:"Times New Roman";font-weight:normal'>Revising the description of project</span><span style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
 
  </tr>
  <tr style='mso-yfti-irow:1;mso-yfti-lastrow:yes;page-break-inside:avoid;
@@ -520,7 +520,7 @@ table.MsoTableGrid
   height:30.85pt'>
   <h3><span style='mso-fareast-font-family:"Times New Roman"'>Timekeeper: </span></h3><span
   class=SpellE><span style='mso-fareast-font-family:"Times New Roman";
-  font-weight:normal'>Büşra</span></span><span style='mso-bookmark:MinuteTopicSection';font-weight:normal'> <span class=SpellE>Öziş</span></span><span
+  font-weight:normal'>Melih</span></span><span style='mso-bookmark:MinuteTopicSection';font-weight:normal'> <span class=SpellE>Barsbey</span></span><span
   style='mso-bookmark:MinuteTopicSection'><o:p></o:p></span>
   </td>
  
@@ -570,16 +570,11 @@ style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 2: Q&A part for th
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
-<p class=MsoNormal style='line-height:150%'>During this meeting, as group members, we updated the requirements and the description of the project, which we thought we understand after customer meeting 1. In this session, we have changed a lot about project in our minds, and because the mockups and other project related material are created before, so we have to update our documents,too. Also, the importance of the communication, as Suzan Üsküdarlı emphasized in the class, is realized, one more time. Some novel topics discussed during the meeting: </p>
+<p class=MsoNormal style='line-height:150%'>In this session, we decided on keeping our project same as the first meeting except some details which will be explained further below.</p>
 
+* In addition to first explanation, it is clarified that we should add directed and typed relationships. By means of this update, users will be able to specify relationship in more detailed manner.
 
-* There will no relation created automatically by an algorithm. All tags and relations should be entered by the users and the algorithm should oversee the system running.
-
-* The tags will be on the comments of a topic, and they will be grouped when the user first clicks a topic, which is to abstract the comments according to the tags, so that the user will be able to direct him/herself to an interesting section of the topic.
-
-* General flow of the topics, comments, and their interactions.
-
-
+* Also, system should show related topics' posts in a particular topic page. Ergo, users will be able to check other related posts at a glance. 
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
