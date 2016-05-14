@@ -6,6 +6,8 @@ To see our full plan as a list, click [here](https://github.com/bounswe/bounswe2
 
 To see our full plan as a gantt chart, click [here](https://github.com/bounswe/bounswe2016group11/blob/master/Group%2011%20Plan%20Gantt.pdf) (Do not forget to zoom in!).
 
+To see our plan in Project Libre, please download the file [here](https://github.com/bounswe/bounswe2016group11/blob/master/Group%2011%20Plan.pod)
+
 # Responsibility Assignment Matrix
 
 You can see the roles of the team members for each activity easily from the excel file: [Responsibility Assignment Matrix]  (https://github.com/bounswe/bounswe2016group11/blob/master/Responsibility%20Assignment%20Matrix.xlsx) 
