@@ -643,7 +643,7 @@ Item 4: Distribution of tasks<o:p></o:p></span></h5>
   </td>
   <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
   height:.7in'>
-  <p class=MsoNormal>23.59, <br>April 27 <br> Wed. </p>
+  <p class=MsoNormal>23.59, <br>April 27 <br> </p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:4;height:.7in'>
@@ -661,7 +661,7 @@ Item 4: Distribution of tasks<o:p></o:p></span></h5>
 
 </table>
 
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+<p class=MsoNormal>23.59<o:p>&nbsp;</o:p>May 6</p>
 
 <div style='mso-element:para-border-div;border:none;border-bottom:double windowtext 1.5pt;
 padding:0in 0in 1.0pt 0in'>
