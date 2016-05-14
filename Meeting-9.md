@@ -453,7 +453,7 @@ table.MsoTableGrid
  <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes'>
   <td width=500 valign=top style='width:256.1pt;border:none;border-bottom:double windowtext 1.5pt;
   padding:0in 0in 0in 0in'>
-  <h1><span style='mso-fareast-font-family:"Times New Roman"'>Group 11 Meeting-8<o:p></o:p></span></h1>
+  <h1><span style='mso-fareast-font-family:"Times New Roman"'>Group 11 Meeting-9<o:p></o:p></span></h1>
   </td>
   <td width=700 valign=top style='width=340pt;border:none;border-bottom:double windowtext 1.5pt;
   padding:0in 0in 0in 0in'>
@@ -469,21 +469,21 @@ table.MsoTableGrid
      ID="807176084">
      <td width=700 valign=top style='width:20pt;padding:0in 0in 0in 0in;
      height:.25in'>
-     <p class=MeetingInformation>Date: April 28, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
+     <p class=MeetingInformation>Date: May 10, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
      </td>
     </w:Sdt>
    </tr>
    <tr style='mso-yfti-irow:1;page-break-inside:avoid;height:.25in'>
     <td width=700 valign=top style='width:249.45pt;padding:0in 0in 0in 0in;
     height:.25in'>
-    <p class=MeetingInformation>Time: 19.00 &#8211; 12.00</p>
+    <p class=MeetingInformation>Time: 20.00 &#8211; 02.00</p>
     </td>
    </tr>
    <tr style='mso-yfti-irow:2;mso-yfti-lastrow:yes;page-break-inside:avoid;
     height:.25in'>
     <td width=700 valign=top style='width:249.45pt;padding:0in 0in 0in 0in;
     height:.25in'>
-    <p class=MeetingInformation>Location: Teras E, <span class=SpellE>Boğaziçi</span> <span
+    <p class=MeetingInformation>Location: Teras BM, <span class=SpellE>Boğaziçi</span> <span
     class=SpellE>University</span>, Istanbul</p>
     </td>
    </tr>
@@ -512,7 +512,7 @@ table.MsoTableGrid
   <td width="70%" valign=center style='width:70%;padding:0in 0in 0in 0in;
   height:26.55pt'>
   <h3><span style='mso-fareast-font-family:"Times New Roman"'>Type of meeting: </span></h3><span
-  style='mso-fareast-font-family:"Times New Roman";font-weight:normal'>Brainstorming for Project</span><span style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
+  style='mso-fareast-font-family:"Times New Roman";font-weight:normal'>Individual Project Final Steps and Deployment</span><span style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
 
  </tr>
  <tr style='mso-yfti-irow:1;mso-yfti-lastrow:yes;page-break-inside:avoid;
@@ -561,104 +561,26 @@ padding:0in 0in 1.0pt 0in'>
 
 <h5 style='line-height:150%'><a name=MinuteTopicSection></a><a
 name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
-style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: Deciding on functions we may use<o:p></o:p></span></span></h5>
+style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: Revising database connection code<o:p></o:p></span></span></h5>
 
 <h5 style='line-height:150%'><span style='mso-bookmark:MinuteTopicSection'><a
 name=MinuteDiscussion></a><a name=MinuteActionItems></a><span style='mso-fareast-font-family:
-"Times New Roman"'>Agenda Item 2: Database choice and SPARQL <o:p></o:p></span></span></h5>
+"Times New Roman"'>Agenda Item 2: Debugging <o:p></o:p></span></span></h5>
 
 <h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 3: Learning about doxygen and junit implementation<o:p></o:p></span></h5>
+Item 3: Brainstorming on individual projects<o:p></o:p></span></h5>
 
 <h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
-Item 4: Distribution of tasks<o:p></o:p></span></h5>
+Item 4: Server Deployment Trials<o:p></o:p></span></h5>
+
+<h5 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Agenda
+Item 5: Collaborating to understand main issues in projects<o:p></o:p></span></h5>
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
 <p class=MsoNormal style='line-height:150%'>The action items were concluded as below:</p>
 
-<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
- style='border-collapse:collapse;border:none;mso-border-alt:solid windowtext .75pt;
- mso-yfti-tbllook:1184;mso-padding-alt:0in 0in 0in 0in'>
- <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;height:.7in'>
-  <td width=500 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <h3><span style='mso-fareast-font-family:"Times New Roman"'>Action items<o:p></o:p></span></h3>
-  <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-  </td>
-  <td width=400 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <h3><span style='mso-fareast-font-family:"Times New Roman"'>Person
-  responsible<o:p></o:p></span></h3>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <h3><span style='mso-fareast-font-family:"Times New Roman"'>Deadline<o:p></o:p></span></h3>
-  </td>
- </tr>
- <tr style='mso-yfti-irow:1;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  
-  </span></span></span><![endif]>Searching about database connection options</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-   
-<p class=MsoNormal>Deniz Çelik<br>Doğukan Ocak </span></p>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23.59, <br>April 29 <br> Wed. </p>
-  </td>
-  </td>
- </tr>
-
- <tr style='mso-yfti-irow:2;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  </span></span></span><![endif]>Preparing and uploading 8th meeting</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
- <p class=MsoNormal>Merve</span><span class=SpellE>Cerit</p>
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal><br>May <br> Wed. </p>
-  </td>
- </tr>
- <tr style='mso-yfti-irow:3;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-
-  </span></span></span><![endif]><span
-  style='mso-spacerun:yes'>&nbsp;</span>Finding a code convention to use</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-<p class=MsoNormal>Melih Barsbey</span></p>
-  
-  </td>
-  <td width=208 valign=top style='width:155.7pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-  <p class=MsoNormal>23.59, <br>May 6 <br> Wed. </p>
-  </td>
- </tr>
- <tr style='mso-yfti-irow:4;height:.7in'>
-  <td width=313 valign=top style='width:235.05pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-
-  </span></span></span><![endif]>Learning about doxygen and junit and teach team</p>
-  </td>
-  <td width=161 valign=top style='width:120.45pt;border:none;padding:0in 0in 0in 0in;
-  height:.7in'>
-<p class=MsoNormal>Büşra Öziş <br>Merve Cerit <br> Özgür Akyazı</span></p>
-
-  </td>
-  
-
-</table>
+<p class=MsoNormal style='line-height:150%'>All team members will work on their projects, in order to remove last complications, and they will upload their files to Github and AWS server.</p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
