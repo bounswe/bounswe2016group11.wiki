@@ -4,11 +4,13 @@
 
 ### Milestone Reports
 
-* [Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--1-:-Finalization-of-Requirements)
-* [Milestone Report 2](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-2:-Creation-of-Mockups)
-* [Milestone Report 3](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-3:-Test-Plan-Documentation)
-* [Milestone Report 4](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-4:-Web-Project-Implementation)
-* [Milestone Report 5](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-5:-Finalization-of-Design)
+* [Milestone Report 1]()
+* [Milestone Report 2]()
+* [Milestone Report 3](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--3-:-Finalization-of-Requirements)
+* [Milestone Report 4](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-4:-Creation-of-Mockups)
+* [Milestone Report 5](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-5:-Test-Plan-Documentation)
+* [Milestone Report 6](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-6:-Web-Project-Implementation)
+* [Milestone Report 7](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-7:-Finalization-of-Design)
 
 
 ### Group 11 Members
