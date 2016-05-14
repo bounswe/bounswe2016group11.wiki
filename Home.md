@@ -28,6 +28,7 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 [Use Case Diagram and Scenarios](https://github.com/bounswe/bounswe2016group11/wiki/Use-Case-Diagram-and-Scenarios)  
 [Activity Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Activity-Diagrams)  
 [Sequence Diagrams](https://github.com/bounswe/bounswe2016group11/wiki/Sequence-Diagrams)  
+[Milestone Report 3](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--3:-Finalization-of-Requirements)
 
 **Development 3: Requirements and Project Plan**
 
@@ -39,7 +40,7 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 
 [RAM](https://github.com/bounswe/bounswe2016group11/wiki/Project-Plan)
 
-[Milestone Report 3](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--3:-Finalization-of-Requirements)
+[Milestone Report 2](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-2:-Draft-of-Requirements-and-Plans)
 
 **Development 2: Themes/features, Personas, User Stories, Domain Analysis** 
 
@@ -47,6 +48,7 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 [User Stories](https://github.com/bounswe/bounswe2016group11/wiki/User-stories)  
 [Personas](https://github.com/bounswe/bounswe2016group11/wiki/Personas)  
 [Domain Analysis](https://github.com/bounswe/bounswe2016group11/wiki/Domain-Analysis)  
+[Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-1:-Project-Examination)
 
 **Development 1: Team and Infrastructure Work** 
 
