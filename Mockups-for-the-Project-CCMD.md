@@ -6,7 +6,7 @@
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%20%231.png)
 
-### 1.2. The user uses the bar on the bottom to type a topic she/he is interested in and clicks the 'search' button to initiate the search.
+### 1.2. The user uses the bar on the bottom to type a topic she is interested in and clicks the 'search' button to initiate the search.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%20%232.png)
 
@@ -14,7 +14,7 @@
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%20%233.png)
 
-### 1.4. The user is directed to the relevant topic.
+### 1.4. The user is directed to the topic that she clicked on.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%20%234.png)
 
@@ -46,7 +46,7 @@
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Posting%20%231.png)
 
-### 3.2. The user fills in the opened window with the content she/he desires. The user clicks on Post.
+### 3.2. The user fills in the opened window with the content she desires. The user then clicks on Post to publish her post.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Posting%20%232.png)
 
@@ -56,15 +56,15 @@
 
 # 4. Adding a relationship
 
-### 4.1. Browsing on the web site, the user decides to add a relationship. She/he clicks on the Add a Relationship button on the top banner.
+### 4.1. Browsing on the web site, the user decides to add a relationship between the topics Parliament and Women's Rights in the Workforce. She clicks on the Add Relationship button on the top banner.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Relationship%20%231.png)
 
-### 4.2. The user is directed to the page where she/he can add a relationship. The user is asked to fill the form where she/he has to specify the two topics and the type of the relationship between them. After she/he does so, she/he clicks submit.
+### 4.2. The user is directed to the page where she can add a relationship. The user is asked to fill the form where she has to specify the two topics and the type of the relationship between them. After she does so, she clicks submit.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Relationship%20%232.png)
 
-### 4.3. The user is directed to the global view, where she/he can see the new relationship added, as well as the two relevant topics.
+### 4.3. The user is directed to the global view, where she can see the new relationship added, as well as the two relevant topics.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Relationship%20%233.png)
 
@@ -74,11 +74,11 @@
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Advanced%20%231.png)
 
-### 5.2. The user specifies the name of the user as far as she/he remembers. The user also specifies that what she/he is searching for is a user from Artvin. She then clicks Search button to initiate the search.
+### 5.2. The user specifies the name of the user as far as she remembers. The user also specifies that what she is searching for is a user from Artvin. She then clicks Search button to initiate the search.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Advanced%20%232.png)
 
-### 5.3. The users closest to the user's query is listed. The user recognizes that the person on the top of the list is the one she/he is looking for. The user clicks on this name to see the Nahide Ekengil's user page.
+### 5.3. The users closest to the user's query is listed. The user recognizes that the person on the top of the list is the one she is looking for. The user clicks on this name to see the Nahide Ekengil's user page.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Advanced%20%233.png)
 
