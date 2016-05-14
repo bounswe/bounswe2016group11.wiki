@@ -2,11 +2,11 @@
 
 # 1. Searching for a topic
 
-## 1.1. The user logs in and sees the home page.
+### 1.1. The user logs in and sees the home page.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%20%231.png)
 
-## 1.2. The user uses the bar on the bottom to type a topic she/he is interested in and clicks the 'search' button to initiate the search.
+### 1.2. The user uses the bar on the bottom to type a topic she/he is interested in and clicks the 'search' button to initiate the search.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%20%232.png)
 
