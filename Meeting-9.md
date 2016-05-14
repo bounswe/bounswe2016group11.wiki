@@ -578,8 +578,6 @@ Item 5: Collaborating to understand main issues in projects<o:p></o:p></span></h
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
-<p class=MsoNormal style='line-height:150%'>The action items were concluded as below:</p>
-
 <p class=MsoNormal style='line-height:150%'>All team members will work on their projects, in order to remove last complications, and they will upload their files to Github and AWS server.</p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
