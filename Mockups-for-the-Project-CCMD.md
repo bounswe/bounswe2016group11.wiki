@@ -1,8 +1,8 @@
 **Below are the mockups for the Project CCMD. Please note that when present, the thick blue arrow is not a part of the mockups but is there to help the reader understand where the user clicked.**
 
-# 1. Searching for a topic
+## 1. Searching for a topic
 
-### 1.1. The user logs in and sees the home page.
+**1.1. The user logs in and sees the home page.**
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%20%231.png)
 
