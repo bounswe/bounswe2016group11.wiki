@@ -5,14 +5,14 @@
 **PROGRESS: 100%**
 
     
-* Since there are so many changes in our project,CCMD, design updates are inevitable. So, all elements of design are reviewed, including plans, mock-ups, and diagrams.
+* Since there have been many improvements in the project CCMD based on customer feedback, these had to be reflected in the design. For this purpose, all elements of design are reviewed, including plans, mock-ups, and modeling diagrams.
 
-* Plans are up-to-date now, with further milestones, and tasks.
+* Plans have been updated, with further milestones and tasks.
 
-* Mock-ups are rearranged in a narrative manner.
+* The mockups are rearranged to create more narrative oriented mockup sequences.
 
-* Diagrams are checked out to make sure that there are no conflicts.
+* Diagrams have been reviewed to make sure they are cleared of conflicts.
 
-* The completion of this milestone also reflect the last version of our project which is alpha v0.9. Now, we are ready for to go to implementation!
+* The completion of this milestone corresponds to the finalization of the last version of our project which is alpha v0.9. The team is now ready to move on to the implementation stage.
 
  
