@@ -6,26 +6,39 @@
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%20%231.png)
 
-### 1.2. The user uses the bar on the bottom to type a topic she/he is interested in and clicks the 'search' button to initiate the search.
+**1.2. The user uses the bar on the bottom to type a topic she/he is interested in and clicks the 'search' button to initiate the search.**
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%20%232.png)
 
-## 1.3. The user is presented with the search results. The user selects the first search result.
+**1.3. The user is presented with the search results. The user selects the first search result.**
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%20%233.png)
 
+**1.4. The user is directed to the relevant topic.**
+
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Search%20%234.png)
+
+## 2. Navigating between and within topics
+
+**2.1. The user is viewing a topic, the topic Women's Rights in the Workplace is in focus, some details regarding this topic is given. The user clicks on another topic, Feminisim.**
+
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Intertopic%20%231.png)
+
+**2.2. Now the topic Feminisim is in focus. Details regarding this topic is given. The user clicks on the topic Women's Rights in the Workplace to go back to it.**
+
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Intertopic%20%232.png)
+
+**2.3. The topic Women's Rights in the Workplace is back in focus. The user clicks on the topic again.**
+
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Intertopic%20%233.png)
+
+**2.4. The user is directed to the discussion page of the topic Women's Rights in the Workplace.**
+
+![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockups/Intertopic%20%233.png)
 
 
 
-# 2. Navigating between and within topics
 
-Here sthe user clicked on one of the circles, "Women's Rights in the Workplace". Now this topic is in focus. See that this topic has come to the center of the screen. Now, more connections of this topic is seen. The user can also see the popular tags and number of posts & users under the topic name. With one more click, the user can zoom into the topic (Image 4).
-
-![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_2.png)
-
-# 3. Posting under a topic
-
-The user clicked to a neighboring topic. Now the topic "Feminism" is in focus. More of its connections are seen, so are its most popular tags, and other statistics. Note that the user can go back to the previous topic, or visit any other topic.
 
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/mockup_3.png)
 
