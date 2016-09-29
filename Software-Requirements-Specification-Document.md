@@ -65,7 +65,7 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
        * 2.2.1.1.	The users shall be able to mark their comments as “questions”.
 
        * 2.2.1.2.	The users shall be able to search for questions within a topic (for other functionalities regarding 
-searching, see Requirements 2.9 and 2.10).
+searching, see Requirements 2.8 and 2.9).
 
     * 2.2.2.	 Outside content shall be input that are introduced from other web sites
 
@@ -94,11 +94,11 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.4.1.	Registered users shall be able to specify the relationship between a current topic and others without additional navigation.
 
-    * 2.4.2.	Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.10 through 2.16)
+    * 2.4.2.	Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.9 through 2.15)
 
     * 2.4.3.    When a registered user is attempting to define a relationship, the user shall be asked to provide the direction and the type of the relationship as in \<Topic A\> is \<related to\> \<Topic B\>, where Topic A and Topic B are any two topics, relation is of a user-defined type, and with it being possible to reverse the relationship by exchanging the positions of Topic A and Topic B.
 
-* **2.5.	In the "global view" of the application, the relations between any two topics shall be indicated with one or more arrows that connects the two topics, with arrows carrying visible strings that denote the type of the relationship. (For what "global view" is, see Requirement 2.11 and 1.4 Definitions).**
+* **2.5.	In the "global view" of the application, the relations between any two topics shall be indicated with one or more arrows that connects the two topics, with arrows carrying visible strings that denote the type of the relationship. (For what "global view" is, see Requirement 2.10 and 1.4 Definitions).**
 
     * 2.5.1.      The topic names shall be represented inside circles.
 
@@ -178,7 +178,7 @@ searching, see Requirements 2.9 and 2.10).
 
         * 2.10.3.2. In the "discussion page" of a topic, the user shall be able to see posts belonging to other topics, yet indicated by the poster to be also related to the current topic, as described in Requirement 2.2.3.1.
 
-        * 2.10.3.3. In the "discussion page" of a topic, if a user clicks the "zoom out" button, the user shall again be directed to the global view with the current topic being "in focus", as described in Requirement 2.11.1.       
+        * 2.10.3.3. In the "discussion page" of a topic, if a user clicks the "zoom out" button, the user shall again be directed to the global view with the current topic being "in focus", as described in Requirement 2.10.1.       
 
 * **2.11.	Registered users shall be able to see recommended and popular topics, and posts from the users they follow in the home page.**
 
@@ -218,7 +218,7 @@ searching, see Requirements 2.9 and 2.10).
 
 * **2.15.	Registered users shall be able to see the identity of their current site administrator and their contact info.**
 
-    * 2.15.1.	The current site administrator’s email and username shall be provided.
+    * 2.15.1.	The current site administrator’s email shall be provided.
 
     * 2.15.2.	The current site administrator shall respond to questions and concerns within 24 hours of reception.
 
