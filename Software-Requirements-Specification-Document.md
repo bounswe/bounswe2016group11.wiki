@@ -236,6 +236,8 @@ searching, see Requirements 2.9 and 2.10).
 
 * **2.18.	Registered users shall be able to delete their account.**
 
+    * 2.18.1.   When the user deletes her account, all of her posts shall be deleted from the system. 
+
 * **2.19.	System administrators shall be able to ban users who contribute meaningless content to topics or spam topics.**
 
     * 2.19.1	Registered users shall be able to report entries that have inappropriate content.
