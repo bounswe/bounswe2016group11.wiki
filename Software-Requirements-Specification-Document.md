@@ -80,7 +80,7 @@ searching, see Requirements 2.8 and 2.9).
         
        * 2.2.3.1. Additionally, user shall be able to indicate that the post pertains to other additional topics without changing the original topic that the post belongs to.
 
-    * 2.2.4.    Registered users shall be able to add comments under a post, but users shall not add comment or posts under a comment that belongs to a post.
+    * 2.2.4.    Registered users shall be able to add comments under a post, but users shall not add subcomment or posts under a comment that belongs to a post.
 
 * **2.3.	Registered users shall be able to mark topics and posts with strings of limited length called “tags”.**
 
@@ -128,9 +128,7 @@ searching, see Requirements 2.8 and 2.9).
 
 * **2.7.	The users shall be able to search the registered users to see their profile and contributions to the site.**
 
-   * 2.7.1.	Registered users shall be able to hide themselves from being resulted at the search page.
-
-   * 2.7.2.	Non-English character sets shall be available for the user search.
+   * 2.7.1.	Non-English character sets shall be available for the user search.
 
 * **2.8.	Users shall be able to grade the accuracy of a post.**
 
@@ -142,17 +140,13 @@ searching, see Requirements 2.8 and 2.9).
 
         * 2.8.3.1.	User grades shall be visible at the top of the user page.
 
-        * 2.8.3.2.	Users cannot hide their grades.
-
     * 2.8.4.	The users shall be able to undo their grading to a post.
 
     * 2.8.5.	Registered users shall be able to see their highest graded posts on their profile page so that the other users can see their top-rated contributions.
 
         * 2.8.5.1.	Users shall be able to curate the shown posts.
 
-        * 2.8.5.2.	Users can turn this feature on or off.
-
-        * 2.8.5.3.	Interested users can click the posts to link to the actual discussion page.
+        * 2.8.5.2.	Interested users can click the posts to link to the actual discussion page.
 
 * **2.9.	Registered users shall be able to react to posts with a list of emotions (which are Happy, Sad, Surprised, Angry).**
 
@@ -184,19 +178,15 @@ searching, see Requirements 2.8 and 2.9).
 
     * 2.11.1. 	Registered users shall be able to modify the criteria for relevancy.
 
-    * 2.11.2.	Registered users shall be able to turn this feature on or off.
+    * 2.11.2.   Registered users shall be able to see popular topics based on location.
 
-    * 2.11.3.   Registered users shall be able to see popular topics based on location.
+    * 2.11.3.	Non-registered users shall only see popular topics.
 
-    * 2.11.4.	Non-registered users shall only see popular topics.
+    * 2.11.4.	Registered users shall be able to see recommendations spontaneously after each login.
 
-* **2.12.	Registered users shall be able to receive recommendations about other topics and users.**
+    * 2.11.5.	Registered users shall be able to ask for more recommendations at any time.
 
-    * 2.12.1.	Registered users shall be able to see recommendations spontaneously after each login.
-
-    * 2.12.2.	Registered users shall be able to ask for more recommendations at any time.
-
-    * 2.12.3.	Registered users shall be able to change the time resolution of the recommended content.**
+    * 2.11.6.	Registered users shall be able to change the time resolution of the recommended content.
 
 * **2.13.	Registered users shall be able to create a profile so that people can learn about the user and their contributions.**
 
@@ -221,14 +211,6 @@ searching, see Requirements 2.8 and 2.9).
     * 2.15.1.	The current site administrator’s email shall be provided.
 
     * 2.15.2.	The current site administrator shall respond to questions and concerns within 24 hours of reception.
-
-* **2.16.	Administrators shall be able to access to information that is not available to the registered and non-registered users.**
-
-    * 2.16.1.	Administrators shall be able to access to popular topics
-
-    * 2.16.2.	Administrators shall be able to access to the total number of users
-
-    * 2.16.3.	Administrators shall be able to access to the top searches
 
 * **2.17.	Registered users shall be able to delete their account.**
 
