@@ -80,6 +80,8 @@ searching, see Requirements 2.9 and 2.10).
         
        * 2.2.3.1. Additionally, user shall be able to indicate that the post pertains to other additional topics without changing the original topic that the post belongs to.
 
+    * 2.2.4.    Registered users shall be able to add comments under a post, but users shall not add comment or posts under a comment that belongs to a post.
+
 * **2.3.	Registered users shall be able to mark topics and posts with strings of limited length called “tags”.**
 
     * 2.3.1.	Any registered user shall be able to add tags to a topic or post without additional navigation.
@@ -250,13 +252,11 @@ searching, see Requirements 2.9 and 2.10).
 
     * 2.19.5.	System administrators shall be able to permanently ban or suspend users.
 
-* **2.20.	Users shall be able to recommend some topics, tweets or entries.**
+* **2.20.	Users shall be able to recommend some topics or entries.**
 
     * 2.20.1.	Recommendations shall be made to specific people or be broadcast from the user page.
 
-    * 2.20.2.	Users shall be able to share/recommend content via other media such as email or social networks.
-
-    * 2.20.3.	Users shall be able to see the number of times a post is recommended.
+    * 2.20.2.	Users shall be able to see the number of times a post is recommended.
 
 
 ####Non-functional Requirements
