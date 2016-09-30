@@ -76,13 +76,14 @@ Also: See our member pages and group meeting minutes below.
 
 ## Group 11 Members ##
 * [Büşra Öziş](Büşra Öziş)
-* [Deniz Çelik](Deniz Çelik)
 * [Mehmet Özdemir](Mehmet Özdemir)
-* [Melih Barsbey](Melih Barsbey)
-* [Merve Cerit](Merve Cerit)
 * [Mustafa Doğukan Ocak](Mustafa Doğukan Ocak)
 * [Mustafa Erdoğan](Mustafa Erdoğan)
 * [Özgür Akyazı](Özgür Akyazı)
+* [Sinan Harputluoğlu](Sinan Harputluoğlu)
+* [Emrah Küçük](Emrah Küçük)
+* [Kaan Bulut Tekelioğlu](Kaan Bulut Tekelioğlu)
+
 
 ## Documentation ##
 [Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)  
