@@ -16,13 +16,13 @@
 ### Group 11 Members
 
 * [Büşra Öziş](Büşra Öziş)
-* [Deniz Çelik](Deniz Çelik)
 * [Mehmet Özdemir](Mehmet Özdemir)
-* [Melih Barsbey](Melih Barsbey)
-* [Merve Cerit](Merve Cerit)
 * [Mustafa Doğukan Ocak](Mustafa Doğukan Ocak)
 * [Mustafa Erdoğan](Mustafa Erdoğan)
 * [Özgür Akyazı](Özgür Akyazı)
+* [Sinan Harputluoğlu](Sinan Harputluoğlu)
+* [Emrah Küçük](Emrah Küçük)
+* [Kaan Bulut Tekelioğlu](Kaan Bulut Tekelioğlu)
 
 ###Meeting Minutes
 
