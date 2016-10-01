@@ -558,7 +558,11 @@ padding:0in 0in 1.0pt 0in'>
 
 <h5 style='line-height:150%'><a name=MinuteTopicSection></a><a
 name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
-style='mso-fareast-font-family:"Times New Roman"'>Agenda Item: Revising Requirements and Mockups<o:p></o:p></span></span></h5>
+style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: Revising Requirements and Mockups<o:p></o:p></span></span></h5>
+
+<h5 style='line-height:150%'><a name=MinuteTopicSection></a><a
+name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
+style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 2: Identifying the points that needed customer claficition<o:p></o:p></span></span></h5>
 
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
