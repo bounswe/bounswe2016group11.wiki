@@ -64,7 +64,7 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 Also: See our member pages and group meeting minutes below. 
 
 ## Group Meetings (Fall 2016) 
-1. [Meeting 1 - 28.09.2016]()
+1. [Meeting 1 - 28.09.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1---Fall-2016)
 
 ## Group Meetings (Spring 2016)##
 1. [Meeting 1 - 12.02.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
