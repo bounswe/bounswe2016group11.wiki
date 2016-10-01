@@ -188,79 +188,60 @@ searching, see Requirements 2.8 and 2.9).
 
     * 2.11.6.	Registered users shall be able to change the time resolution of the recommended content.
 
-* **2.13.	Registered users shall be able to create a profile so that people can learn about the user and their contributions.**
+* **2.12.	Registered users shall be able to create a profile so that people can learn about the user and their contributions.**
 
-    * 2.13.1. 	User profiles shall have room to include their contact information.
+    * 2.12.1. 	User profiles shall have room to include their contact information.
 
-    * 2.13.2. 	User profiles shall have an area to write a small summary of themselves.
+    * 2.12.2. 	User profiles shall have an area to write a small summary of themselves.
 
-    * 2.13.3. 	User profiles shall have an area with a selection of the highest rated posts.
+    * 2.12.3. 	User profiles shall have an area with a selection of the highest rated posts.
 
-    * 2.13.4.	 User profiles shall contain an optional profile picture.
+    * 2.12.4.	 User profiles shall contain an optional profile picture.
 
-    * 2.13.5.	 Users shall have a unique username.
+    * 2.12.5.	 Users shall have a unique username.
 
-* **2.14.	Registered users shall be able to delete all or some of their previous contributions.**
+* **2.13.	Registered users shall be able to delete all or some of their previous contributions.**
 
-    * 2.14.1.	Registered users shall be able to select individual posts to delete.
+    * 2.13.1.	Registered users shall be able to select individual posts to delete.
 
-    * 2.14.2.	Users cannot recover any post that has been deleted.
+    * 2.13.2.	Users cannot recover any post that has been deleted.
 
-* **2.15.	Registered users shall be able to see the identity of their current site administrator and their contact info.**
+* **2.14.	Registered users shall be able to delete their account.**
 
-    * 2.15.1.	The current site administrator’s email shall be provided.
+    * 2.14.1.   When the user deletes her account, all of her posts shall be deleted from the system. 
 
-    * 2.15.2.	The current site administrator shall respond to questions and concerns within 24 hours of reception.
+* **2.15.	Users shall be able to recommend some topics or entries.**
 
-* **2.17.	Registered users shall be able to delete their account.**
+    * 2.15.1.	Recommendations shall be made to specific people or be broadcast from the user page.
 
-    * 2.17.1.   When the user deletes her account, all of her posts shall be deleted from the system. 
-
-* **2.18.	System administrators shall be able to ban users who contribute meaningless content to topics or spam topics.**
-
-    * 2.18.1	Registered users shall be able to report entries that have inappropriate content.
-
-    * 2.18.2.	System administrators shall receive notifications when a post or user gets highly negative ratings.
-
-    * 2.18.3.	System administrators shall be able to appoint other administrators with varying privileges.
-
-    * 2.18.4.	System administrators shall be able to ban users via IP or username
-
-    * 2.18.5.	System administrators shall be able to permanently ban or suspend users.
-
-* **2.19.	Users shall be able to recommend some topics or entries.**
-
-    * 2.19.1.	Recommendations shall be made to specific people or be broadcast from the user page.
-
-    * 2.19.2.	Users shall be able to see the number of times a post is recommended.
+    * 2.15.2.	Users shall be able to see the number of times a post is recommended.
 
 
 ####Non-functional Requirements
 
-* **2.21. Accessibility** 
+* **2.16. Accessibility** 
 
-    * 2.21.1. The system should be implemented as both Android application and web application.
-    * 2.21.2. The web application shall be supported by Google Chrome,Mozilla Firefox,Safari and Internet Explorer.
-    * 2.21.3. The system shall work 7 days 24 hours except the maintenance periods.
+    * 2.16.1. The system should be implemented as both Android application and web application.
+    * 2.16.2. The web application shall be supported by Google Chrome.
+    * 2.16.3. The system shall work 7 days 24 hours except the maintenance periods.
 
-* **2.22. Security**
-    * 2.22.1. The system shall assure the safety of the credentials of the users by using a hashing algorithm.
-    * 2.22.2. The system shall encrypt user passwords.
-    * 2.22.3. The system shall block any possible malicious access.
-    * 2.22.4. The system shall recover itself in any case of crash.
+* **2.17. Security**
+    * 2.17.1. The system shall assure the safety of the credentials of the users by using a hashing algorithm.
+    * 2.17.2. The system shall encrypt user passwords.
+    * 2.17.3. The system shall block any possible malicious access.
+    * 2.17.4. The system shall recover itself in any case of crash.
 
-* **2.23. Efficiency**
-    * 2.23.1. Minimum average response time of system and application shall be at most 2.5 seconds.
+* **2.18. Efficiency**
+    * 2.18.1. Minimum average response time of system and application shall be at most 5 seconds.
 
-* **2.24. Design & Usability**
-    * 2.24.1. The graphical user interface of the system shall be compatible with 2560x1600 ,1920x1200, 1680x1050,1024x768 800x600 and RGB screens.
-    * 2.24.2. The graphical user interface of the system shall have dynamic page layout.
-    * 2.24.3. The system shall have 100 help windows.
-    * 2.24.3. The system shall be available for programmable function keys.
-    * 2.24.4. The content of any text in the system shall not exceed 10000 characters.
+* **2.19. Design & Usability**
+    * 2.19.1. The graphical user interface of the system shall be compatible with 2560x1600 ,1920x1200, 1680x1050,1024x768 800x600 and RGB screens.
+    * 2.19.2. The graphical user interface of the system shall have dynamic page layout.
+    * 2.19.3. The system shall be available for programmable function keys.
+    * 2.19.4. The content of any text in the system shall not exceed 10000 characters.
 
-* **2.25. Scalability**
-    * 2.25.1. The system shall be able to accommodate 250000 users at a time.
-    * 2.25.2. The system shall make an average of 3 mio transactions per minute.
+* **2.20. Scalability**
+    * 2.20.1. The system shall be able to accommodate 250000 users at a time.
+    * 2.20.2. The system shall make an average of 3 mio transactions per minute.
 
   
