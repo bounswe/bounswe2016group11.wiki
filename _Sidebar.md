@@ -3,7 +3,7 @@
 * [Home](https://github.com/bounswe/bounswe2016group11/wiki)
 
 ###Meeting Minutes (Fall 2016)
-* [Meeting 1] ()
+* [Meeting 1] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1---Fall-2016)
 
 ### Milestone Reports
 
