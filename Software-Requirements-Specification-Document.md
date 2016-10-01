@@ -65,7 +65,7 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
        * 2.2.1.1.	The users shall be able to mark their comments as “questions”.
 
        * 2.2.1.2.	The users shall be able to search for questions within a topic (for other functionalities regarding 
-searching, see Requirements 2.8 and 2.9).
+searching, see Requirements 2.6 and 2.7).
 
     * 2.2.2.	 Outside content shall be input that are introduced from other web sites
 
