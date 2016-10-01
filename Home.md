@@ -4,6 +4,11 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 
 ##Project Developments##
 
+**Development 8: Revising Requirements and Mockups**
+
+[Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)   
+[Mockups for the Project](https://github.com/bounswe/bounswe2016group11/wiki/Mockups-for-the-Project-CCMD) 
+
 **Development 7: Individual Project Implementations**
 
 [Individual Project Implementations](https://github.com/bounswe/bounswe2016group11/wiki/Individual-Project-Implementations)  
