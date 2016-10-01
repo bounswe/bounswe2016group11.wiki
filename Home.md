@@ -56,9 +56,11 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 [Issue System Documentation](https://github.com/bounswe/bounswe2016group11/wiki/Issue-System-Documentation)  
 [A Guide to Git Basics](https://github.com/bounswe/bounswe2016group11/wiki/A-Guide-to-Git-Basics)  
 
-Also: See our member pages and group meeting minutes below.  
+Also: See our member pages and group meeting minutes below. 
 
-## Group Meetings ##
+## Group Meetings (Fall 2016)## 
+
+## Group Meetings (Spring 2016)##
 1. [Meeting 1 - 12.02.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
 2. [Meeting 2 - 04.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-2)
 3. [Meeting 3 - 11.03.2016](https://github.com/bounswe/bounswe2016group11/wiki/Meeting-3)
