@@ -567,7 +567,7 @@ style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 2: Identifying the
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
-<p class=MsoNormal style='line-height:150%'>The team members agreed upon some requirements to be added and some others to be removed. During the revising of requirements, the points that needed customer clarification were determined. It was decided that a customer meeting should be held.</p> 
+<p class=MsoNormal style='line-height:150%'>The team members agreed upon some requirements to be added and some others to be removed. During the revising of requirements, the points that needed customer clarification and questions to be asked were determined. It was decided that a customer meeting should be held.</p> 
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
