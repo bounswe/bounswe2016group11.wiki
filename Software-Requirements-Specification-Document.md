@@ -112,23 +112,27 @@ searching, see Requirements 2.6 and 2.7).
 
     * 2.6.1.	In the search result, topics shall be listed via semantic search using tags and topic names.
 
-    * 2.6.2.	Search preferences shall be customisable (time of creation, popularity, location etc.).
+    * 2.6.2.    When user enters the keyword he wants to search, candidate corrections to this keyword shall be determined by automatic spelling correction.
 
-        * 2.6.2.1.	Users shall be able to search posts by location.
+    * 2.6.3.	Search preferences shall be customisable (time of creation, popularity, location etc.).
 
-            * 2.6.2.1.1.	Resolution of the location shall be changeable to city, district, country, continent.
+        * 2.6.3.1.	Users shall be able to search posts by location.
 
-            * 2.6.2.1.2.	Auto-completed location names shall be available.
+            * 2.6.3.1.1.	Resolution of the location shall be changeable to city, district, country, continent.
 
-            * 2.6.2.1.3.	Users shall be able to see top X popular topics in the searched location.
+            * 2.6.3.1.2.	Auto-completed location names shall be available.
 
-   * 2.6.3.	Multiple search preferences at a time shall be available to the user.
+            * 2.6.3.1.3.	Users shall be able to see top X popular topics in the searched location.
 
-   * 2.6.4.	Searching in a topic shall be available, instead of searching all the content of the application.
+   * 2.6.4.	Multiple search preferences at a time shall be available to the user.
+
+   * 2.6.5.	Searching in a topic shall be available, instead of searching all the content of the application.
 
 * **2.7.	The users shall be able to search the registered users to see their profile and contributions to the site.**
 
    * 2.7.1.	Non-English character sets shall be available for the user search.
+
+   * 2.7.2.     When user enters the keyword he wants to search, candidate corrections to this keyword shall be determined by automatic spelling correction.
 
 * **2.8.	Users shall be able to grade the accuracy of a post.**
 
