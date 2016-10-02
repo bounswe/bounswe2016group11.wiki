@@ -12,7 +12,7 @@ To see our plan in Project Libre, please download the file [here](https://github
 
 You can see the roles of the team members for each activity easily from the excel file: [Responsibility Assignment Matrix]  (https://github.com/bounswe/bounswe2016group11/blob/master/Responsibility%20Assignment%20Matrix.xlsx) 
 
-![Screenshot](https://github.com/bounswe/bounswe2016group11/blob/master/photos/RAM.png)
+![Screenshot](https://github.com/bounswe/bounswe2016group11/blob/master/photos/newRAM.png)
 
 # Communication Plan
 
