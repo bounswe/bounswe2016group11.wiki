@@ -27,6 +27,14 @@
 * [Emrah Küçük](Emrah Küçük)
 * [Kaan Bulut Tekelioğlu](Kaan Bulut Tekelioğlu)
 
+###Meeting Minutes (Fall 2017)
+
+* [Meeting 10] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1-Fall-2017
+)
+
+### Customer Meetings (Spring 2016)
+
+
 ###Meeting Minutes (Spring 2016)
 
 * [Meeting 1] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
@@ -39,7 +47,7 @@
 * [Meeting 8] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-8)
 * [Meeting 9] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-9)
 
-### Customer Meetings
+### Customer Meetings (Spring 2016)
 
 * [Customer Meeting 1](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-1)
 * [Customer Meeting 2](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-2)
