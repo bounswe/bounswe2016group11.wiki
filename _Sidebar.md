@@ -6,7 +6,7 @@
 
 * [Project Name and Description](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description)
 
-### Milestone Reports (Fall 2017)
+### Milestone Reports (Fall 2016)
 
 ### Group 11 Members
 
@@ -19,12 +19,12 @@
 * [Emrah Küçük](Emrah Küçük)
 * [Kaan Bulut Tekelioğlu](Kaan Bulut Tekelioğlu)
 
-###Meeting Minutes (Fall 2017)
+###Meeting Minutes (Fall 2016)
 
-* [Meeting 10] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1-Fall-2017
+* [Meeting 10] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1-Fall-2016
 )
 
-### Customer Meetings (Fall 2017)
+### Customer Meetings (Fall 2016)
 
 
 ### Milestone Reports (Spring 2016)
