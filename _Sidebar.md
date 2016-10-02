@@ -6,15 +6,6 @@
 
 * [Project Name and Description](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description)
 
-### Milestone Reports
-
-* [Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-1:-Project-Examination)
-* [Milestone Report 2](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-2:-Draft-of-Requirements-and-Plans)
-* [Milestone Report 3](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--3:-Finalization-of-Requirements)
-* [Milestone Report 4](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-4:-Creation-of-Mockups)
-* [Milestone Report 5](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-5:-Test-Plan-Documentation)
-* [Milestone Report 6](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-6:-Web-Project-Implementation)
-* [Milestone Report 7](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-7:-Finalization-of-Design)
 
 
 ### Group 11 Members
@@ -33,7 +24,18 @@
 * [Meeting 10] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1-Fall-2017
 )
 
-### Customer Meetings (Spring 2016)
+### Customer Meetings (Fall 2017)
+
+
+### Milestone Reports (Spring 2016)
+
+* [Milestone Report 1](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-1:-Project-Examination)
+* [Milestone Report 2](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-2:-Draft-of-Requirements-and-Plans)
+* [Milestone Report 3](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report--3:-Finalization-of-Requirements)
+* [Milestone Report 4](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-4:-Creation-of-Mockups)
+* [Milestone Report 5](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-5:-Test-Plan-Documentation)
+* [Milestone Report 6](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-6:-Web-Project-Implementation)
+* [Milestone Report 7](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-7:-Finalization-of-Design)
 
 
 ###Meeting Minutes (Spring 2016)
