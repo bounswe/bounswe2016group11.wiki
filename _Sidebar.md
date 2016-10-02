@@ -35,6 +35,10 @@
 ### Customer Meetings (Spring 2016)
 
 
+### Project Description
+
+* [Project Name and Description](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description)
+
 ###Meeting Minutes (Spring 2016)
 
 * [Meeting 1] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1)
@@ -53,9 +57,6 @@
 * [Customer Meeting 2](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-2)
 * [Customer Meeting 3](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-3)
 
-### Project Description
-
-* [Project Name and Description](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description)
 
 ### Documentation
 
