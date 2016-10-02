@@ -112,7 +112,9 @@ searching, see Requirements 2.6 and 2.7).
 
     * 2.6.1.	In the search result, topics shall be listed via semantic search using tags and topic names.
 
-    * 2.6.2.    When user enters the keyword he wants to search, candidate corrections to this keyword shall be determined by automatic spelling correction and these corrections shall be shown as suggestion results.
+    * 2.6.2.    When user enters the keyword he wants to search, candidate corrections to this keyword shall be determined by automatic spelling correction.
+
+        * 2.6.2.1.  Candidate corrections shall be shown in a pop up screen of suggestion results.
 
     * 2.6.3.	Search preferences shall be customisable (time of creation, popularity, location etc.).
 
@@ -132,7 +134,9 @@ searching, see Requirements 2.6 and 2.7).
 
    * 2.7.1.	Non-English character sets shall be available for the user search.
 
-   * 2.7.2.     When user enters the keyword he wants to search, candidate corrections to this keyword shall be determined by automatic spelling correction and these corrections shall be shown as suggestion results.
+   * 2.7.2.     When user enters the keyword he wants to search, candidate corrections to this keyword shall be determined by automatic spelling correction.
+
+        * 2.7.2.1.  Candidate corrections shall be shown in a pop up screen of suggestion results.
 
 * **2.8.	Users shall be able to grade the accuracy of a post.**
 
