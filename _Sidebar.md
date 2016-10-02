@@ -2,8 +2,9 @@
 
 * [Home](https://github.com/bounswe/bounswe2016group11/wiki)
 
-###Meeting Minutes (Fall 2016)
-* [Meeting 1] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1---Fall-2016)
+### Project Description
+
+* [Project Name and Description](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description)
 
 ### Milestone Reports
 
@@ -34,10 +35,6 @@
 
 ### Customer Meetings (Spring 2016)
 
-
-### Project Description
-
-* [Project Name and Description](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description)
 
 ###Meeting Minutes (Spring 2016)
 
