@@ -572,9 +572,8 @@ style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 2: Revising the re
 
 <p class=MsoNormal style='line-height:150%'>In this session, we decided some requirements will be excluded from the project.</p>
 
-* In addition to first explanation, it is clarified that we should add directed and typed relationships. By means of this update, users will be able to specify relationship in more detailed manner.
-
-* Also, system should show related topics' posts in a particular topic page. Ergo, users will be able to check other related posts at a glance. 
+* Some features are unnecessary for our project, because of user's expactation about our project.
+* Also, some design improvements are necessary, these will bi discussed in the future and will be implemented.
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
