@@ -452,7 +452,7 @@ table.MsoTableGrid
  <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes'>
   <td width=500 valign=top style='width:256.1pt;border:none;border-bottom:double windowtext 1.5pt;
   padding:0in 0in 0in 0in'>
-  <h1><span style='mso-fareast-font-family:"Times New Roman"'>Group 11 Customer Meeting-3<o:p></o:p></span></h1>
+  <h1><span style='mso-fareast-font-family:"Times New Roman"'>Group 11 Customer Meeting-4<o:p></o:p></span></h1>
   </td>
   <td width=700 valign=top style='width=340pt;border:none;border-bottom:double windowtext 1.5pt;
   padding:0in 0in 0in 0in'>
@@ -463,26 +463,26 @@ table.MsoTableGrid
    <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;page-break-inside:avoid;
     height:.25in'>
     <w:Sdt DocPart="C203DB7006FF470FBD6987043C7A4919" Calendar="t"
-     MapToDateTime="t" CalendarType="Gregorian" Date="2016-03-11T00:00:00Z"
+     MapToDateTime="t" CalendarType="Gregorian" Date="2016-09-11T00:00:00Z"
      Title="Date" SdtTag="Date" DateFormat="MMMM d, yyyy" Lang="EN-US"
      ID="807176084">
      <td width=700 valign=top style='width:20pt;padding:0in 0in 0in 0in;
      height:.25in'>
-     <p class=MeetingInformation>Date: April 20, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
+     <p class=MeetingInformation>Date: Semptember 27, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
      </td>
     </w:Sdt>
    </tr>
    <tr style='mso-yfti-irow:1;page-break-inside:avoid;height:.25in'>
     <td width=700 valign=top style='width:249.45pt;padding:0in 0in 0in 0in;
     height:.25in'>
-    <p class=MeetingInformation>Time: 13.00 &#8211; 15.00</p>
+    <p class=MeetingInformation>Time: 14.00 &#8211; 15.00</p>
     </td>
    </tr>
    <tr style='mso-yfti-irow:2;mso-yfti-lastrow:yes;page-break-inside:avoid;
     height:.25in'>
     <td width=700 valign=top style='width:249.45pt;padding:0in 0in 0in 0in;
     height:.25in'>
-    <p class=MeetingInformation>Location: PİLAB, <span class=SpellE>Boğaziçi</span> <span
+    <p class=MeetingInformation>Location: A2, <span class=SpellE>Boğaziçi</span> <span
     class=SpellE>University</span>, Istanbul</p>
     </td>
    </tr>
@@ -528,9 +528,9 @@ table.MsoTableGrid
   height:30.85pt'>
   <h3><span style='mso-fareast-font-family:"Times New Roman"'>Note taker: </span></h3><span
   class=SpellE><span style='mso-fareast-font-family:"Times New Roman";
-  font-weight:normal'>Merve</span></span><span
+  font-weight:normal'>Sinan</span></span><span
 style=style='mso-bookmark:MinuteTopicSection';font-weight:normal;mso-bidi-font-weight:
-normal'> <span class=SpellE>Cerit</span></span><span
+normal'> <span class=SpellE>Harputluoğlu</span></span><span
   style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span>
  </tr>
 </table>
@@ -565,12 +565,12 @@ style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 1: Overview of the
 
 <h5 style='line-height:150%'><a name=MinuteTopicSection></a><a
 name=MinuteItems></a><span style='mso-bookmark:MinuteTopicSection'><span
-style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 2: Q&A part for the project and get the detailed information about the topics, tags, and relations<o:p></o:p></span></span></h5>
+style='mso-fareast-font-family:"Times New Roman"'>Agenda Item 2: Revising the requirements of the project.<o:p></o:p></span></span></h5>
 
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
-<p class=MsoNormal style='line-height:150%'>In this session, we decided on keeping our project same as the first meeting except some details which will be explained further below.</p>
+<p class=MsoNormal style='line-height:150%'>In this session, we decided some requirements will be excluded from the project.</p>
 
 * In addition to first explanation, it is clarified that we should add directed and typed relationships. By means of this update, users will be able to specify relationship in more detailed manner.
 
