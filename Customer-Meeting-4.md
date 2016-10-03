@@ -544,8 +544,8 @@ font-weight:normal;mso-bidi-font-weight:normal'>
 </h3>B&uuml;&#351;ra</span></span><span
 style=style='mso-bookmark:MinuteTopicSection';font-weight:normal;mso-bidi-font-weight:
 normal'> <span class=SpellE>&Ouml;zi&#351;</span>, Mehmet <span
-class=SpellE>&Ouml;zdemir</span>, Mustafa <span class=SpellE>Do&#287;ukan</span>
-<span class=SpellE>Ocak</span>,<span class=SpellE>&Ouml;zg&uuml;r</span> <span class=SpellE>Akyaz&#305;</span>,
+class=SpellE>&Ouml;zdemir</span>, Mustafa
+<span class=SpellE>Erdoğan</span>,<span class=SpellE>&Ouml;zg&uuml;r</span> <span class=SpellE>Akyaz&#305;</span>,
 <span class=SpellE>Sinan</span> <span class=SpellE>Harputluoğlu</span>
 </span><span
 style=style='mso-bookmark:MinuteTopicSection'><o:p></o:p></span>
