@@ -55,6 +55,8 @@
 * [Customer Meeting 1](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-1)
 * [Customer Meeting 2](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-2)
 * [Customer Meeting 3](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-3)
+* [Customer Meeting 4](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-4)
+
 
 
 ### Documentation
