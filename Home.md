@@ -7,7 +7,8 @@ Welcome to the Wiki page of Project CCMD: Collaborative Concept Mapping and Disc
 **Development 8: Revising Requirements and Mockups**
 
 [Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)   
-[Mockups for the Project](https://github.com/bounswe/bounswe2016group11/wiki/Mockups-for-the-Project-CCMD) 
+[Mockups for the Project](https://github.com/bounswe/bounswe2016group11/wiki/Mockups-for-the-Project-CCMD)
+
 [Basic Django Installation Guide](https://github.com/bounswe/bounswe2016group11/wiki/Django-installation)
 
 **Development 7: Individual Project Implementations**
