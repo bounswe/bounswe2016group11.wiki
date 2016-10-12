@@ -74,21 +74,21 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
     * 2.3.1.	A tag shall contain at most 30 characters.
 
-    * 2.3.1     A tag shall not contain any non-English characters.
+    * 2.3.2.     A tag shall not contain any non-English characters.
 
-    * 2.3.2.	Any registered user shall be able to see tags that a topic or post received without additional navigation.
+    * 2.3.3.	Any registered user shall be able to see tags that a topic or post received.
 
-    * 2.3.3.    Registered users shall be able to search for topics and posts using tags.
+    * 2.3.4.    Registered users shall be able to search for topics and posts using tags.
 
 * **2.4.	Any registered user shall be able to indicate that a “relationship” exists between two or more topics.**
 
-    * 2.4.1.	Registered users shall be able to specify the relationship between a current topic and others without additional navigation.
+    * 2.4.1.	Registered users shall be able to specify the relationship between a current topic and others.
 
     * 2.4.2.	Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.9 through 2.15)
 
 * **2.5.	The users shall be able to see topics and their relationships in home page which is called "Global View"**
 
-    * 2.5.3.      Registered users shall be able to navigate to a topic from the "Global View".
+    * 2.5.1.      Registered users shall be able to navigate to a topic from the "Global View".
 
 * **2.6.	The content of the application (which consists of topics, comments, users, tags, concepts) shall be searchable by the users.**
 
@@ -128,15 +128,13 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
     * 2.8.5.	Registered users shall be able to see their highest graded posts on their profile page so that the other users can see their top-rated contributions.
 
-        * 2.8.5.1.	Users shall be able to curate the shown posts.
-
-        * 2.8.5.2.	Interested users can click the posts to link to the actual discussion page.
+        * 2.8.5.1.	Interested users can click the posts to link to the actual discussion page.
 
 * **2.9.	Registered users shall be able to react to posts with a list of emotions (which are Happy, Sad, Surprised, Angry).**
 
-    * 2.9.2.	 Users shall be able to see how others reacted to the same post.
+    * 2.9.1.	 Users shall be able to see how others reacted to the same post.
 
-    * 2.9.3.	Registered users shall be able to undo their reaction to a post.
+    * 2.9.2.	Registered users shall be able to undo their reaction to a post.
 
 * **2.10.	While navigating the application, the users shall be able to see topics as written inside circles, and circles connected to each other with arrows as described in Requirements 2.5.1 through 2.5.4. This view is called the "global view" of the application (See 1.4 Definitions).**
 
@@ -146,21 +144,19 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
          * 2.10.1.2. When a topic is "in focus", other topics that are related most closely to the current topic shall be presented around this topic, with arrows showing the most popular relationships among these topics.
 
-    * 2.10.3.   When a topic is "in focus", if the user clicks once more onto the topic, the views of the circles shall disappear, and the user shall be directed to the "discussion page" belonging to the topic.
+    * 2.10.2.   When a topic is "in focus", if the user clicks once more onto the topic, the views of the circles shall disappear, and the user shall be directed to the "discussion page" belonging to the topic.
 
-        * 2.10.3.1. In the "discussion page" of a topic, the user shall be able to see posts pertaining to the topic.
+        * 2.10.2.1. In the "discussion page" of a topic, the user shall be able to see posts pertaining to the topic.
 
-        * 2.10.3.2. In the "discussion page" of a topic, the user shall be able to see posts belonging to other topics, yet indicated by the poster to be also related to the current topic, as described in Requirement 2.2.3.1.
-
-        * 2.10.3.3. In the "discussion page" of a topic, if a user clicks the "zoom out" button, the user shall again be directed to the global view with the current topic being "in focus", as described in Requirement 2.10.1.       
+        * 2.10.2.2. In the "discussion page" of a topic, the user shall be able to see posts belonging to other topics, yet indicated by the poster to be also related to the current topic, as described in Requirement 2.2.3.1.       
 
 * **2.11.	Registered users shall be able to see recommended and popular topics, and posts from the users they follow in the home page.**
 
-    * 2.11.2.   Registered users shall be able to see popular topics based on location.
+    * 2.11.1.   Registered users shall be able to see popular topics based on location.
 
-    * 2.11.3.	Non-registered users shall only see popular topics.
+    * 2.11.2.	Non-registered users shall only see popular topics.
 
-    * 2.11.5.	Registered users shall be able to ask for more recommendations at any time.
+    * 2.11.3.	Registered users shall be able to ask for more recommendations at any time.
 
 * **2.12.	Registered users shall be able to create a profile so that people can learn about the user and their contributions.**
 
@@ -176,7 +172,7 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
 * **2.13.	Registered users shall be able to delete all or some of their previous contributions.**
 
-    * 2.13.2.	Users cannot recover any post that has been deleted.
+    * 2.13.1.	Users cannot recover any post that has been deleted.
 
 * **2.14.	Registered users shall be able to delete their account.**
 
@@ -200,7 +196,7 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
 * **2.19. Design & Usability**
     * 2.19.1. The graphical user interface of web application shall be compatible with screens with 1080P resolution and RGB screens.
-    * 2.19.3. The system shall be available for programmable function keys.
-    * 2.19.4. The content of any text in the system shall not exceed 10000 characters.
+    * 2.19.2. The system shall be available for programmable function keys.
+    * 2.19.3. The content of any text in the system shall not exceed 10000 characters.
 
   
