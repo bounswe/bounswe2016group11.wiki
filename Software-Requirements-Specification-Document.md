@@ -28,7 +28,7 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
  **User:**  People who participate in the system who can contribute to the discussion in a variety of ways such as by introducing topics, posting to topics, making comments, tagging, grading posts etc. The users shall need to be registered to use the system.
 
- **Topic:** The main concept under which the content on the system shall be organized. Topics are user-typed strings that work as the title to an ongoing discussion/conversation (which consist of "posts", see below).
+ **Topic:** The main concept under which the content on the system shall be organized. Topics are user-typed strings that work as the title to an ongoing discussion (which consist of "posts", see below).
 
  **"Global view" of the application:** This is the main view of the application, where topics are presented inside circles, and the relations between topics are denoted with arrows.
 
@@ -60,21 +60,9 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
 * **2.2.	Any registered user shall be able to contribute content to a topic. Specific contributions of content to a topic shall be named “posts” and may take the shape of "comments" or "outside content".**
 
-    * 2.2.1.	Comments shall be input consisting of a string.
+    * 2.2.1.	Comments shall be input consisting of a string with maximum length of 1000.
 
-       * 2.2.1.1.	The users shall be able to mark their comments as “questions”.
-
-       * 2.2.1.2.	The users shall be able to search for questions within a topic (for other functionalities regarding 
-searching, see Requirements 2.6 and 2.7).
-
-    * 2.2.2.	 Outside content shall be input that are introduced from other web sites
-
-       * 2.2.2.1.	Outside content may take the form of tweets, videos, pictures news stories, blog posts.
-       * 2.2.2.2.	Any registered user shall be able to introduce outside content with just entering the link to a dedicated interface (to the tweet, video, etc.)
-
-       * 2.2.2.3.	Registered users shall be able to see the contents of the link in the post without the need of traveling to the source site, within the length constraints set by the application administration.
-
-       * 2.2.2.4.	Registered users shall be able to find information within the web page as to content from which media/web sites are supported.
+    * 2.2.2.	 Outside content shall be links to other web sites, introduced by users.
 
     * 2.2.3.	Each posts shall pertain to a topic.
         
@@ -82,13 +70,15 @@ searching, see Requirements 2.6 and 2.7).
 
     * 2.2.4.    Registered users shall be able to add comments under a post, but users shall not add subcomment or posts under a comment that belongs to a post.
 
-* **2.3.	Registered users shall be able to mark topics and posts with strings of limited length called “tags”.**
+* **2.3.	Registered users shall be able to label topics and posts with strings called “tags”.**
 
-    * 2.3.1.	Any registered user shall be able to add tags to a topic or post without additional navigation.
+    * 2.3.1.	A tag shall contain at most 30 characters.
+
+    * 2.3.1     A tag shall not contain any non-English characters.
 
     * 2.3.2.	Any registered user shall be able to see tags that a topic or post received without additional navigation.
 
-    * 2.3.3.	Registered users shall be able to search for topics and posts using tags.
+    * 2.3.3.    Registered users shall be able to search for topics and posts using tags.
 
 * **2.4.	Any registered user shall be able to indicate that a “relationship” exists between two or more topics.**
 
@@ -96,17 +86,9 @@ searching, see Requirements 2.6 and 2.7).
 
     * 2.4.2.	Registered users shall be able to see the past relationships they specified from their user page (See requirements regarding user functionality, Requirement 2.9 through 2.15)
 
-    * 2.4.3.    When a registered user is attempting to define a relationship, the user shall be asked to provide the direction and the type of the relationship as in \<Topic A\> is \<related to\> \<Topic B\>, where Topic A and Topic B are any two topics, relation is of a user-defined type, and with it being possible to reverse the relationship by exchanging the positions of Topic A and Topic B.
+* **2.5.	The users shall be able to see topics and their relationships in home page which is called "Global View"**
 
-* **2.5.	In the "global view" of the application, the relations between any two topics shall be indicated with one or more arrows that connects the two topics, with arrows carrying visible strings that denote the type of the relationship. (For what "global view" is, see Requirement 2.10 and 1.4 Definitions).**
-
-    * 2.5.1.      The topic names shall be represented inside circles.
-
-    * 2.5.2.      The width of the arrows shall indicate the relationship strength between the two topics, with thicker arrows indicating stronger relationships.
-
-    * 2.5.3.      Registered users shall be able to navigate to a different topic / discussion by clicking on to another topic that is connected to the current topic with one or more arrows.
-
-    * 2.5.4.      The direction of the arrow shall mimic that of a sentence, that is, when a user indicates a relationship in the form of \<Topic A\> is \<related to\> \<Topic B\>, the direction of the arrow shall be from Topic A to Topic B, and vice versa (also see Requirement 2.4.3).
+    * 2.5.3.      Registered users shall be able to navigate to a topic from the "Global View".
 
 * **2.6.	The content of the application (which consists of topics, comments, users, tags, concepts) shall be searchable by the users.**
 
@@ -114,9 +96,7 @@ searching, see Requirements 2.6 and 2.7).
 
     * 2.6.2.    When user enters the keyword he wants to search, candidate corrections to this keyword shall be determined by automatic spelling correction.
 
-        * 2.6.2.1.  Candidate corrections shall be shown in a pop up screen of suggestion results.
-
-    * 2.6.3.	Search preferences shall be customisable (time of creation, popularity, location etc.).
+    * 2.6.3.	Search preferences shall be customizable (time of creation, popularity, location etc.).
 
         * 2.6.3.1.	Users shall be able to search posts by location.
 
@@ -134,9 +114,7 @@ searching, see Requirements 2.6 and 2.7).
 
    * 2.7.1.	Non-English character sets shall be available for the user search.
 
-   * 2.7.2.     When user enters the keyword he wants to search, candidate corrections to this keyword shall be determined by automatic spelling correction.
-
-        * 2.7.2.1.  Candidate corrections shall be shown in a pop up screen of suggestion results.
+   * 2.7.2.     When searching for a keyword, the user shall be provided with automatic spelling correction
 
 * **2.8.	Users shall be able to grade the accuracy of a post.**
 
@@ -145,8 +123,6 @@ searching, see Requirements 2.6 and 2.7).
     * 2.8.2.	 Grading shall be easily accessible from the original post.
 
     * 2.8.3. 	Users shall be able to see the grade that a certain post has received in order to decide whether or not to trust the contributions.
-
-        * 2.8.3.1.	User grades shall be visible at the top of the user page.
 
     * 2.8.4.	The users shall be able to undo their grading to a post.
 
@@ -157,8 +133,6 @@ searching, see Requirements 2.6 and 2.7).
         * 2.8.5.2.	Interested users can click the posts to link to the actual discussion page.
 
 * **2.9.	Registered users shall be able to react to posts with a list of emotions (which are Happy, Sad, Surprised, Angry).**
-
-    * 2.9.1.	The reaction buttons shall be close to the original post.
 
     * 2.9.2.	 Users shall be able to see how others reacted to the same post.
 
@@ -172,8 +146,6 @@ searching, see Requirements 2.6 and 2.7).
 
          * 2.10.1.2. When a topic is "in focus", other topics that are related most closely to the current topic shall be presented around this topic, with arrows showing the most popular relationships among these topics.
 
-    * 2.10.2.   When a topic is "in focus", if the user clicks on another topic on the screen, the previous topic shall no longer be "in focus", with the newly clicked topic now being "in focus".
-
     * 2.10.3.   When a topic is "in focus", if the user clicks once more onto the topic, the views of the circles shall disappear, and the user shall be directed to the "discussion page" belonging to the topic.
 
         * 2.10.3.1. In the "discussion page" of a topic, the user shall be able to see posts pertaining to the topic.
@@ -184,17 +156,11 @@ searching, see Requirements 2.6 and 2.7).
 
 * **2.11.	Registered users shall be able to see recommended and popular topics, and posts from the users they follow in the home page.**
 
-    * 2.11.1. 	Registered users shall be able to modify the criteria for relevancy.
-
     * 2.11.2.   Registered users shall be able to see popular topics based on location.
 
     * 2.11.3.	Non-registered users shall only see popular topics.
 
-    * 2.11.4.	Registered users shall be able to see recommendations spontaneously after each login.
-
     * 2.11.5.	Registered users shall be able to ask for more recommendations at any time.
-
-    * 2.11.6.	Registered users shall be able to change the time resolution of the recommended content.
 
 * **2.12.	Registered users shall be able to create a profile so that people can learn about the user and their contributions.**
 
@@ -210,19 +176,11 @@ searching, see Requirements 2.6 and 2.7).
 
 * **2.13.	Registered users shall be able to delete all or some of their previous contributions.**
 
-    * 2.13.1.	Registered users shall be able to select individual posts to delete.
-
     * 2.13.2.	Users cannot recover any post that has been deleted.
 
 * **2.14.	Registered users shall be able to delete their account.**
 
     * 2.14.1.   When the user deletes her account, all of her posts shall be deleted from the system. 
-
-* **2.15.	Users shall be able to recommend some topics or entries.**
-
-    * 2.15.1.	Recommendations shall be made to specific people or be broadcast from the user page.
-
-    * 2.15.2.	Users shall be able to see the number of times a post is recommended.
 
 
 ####Non-functional Requirements
@@ -231,25 +189,18 @@ searching, see Requirements 2.6 and 2.7).
 
     * 2.16.1. The system should be implemented as both Android application and web application.
     * 2.16.2. The web application shall be supported by Google Chrome.
-    * 2.16.3. The system shall work 7 days 24 hours except the maintenance periods.
 
 * **2.17. Security**
     * 2.17.1. The system shall assure the safety of the credentials of the users by using a hashing algorithm.
     * 2.17.2. The system shall encrypt user passwords.
     * 2.17.3. The system shall block any possible malicious access.
-    * 2.17.4. The system shall recover itself in any case of crash.
 
 * **2.18. Efficiency**
     * 2.18.1. Minimum average response time of system and application shall be at most 5 seconds.
 
 * **2.19. Design & Usability**
-    * 2.19.1. The graphical user interface of the system shall be compatible with 2560x1600 ,1920x1200, 1680x1050,1024x768 800x600 and RGB screens.
-    * 2.19.2. The graphical user interface of the system shall have dynamic page layout.
+    * 2.19.1. The graphical user interface of web application shall be compatible with screens with 1080P resolution and RGB screens.
     * 2.19.3. The system shall be available for programmable function keys.
     * 2.19.4. The content of any text in the system shall not exceed 10000 characters.
-
-* **2.20. Scalability**
-    * 2.20.1. The system shall be able to accommodate 250000 users at a time.
-    * 2.20.2. The system shall make an average of 3 mio transactions per minute.
 
   
