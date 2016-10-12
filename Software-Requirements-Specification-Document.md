@@ -128,8 +128,6 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
     * 2.8.5.	Registered users shall be able to see their highest graded posts on their profile page so that the other users can see their top-rated contributions.
 
-        * 2.8.5.1.	Interested users can click the posts to link to the actual discussion page.
-
 * **2.9.	Registered users shall be able to react to posts with a list of emotions (which are Happy, Sad, Surprised, Angry).**
 
     * 2.9.1.	 Users shall be able to see how others reacted to the same post.
@@ -164,11 +162,16 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
     * 2.12.2. 	User profiles shall have an area to write a small summary of themselves.
 
-    * 2.12.3. 	User profiles shall have an area with a selection of the highest rated posts.
+    * 2.12.3. 	User profiles shall have an area with the highest rated posts.
 
     * 2.12.4.	 User profiles shall contain an optional profile picture.
 
     * 2.12.5.	 Users shall have a unique username.
+
+               * 2.12.5.1. A username is a string whose maximum length is 30 characters.
+
+               * 2.12.5.2  Username shall only contain English characters and could contain numbers.
+
 
 * **2.13.	Registered users shall be able to delete all or some of their previous contributions.**
 
