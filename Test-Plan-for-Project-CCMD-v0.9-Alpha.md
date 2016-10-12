@@ -46,22 +46,6 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |6) The user accepts the Hillary Clinton suggestion and enters a relationship, and closes the add relationship window affirmatively | The relationship entered is \<Donald Trump\> \<may compete with\> \<Hillary Clinton\> | The user is directed back to the topic creation screen. The newly added relationship is visible on the screen under the part of relationships.||||
 |7) The user leaves the check box for "Add Post" empty and clicks "OK" to finalize topic creation. ||The user is directed to the global view with the topic Donald Trump in focus. Close by, the topic Hillary Clinton is seen, with an arrow extending from Donald Trump to Hillary Clinton, on which it writes "may compete with".||||
 
-**TEST CASE ID:** 3
-
-**Title:** A Registered User Attempts to Recreate an Already Existing Topic
-
-**Related Requirements:** 2.1
-
-**Preconditions:**  
-**1)** The user is registered and logged in.  
-**2)** Two topics (Hillary Clinton, Donald Trump) exist in the system with no posts.
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) The user clicks the related link to create a new topic.||Registered user is presented with the topic creation screen.||||
-|2) Registered user enters the topic name. | Topic name is "Hillary Clinton" |||||||
-|3) The user leaves the check box for "Add Post" empty and clicks "OK" to finalize topic creation ||The user is warned that this topic already exists, and is directed to the discussion page for Hillary Clinton (which is currently empty).||||
-
 **TEST CASE ID:** 4
 
 **Title:** A Registered User Creates A New Topic with a Post Under It, Meanwhile Introducing a Relationship
@@ -293,23 +277,6 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |8) Click Search button.||||||
 |9) View results.||A page which displays a list of posts will be loaded. Post1 will be at the top. Post3 will follow it.||||
 
-**TEST CASE ID:** 16
-
-**Title:** Searching posts in a topic by user.
-
-**Related Requirements:** 2.7
-
-**Preconditions:**System is up and running. Topic "Jennifer Aniston" in the topic database, post1 created by user "Mary Anthony", post2 created by user "Joshua Bowie", post3 created by user "Amy London" under "Jennifer Aniston"
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) Find Search Bar in the topic page.||||||
-|2) Type username|username "Joshua"|A search result screen will pop up under Search bar and post2 with user Joshua Bowie will be displayed.||||
-|3) Click Search Button.||||||
-|4) View results.||A page which displays a list of posts will be displayed. Post2 will be at the top.||||
-
-
 **TEST CASE ID:** 17
 
 **Title:** Searching posts in a topic by tag.
@@ -403,22 +370,6 @@ There are recommended topics for the user whose names are ""How long should I sl
 | --- | --- | --- | --- | --- | --- |
 |1) Users logs in|User Credentials|The user redirected to homepage||||
 |2) The homescreen pop up||A list of recommendations pops in the screen and the topic recommendations are "How long should I sleep?" and "The Evolution". Also the list continues by the list of users to follow whose names are "atillat" and "stephenhawking". At the right side of the users, there will be a button to follow the corresponding user. Additionally, the names of the users and topics are links to the corresponding pages.||||
-
-
-**TEST CASE ID:** 23
-
-**Title:** Recommended Topics when log in changes Time resolution
-
-**Related Requirements:** 2.13
-
-**Preconditions:** User opens the homepage, system is up and running.
-There are recommended topics for the user whose names are ""Found Happiness?"" and ""Batman Dark Knight Rises"" , and, the recommended users to follow are ""kamuran"" and, ""korolasica"". The topics ""Batman Dark Knight Rises"" is opened in 2012. 
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) Users logs in|User Credentials|The user redirected to homepage||||
-|2) The homescreen pop up||A list of recommendations pops in the screen and the topic recommendations are "Found Happiness?" and "Batman Dark Knight Rises". Also the list continues by the list of users to follow whose names are "kammuran" and "korolasica". At the right side of the users, there will be a button to follow the corresponding user. Additionally, the names of the users and topics are links to the corresponding pages. ||||
-|3)User clicks to "kammuran".||The user profile "kammuran" is shown.
 
 **TEST CASE ID:** 24
 
@@ -544,39 +495,6 @@ There are recommended topics for the user whose names are ""Found Happiness?"" a
 |1) Registered user finds the post in the related topic page 'today' or the her own user profile page by clicking profile button.||||||
 |2) Registered user clicks 'more' under the post 'What a nice day!'.|more option|Options of the post are listed.||||
 |3) Registered user chooses 'delete' from the option list.|delete action|The post is removed from the related topic page and the user profile page.||||
-
-**TEST CASE ID:** 32
-
-**Title:** A Registered User Reports an Entry
-
-**Related Requirements:** 2.19
-
-**Precondition 1:** System is up and running. The post 'fu nigga i hate you!'exists.
-**Precondition 2:** User is logged in.
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) User clicks 'report' under the post 'fu nigga i hate you!'||A pop-up window appears with the list of options: Inappropriate content, Spam, Strong Language, Racism||||
-|2)User clicks Racism.||'This post is reported, thank you.' text appears.||||
-
-**TEST CASE ID:** 33
-
-**Title:** Creation of Profile
-
-**Related Requirements:** 2.14
-
-**Preconditions:** System is up and running. A user registers with the name Tester and logs in.
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) User clicks to 'Profile' at the bottom left of the homepage.||A profile template is open with username:Tester||||
-|2) User clicks to profil picture area.||A list is appeared with the options 1-See 2-Change||||
-|3) User clicks to Change.||A window pops up with the upload button.||||
-|4) User enters the link.|link: https://www.google.com.tr/isch&imgil=MRkhaaXe7sJabM%253A%|A cat picture is appeared as profile picture.||
-|5) User clicks to 'Info' under the profile picture and writes, and clicks 'OK.'|'Animals and kids<3, I love pink.'|Under the profile picture, the area 'Info' is appeared with the given data 'Animals and kids<3,I love pink'.||   
-
 
 **TEST CASE ID:** 34
 
