@@ -1,7 +1,7 @@
 ### Introduction
-The test documentation below represents the template for user tests from users on the alpha pre-release version (v0.9) of the system for Project Collaborative Concept Mapping and Discovery (Project CCMD). The list of functionalities that are to be tested can be found further on in this document, presented as cases, ranging from Case 1 to 34. The implementation of the project CCMD v0.9 will have been complete by the time of the testing.
+The test documentation below represents the template for user tests from users on the alpha pre-release version (v0.9) of the system for Project Collaborative Concept Mapping and Discovery (Project CCMD). The list of functionalities that are to be tested can be found further on in this document, presented as cases, ranging from Case 1 to 29. The implementation of the project CCMD v0.9 will have been complete by the time of the testing.
 
-These tests will be conducted between December 8th and December 15th, 2016 with the contribution of 12 users including university students. Half of testers will be conducting the tests for test cases 1 through 17, with the rest conducting the tests for the cases 18 through 35. The testers will be recruited by the project team and will be social contacts of the project group. The recruitment period will be between December 1st and December 7th, 2016. The testers will have at most minimal familiarity with the project, so that the functionalities tested can be tested from the perspective of a casual user. The test results will be analyzed and reported by a 4-member team formed from the group members. The analysis team will be conducting the analyses between December 15th and 22nd, 2016. After the analysis is completed, the project team will convene at least once between December 23rd and 30th, 2016, to discuss the potential actions necessitated by the test results.
+These tests will be conducted between December 8th and December 15th, 2016 with the contribution of 12 users including university students. Half of testers will be conducting the tests for test cases 1 through 15, with the rest conducting the tests for the cases 16 through 29. The testers will be recruited by the project team and will be social contacts of the project group. The recruitment period will be between December 1st and December 7th, 2016. The testers will have at most minimal familiarity with the project, so that the functionalities tested can be tested from the perspective of a casual user. The test results will be analyzed and reported by a 4-member team formed from the group members. The analysis team will be conducting the analyses between December 15th and 22nd, 2016. After the analysis is completed, the project team will convene at least once between December 23rd and 30th, 2016, to discuss the potential actions necessitated by the test results.
 
 The reader of this document is invited to Project CCMD's GitHub account to observe and track the development of various aspects of Project CCMD, including the documentation and the issue system for release version 0.9: https://github.com/bounswe/bounswe2016group11.
 
@@ -130,7 +130,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Title:** A Guest User Searches for a Topic and Finds it.
 
-**Related Requirements:** 2.7
+**Related Requirements:** 2.6
 
 **Preconditions:** System is up and running. Topic with name "Jennifer Lopez" which has been searched 10 times before by any user, topic with name "Jennifer Lawrence" searched 15 times before by any user, topic with name "Jennifer Aniston" searched 14 times before by any user exist in topic database.
 
@@ -147,7 +147,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Title:** A Guest User Searches for a Topic and Fails to Find it.
 
-**Related Requirements:** 2.7
+**Related Requirements:** 2.6
 
 **Preconditions:** System is up and running. Topic with name "Jennifer Lopez" which has been searched 10 times before by any user, topic with name "Jennifer Lawrence" searched 15 times before by any user, topic with name "Jennifer Aniston" searched 14 times before by any user exist in topic database.
 
@@ -162,7 +162,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Title:** A Registered User Sets Her/His Search Preferences 
 
-**Related Requirements:** 2.7
+**Related Requirements:** 2.6
 
 **Precondition 1:** System is up and running. Time of creation, latest posted, highest rated and location exist as preferences.
 
@@ -180,7 +180,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Title:** A Registered User Searches for a Topic and Finds it.
 
-**Related Requirements:** 2.7
+**Related Requirements:** 2.6
 
 **Precondition 1:** System is up and running. Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
 
@@ -200,7 +200,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Title:** A Registered User Searches for a Topic and Fails to Find it.
 
-**Related Requirements:** 2.7
+**Related Requirements:** 2.6
 
 **Precondition 1:**System is up and running. Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
 
@@ -219,7 +219,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Title:** Any User Searches for a Registered User.
 
-**Related Requirements:** 2.8
+**Related Requirements:** 2.7
 
 **Preconditions:** Mary Smith and Mary Anthony(with preference not to be resulted) exist in User database.
 
@@ -235,7 +235,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Title:** Searching posts in a topic by location.
 
-**Related Requirements:** 2.7
+**Related Requirements:** 2.6
 
 **Preconditions:**System is up and running. Topic "Eurovision Song Contest" in the topic database, post1 with location "Sweden", post2 with location "Europe", post3 with location "Ericsson Globe,Stockholm" under "Eurovision Song Contest"
 
@@ -256,7 +256,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Title:** Searching posts in a topic by tag.
 
-**Related Requirements:** 2.7
+**Related Requirements:** 2.6
 
 **Preconditions:** Topic "Jennifer Aniston" in the topic database, post1 tagged "//friends, //rachelgreene", post2 tagged "//bruce//almighty, //friends", post3 tagged "//beauty,//bradpitt" under "Jennifer Aniston"
 
@@ -272,7 +272,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Title:** Home Screen Recommended Topics
 
-**Related Requirements:** 2.12
+**Related Requirements:** 2.11
 
 **Preconditions:** A registered user has opened the homepage, system is up and running.
 
@@ -288,7 +288,7 @@ The system has generated 5 user-related topics according the logs of the user, t
 
 **Title:** Home Screen Popular Topics
 
-**Related Requirements:** 2.12
+**Related Requirements:** 2.11
 
 **Preconditions:** A registered user has opened the homepage, system is up and running.  			
 In that moment the most popular topics in database are "Child Protection" and "Insecure Life".
@@ -303,7 +303,7 @@ In that moment the most popular topics in database are "Child Protection" and "I
 
 **Title:** Home Screen Recommended Posts
 
-**Related Requirements:** 2.12
+**Related Requirements:** 2.11
 
 **Preconditions:** A registered user has opened the homepage, system is up and running.  			
 
@@ -319,7 +319,7 @@ The users who are followed by this case's registered user has written some posts
 
 **Title:** Home Screen Non-registered Popular Topics
 
-**Related Requirements:** 2.12
+**Related Requirements:** 2.10
 
 **Preconditions:** A non-registered user has opened the homepage, system is up and running.  			
 In that moment the most popular topics are "Child Protection" and "Insecure Life".			
@@ -334,7 +334,7 @@ In that moment the most popular topics are "Child Protection" and "Insecure Life
 
 **Title:** Recommended Topics when log in
 
-**Related Requirements:** 2.13
+**Related Requirements:** 2.11
 
 **Preconditions:** User opens the homepage, system is up and running.	
 
@@ -398,7 +398,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 
 **Title:** User Grades a Post Affirmatively.
 
-**Related Requirements:** 2.9
+**Related Requirements:** 2.8
 
 **Precondition 1:**System is up and running. The post 'I love McDonalds' exists.
 **Precondition 2:** User is logged in.
@@ -413,7 +413,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 
 **Title:** User Undoes the 'up' Grade on a Post.
 
-**Related Requirements:** 2.9
+**Related Requirements:** 2.8
 
 **Precondition 1:** System is up and running. The post 'OMG' exists.   
 **Precondition 2:** The post was grades affirmatively from the user.
@@ -429,7 +429,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 
 **Title:** User Adds an 'angry' reaction to a post.
 
-**Related Requirements:** 2.10
+**Related Requirements:** 2.9
 
 **Precondition 1:** System is up and running. The post 'RTE is my love' exists.
 **Precondition 2:** The user is logged in.
@@ -443,7 +443,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 
 **Title:** User Undoes an 'angry' Reaction in a post.
 
-**Related Requirements:** 2.10
+**Related Requirements:** 2.9
 
 **Precondition 1:** System is up and running. The post 'artık ödev yapmak istemiyorum' exists.   
 **Precondition 1:** The 'angry' emotion was added by the user.   
@@ -459,7 +459,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 
 **Title:** A Registered User Deletes his/her post.
 
-**Related Requirements:** 2.15
+**Related Requirements:** 2.13
 
 **Precondition 1:** System is up and running. The post 'What a nice day!'exists.
 **Precondition 2:** User is logged in.
@@ -475,7 +475,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 
 **Title:** Deleting the account
 
-**Related Requirements:** 2.18
+**Related Requirements:** 2.14
 
 **Preconditions:** System is up and running. The user is registered and logged in. 
 
@@ -491,7 +491,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 
 **Title:** Canceling the action related to deleting the account
 
-**Related Requirements:** 2.18
+**Related Requirements:** 2.14
 
 **Preconditions:** System is up and running. The user is registered and logged in. 
 
