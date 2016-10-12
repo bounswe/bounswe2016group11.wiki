@@ -155,7 +155,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) Guest user finds Search Bar on the current page.||||||
-|2) Guest user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Lawrence". Below the Search Bar, a search results screen pops up. "Jennifer Lawrence", "Jennifer Aniston" and "Jennifer Lopez are listed respectively on search results screen."||||
+|2) Guest user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Lawrence". Below the Search Bar, a search results screen pops up. "Jennifer Lawrence", "Jennifer Aniston" and "Jennifer Lopez are listed respectively on search results screen.||||
 |3) Guest user goes on typing keyword.|keyword "Jennifer Lee"|Autocomplete offers "Jennifer Lawrence". Below the Search Bar, a search results screen pops up. "Jennifer Lawrence", "Jennifer Aniston" and "Jennifer Lopez" are listed respectively on search results screen. In the search bar, "Jennifer Lee" appears.||||
 
 **TEST CASE ID:** 9
@@ -212,7 +212,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) Registered user finds Search Bar on the current page.||||||
-|2) Registered user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Aniston". Below the Search Bar, a search results screen pops up. "Jennifer Aniston", "Jennifer Lawrence" and "Jennifer Lopez" are listed respectively on search results screen."||||
+|2) Registered user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Aniston". Below the Search Bar, a search results screen pops up. "Jennifer Aniston", "Jennifer Lawrence" and "Jennifer Lopez" are listed respectively on search results screen.||||
 |3) Registered user goes on typing keyword.|keyword "Jennifer Lee"|Autocomplete offers "Jennifer Aniston". Below the Search Bar, a search results screen pops up. "Jennifer Aniston", "Jennifer Lawrence" and "Jennifer Lopez" are listed respectively on search results screen. In the search bar, "Jennifer Lee" appears.||||
 
 **TEST CASE ID:** 12
