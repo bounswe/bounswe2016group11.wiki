@@ -46,7 +46,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |6) The user accepts the Hillary Clinton suggestion and enters a relationship, and closes the add relationship window affirmatively | The relationship entered is \<Donald Trump\> \<may compete with\> \<Hillary Clinton\> | The user is directed back to the topic creation screen. The newly added relationship is visible on the screen under the part of relationships.||||
 |7) The user leaves the check box for "Add Post" empty and clicks "OK" to finalize topic creation. ||The user is directed to the global view with the topic Donald Trump in focus. Close by, the topic Hillary Clinton is seen, with an arrow extending from Donald Trump to Hillary Clinton, on which it writes "may compete with".||||
 
-**TEST CASE ID:** 4
+**TEST CASE ID:** 3
 
 **Title:** A Registered User Creates A New Topic with a Post Under It, Meanwhile Introducing a Relationship
 
@@ -70,7 +70,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 
 
-**TEST CASE ID:** 5
+**TEST CASE ID:** 4
 
 **Title:** A Registered User Introduces a Relationship Between Two Existing Topics
 
@@ -88,7 +88,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |2) The user clicks on the relevant part to add a relationship. ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Donald Trump and Barack Obama are suggested as a potential second referent.||||||
 |3)The user accepts the Barack Obama suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is \<Hillary Clinton\> \<competed before\> \<Barack Obama\>|The user is directed back to the topic Hillary Clinton in focus. The newly added relationship is visible on the screen.||||
 
-**TEST CASE ID:** 6
+**TEST CASE ID:** 5
 
 **Title:** A Registered User Strengthen a Relationship Between Two Topics
 
@@ -107,7 +107,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |3)The user accepts the Barack Obama suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is \<Hillary Clinton\> \<competed before\> \<Barack Obama\>|The user is directed back to the topic Hillary Clinton in focus. The added relationship is visible on the screen by thicker arrow.||||
 
 
-**TEST CASE ID:** 7
+**TEST CASE ID:** 6
 
 **Title:** A Registered User Introduces a reverse Relationship Between Two Existing Topics that Have Relation Before
 
@@ -126,7 +126,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |3)The user accepts the Donald Trump suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is \<Barack Obama\> \<was the man of\> \<Donald Trump\>|The user is directed back to the topic Barack Obama in focus. The newly added relationship is visible on the screen.||||
 
 
-**TEST CASE ID:** 8
+**TEST CASE ID:** 7
 
 **Title:** A Guest User Searches for a Topic and Finds it.
 
@@ -138,12 +138,12 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) Guest user finds Search Bar on the current page.||||||
-|2) Guest user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Lawrence". Below the Search Bar, a search results screen pops up. "Jennifer Lawrence", "Jennifer Aniston" and "Jennifer Lopez are listed respectively on search results screen."||||
+|2) Guest user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Lawrence". Below the Search Bar, a search results screen pops up. "Jennifer Lawrence", "Jennifer Aniston" and "Jennifer Lopez" are listed respectively on search results screen.||||
 |3) Guest user chooses "Jennifer Lopez" from the search results screen.||In the search bar, "Jennifer Lopez" appears.||||
 |4) Guest user clicks Search button.||A topic page associated with "Jennifer Lopez" will be loaded.||||
 
 
-**TEST CASE ID:** 9
+**TEST CASE ID:** 8
 
 **Title:** A Guest User Searches for a Topic and Fails to Find it.
 
@@ -156,11 +156,9 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 | --- | --- | --- | --- | --- | --- |
 |1) Guest user finds Search Bar on the current page.||||||
 |2) Guest user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Lawrence". Below the Search Bar, a search results screen pops up. "Jennifer Lawrence", "Jennifer Aniston" and "Jennifer Lopez are listed respectively on search results screen."||||
-|3) Guest user goes on typing keyword.|keyword "Jennifer Lee"|Autocomplete does not offer anything. Search results screen is empty. In the search bar, "Jennifer Lee" appears.||||
-|4) Guest user clicks Search button.||A page that contains a text "no such a result" will be loaded. This page will contain a HomePage button.||||
+|3) Guest user goes on typing keyword.|keyword "Jennifer Lee"|Autocomplete offers "Jennifer Lawrence". Below the Search Bar, a search results screen pops up. "Jennifer Lawrence", "Jennifer Aniston" and "Jennifer Lopez" are listed respectively on search results screen. In the search bar, "Jennifer Lee" appears.||||
 
-
-**TEST CASE ID:** 10
+**TEST CASE ID:** 9
 
 **Title:** A Registered User Sets Her/His Search Preferences 
 
@@ -178,7 +176,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |3) Check "latest posted"||||||
 |4) Click Save Button.||Home Page will be loaded.||||
 
-**TEST CASE ID:** 11
+**TEST CASE ID:** 10
 
 **Title:** A Registered User Searches for a Topic and Finds it.
 
@@ -194,11 +192,11 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) Registered user finds Search Bar on the current page.||||||
-|2) Registered user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Aniston". Below the Search Bar, a search results screen pops up. "Jennifer Aniston", "Jennifer Lawrence" and "Jennifer Lopez" are listed respectively on search results screen."||||
+|2) Registered user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Aniston". Below the Search Bar, a search results screen pops up. "Jennifer Aniston", "Jennifer Lawrence" and "Jennifer Lopez" are listed respectively on search results screen.||||
 |3) Registered user chooses "Jennifer Lopez" from the search results screen.||In the search bar, "Jennifer Lopez" appears.||||
 |4) Registered user clicks Search button.||A topic page associated with "Jennifer Lopez" will be loaded.||||
 
-**TEST CASE ID:** 12
+**TEST CASE ID:** 11
 
 **Title:** A Registered User Searches for a Topic and Fails to Find it.
 
@@ -215,32 +213,9 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 | --- | --- | --- | --- | --- | --- |
 |1) Registered user finds Search Bar on the current page.||||||
 |2) Registered user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Aniston". Below the Search Bar, a search results screen pops up. "Jennifer Aniston", "Jennifer Lawrence" and "Jennifer Lopez" are listed respectively on search results screen."||||
-|3) Registered user goes on typing keyword.|keyword "Jennifer Lee"|Autocomplete does not offer anything. Search results screen is empty. In the search bar, "Jennifer Lee" appears.||||
-|4) Registered user clicks Search button.||A page that contains a text "no such a result" will be loaded. This page will contain a HomePage button.||||
+|3) Registered user goes on typing keyword.|keyword "Jennifer Lee"|Autocomplete offers "Jennifer Aniston". Below the Search Bar, a search results screen pops up. "Jennifer Aniston", "Jennifer Lawrence" and "Jennifer Lopez" are listed respectively on search results screen. In the search bar, "Jennifer Lee" appears.||||
 
-**TEST CASE ID:** 13
-
-**Title:** A Registered User Searches for a Topic with a Search History.
-
-**Related Requirements:** 2.7
-
-**Precondition 1:**System is up and running. Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
-
-**Precondition 2:** User is logged in.
-
-**Precondition 3:** Search Preference of user is "latest posted".
-
-**Precondition 4:** "Jennifer Lopez" was searched before by this user.
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) Registered user finds Search Bar on the current page.||||||
-|2) Registered user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Lopez". Below the Search Bar, a search results screen pops up. "Jennifer Lopez" in bold characters, "Jennifer Aniston" and "Jennifer Lawrence" in normal characters are listed respectively on search results screen."||||
-|3) Registered user chooses "Jennifer Aniston" from the search results screen.||In the search bar, "Jennifer Aniston" appears.||||
-|4) Registered user clicks Search button.||A topic page associated with "Jennifer Aniston" will be loaded.||||
-
-**TEST CASE ID:** 14
+**TEST CASE ID:** 12
 
 **Title:** Any User Searches for a Registered User.
 
@@ -256,7 +231,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |3) Go on typing user name|user name "Mary Anthony"|No names will be visible on search results screen.||||
 |4) Click Search button.||A User Page associated with user "Mary Anthony" will be loaded.||||
 
-**TEST CASE ID:** 15
+**TEST CASE ID:** 13
 
 **Title:** Searching posts in a topic by location.
 
@@ -277,7 +252,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |8) Click Search button.||||||
 |9) View results.||A page which displays a list of posts will be loaded. Post1 will be at the top. Post3 will follow it.||||
 
-**TEST CASE ID:** 17
+**TEST CASE ID:** 14
 
 **Title:** Searching posts in a topic by tag.
 
@@ -293,7 +268,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |3) Click Search Button.||||||
 |4) View results.||A page which displays a list of posts will be displayed. Post1 and post2 will be in the list.||||
 
-**TEST CASE ID:** 18
+**TEST CASE ID:** 15
 
 **Title:** Home Screen Recommended Topics
 
@@ -309,7 +284,7 @@ The system has generated 5 user-related topics according the logs of the user, t
 | --- | --- | --- | --- | --- | --- |
 |1) Registered User opens the home screen||The recommended topics at the homepage are "How to clean the world?", "How to start change?", "The beginning of the world" and, "Common Anxiety?".||||
 
-**TEST CASE ID:** 19
+**TEST CASE ID:** 16
 
 **Title:** Home Screen Popular Topics
 
@@ -324,7 +299,7 @@ In that moment the most popular topics in database are "Child Protection" and "I
 |1) Registered User opens the home screen||The popular topics written in the home page are "Child Protection" and "Insecure Life"||||
 
 
-**TEST CASE ID:** 20
+**TEST CASE ID:** 17
 
 **Title:** Home Screen Recommended Posts
 
@@ -340,7 +315,7 @@ The users who are followed by this case's registered user has written some posts
 |1) Registered User opens the home screen||The recommended posts are in the main page and the topics are written in order, named  "What to do after meditation", "The most activist hacker groups" and "Russia's Ukraine Plan".||||
 
 
-**TEST CASE ID:** 21
+**TEST CASE ID:** 18
 
 **Title:** Home Screen Non-registered Popular Topics
 
@@ -355,7 +330,7 @@ In that moment the most popular topics are "Child Protection" and "Insecure Life
 |1) User opens the home screen||The popular topics written in the home page are "Child Protection" and "Insecure Life". Also there is no recommended topics and posts to the non registered user.||||
 
 
-**TEST CASE ID:** 22
+**TEST CASE ID:** 19
 
 **Title:** Recommended Topics when log in
 
@@ -371,7 +346,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 |1) Users logs in|User Credentials|The user redirected to homepage||||
 |2) The homescreen pop up||A list of recommendations pops in the screen and the topic recommendations are "How long should I sleep?" and "The Evolution". Also the list continues by the list of users to follow whose names are "atillat" and "stephenhawking". At the right side of the users, there will be a button to follow the corresponding user. Additionally, the names of the users and topics are links to the corresponding pages.||||
 
-**TEST CASE ID:** 24
+**TEST CASE ID:** 20
 
 **Title:** A Registered User Posts a 'My Initial post! yay!' to a Topic.
 
@@ -385,7 +360,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 |2) User enters text and click 'post'.|'My Initial post! yay!' |||||
 |3) User clicks 'post'.||The post is added to the current topic and shown in the topic page.||||
 
-**TEST CASE ID:** 25
+**TEST CASE ID:** 21
 
 **Title:** A Registered User posts a Tweet to a Topic.
 
@@ -402,7 +377,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 |3) User clicks post.||The tweet is posted to the related topic and shown in the topic page as a post.||||
 
 
-**TEST CASE ID:** 26
+**TEST CASE ID:** 22
 
 **Title:** A Registered User Adds a Tag to a Post 
 
@@ -419,7 +394,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 |2) User types the tag to that area.|keyword: //bloodyengineering|||||
 |3) User clicks 'add tag'||The post is associated with the given tag name and shown under the post.||||
 
-**TEST CASE ID:** 27
+**TEST CASE ID:** 23
 
 **Title:** User Grades a Post Affirmatively.
 
@@ -434,7 +409,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 |1) User finds Accuracy on the current page, under the 'I love Mcdonalds' post.||||||
 |2) User clicks 'up' button.|'up' grade|Green arrow is appeared under the post.|||
 
-**TEST CASE ID:** 28
+**TEST CASE ID:** 24
 
 **Title:** User Undoes the 'up' Grade on a Post.
 
@@ -450,7 +425,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 |1) User finds Accuracy on the current page under the post 'OMG'.||||||
 |2) User clicks 'up' button.|'up' grade|The grade is removed from the post, green arrow under the post turns grey.|||
 
-**TEST CASE ID:** 29
+**TEST CASE ID:** 25
 
 **Title:** User Adds an 'angry' reaction to a post.
 
@@ -464,7 +439,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 |1) User finds 'Reactions' under the post 'RTE is my love'.||||||
 |2) User clicks 'angry' reaction button.|'angry' reaction face|The angry face is added under post and the count of the angry reaction that is shown on the post is incremented.||||
 
-**TEST CASE ID:** 30
+**TEST CASE ID:** 26
 
 **Title:** User Undoes an 'angry' Reaction in a post.
 
@@ -480,7 +455,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 |1) User finds 'Reactions'under the post.||||||
 |2) User clicks 'angry' reaction button.|'angry' reaction face|The angry face is removed from the post and the count of the angry reaction that is shown on the post is decremented||||
 
-**TEST CASE ID:** 31
+**TEST CASE ID:** 27
 
 **Title:** A Registered User Deletes his/her post.
 
@@ -496,7 +471,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 |2) Registered user clicks 'more' under the post 'What a nice day!'.|more option|Options of the post are listed.||||
 |3) Registered user chooses 'delete' from the option list.|delete action|The post is removed from the related topic page and the user profile page.||||
 
-**TEST CASE ID:** 34
+**TEST CASE ID:** 28
 
 **Title:** Deleting the account
 
@@ -512,7 +487,7 @@ There are recommended topics for the user whose names are ""How long should I sl
 |3) User clicks to Yes||User is redirected the guest user homepage, Sign up and Log in buttons can be seen at the top right.||||
 |4) User clicks Log in|user credentials|A pop-up window appears with the text "Error, please sign up first."||||
 
-**TEST CASE ID:** 35
+**TEST CASE ID:** 29
 
 **Title:** Canceling the action related to deleting the account
 
