@@ -6,7 +6,7 @@ The purpose of this document is to present a detailed description of the Collabo
  
 **1.2 Scope**
 
-This project involves building a crowdsourcing application to create a collaborative filtering of information and views that are shared by the crowds. The project aims to collect information subjects related to each other from users around the world. The users shall be able to introduce a topic (for discussion), indicate relationships between separate topics, and provide comments, questions, and resources. Users shall be creating a network of discussions made up of comments, questions, tweets, news, blogs etc; these interactions shall be buttressed by additional functionalities such as grading, reactions, and location information.
+This project involves building a crowdsourcing application to create a collaborative filtering of information and views that are shared by the crowds. The project aims to collect information subjects related to each other from users around the world. The users shall be able to introduce a topic , indicate relationships between separate topics, and provide comments, questions, and resources. Users shall be creating a network of topics made up of comments, questions, tweets, news, blogs etc; these interactions shall be buttressed by additional functionalities such as grading, reactions, and location information.
 
 **1.3 Product Overview** 
 
@@ -20,21 +20,21 @@ The users of the system shall be capable of seeing concepts as a graph where a c
          
 > **1.3.3 User characteristics**
 
-Collaborative Concept Mapping and Discovery system shall be able available to any user who is interested using the system. So the user profile shall include a variety of profiles ranging from everyday users who would just be interested in browsing the system for content that they might be interested or to catch up with a news development, to professionals with highly specific interest into area-related discussions.
+Collaborative Concept Mapping and Discovery system shall be able available to any user who is interested using the system. So the user profile shall include a variety of person types ranging from everyday users who would just be interested in browsing the system for content that they might be interested or to catch up with a news development, to professionals with highly specific interest into area-related discussions.
 
 **1.4 Definitions** 
 
  **System:** The software project that is being developed
 
- **User:**  People who participate in the system who can contribute to the discussion in a variety of ways such as by introducing topics, posting to topics, making comments, tagging, grading posts etc. The users shall need to be registered to use the system.
+ **User:**  People who participate in the system who can contribute to it in a variety of ways such as by introducing topics, posting to topics, making comments, tagging, grading posts etc. The users shall need to be registered to contribute to it.
 
- **Topic:** The main concept under which the content on the system shall be organized. Topics are user-typed strings that work as the title to an ongoing discussion (which consist of "posts", see below).
+ **Topic:** The main concept under which the content on the system shall be organized. Topics are user-typed strings that are used as the title also they consist of "posts", see the definition of "Post".
 
  **"Global view" of the application:** This is the main view of the application, where topics are presented inside circles, and the relations between topics are denoted with arrows.
 
  **In focus:** A topic that is "in focus" is a topic that is in a special situation in the global view. When a user clicks on a topic in the global view, circle of the topic is highlighted and moved to the center of the screen, more information regarding the topic is presented inside the circle (e.g. tags, number of posts and posters), and topics related to the current topic are shown around the topic with relations denoted by arrows - this is what being "in focus" is. Only one topic can be "in focus" at once.
 
- **Discussion page:** Discussion page is the page that belongs to a topic. Posts regarding the topic are shown in this screen - the users can post under this topic from this screen. The discussion page of a topic can be reached through a variety of ways.
+ **Topic page:** Topic page is the page that belongs to a topic. Posts regarding the topic are shown in this screen - the users can post under this topic from this screen. The topic page can be reached through a variety of ways, i.e. from user profiles, recommended topics, in focus screen.
 
  **Post:** Specific contributions of content to a topic enclosed into a block, containing the user's details and the date and time it was submitted.
 
@@ -42,11 +42,11 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
  **Tag:** Strings of limited length that are used for marking topics or posts.
 
- **Administrator:** People who oversee the system.
-
  **Grading:** Positive or negative feedback about a post, provided by other users.
 
  **Profile:** A structure in the system where each user can share her/his personal information and any content they contributed to the system.
+ 
+ **Follow:** The users who are interested in the contributions of other users shall be able to get more recommendations from them by using this property.
 
 ###2. Requirements
 
@@ -54,15 +54,13 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
 * **2.1.	Any registered user shall be able to introduce topics** (topics are the main structures under which the content on the system is organized - see 1.4 Definitions).
 
-    * 2.1.1.	 While introducing a topic, the user shall be allowed to contribute a content to start the discussion (to see what a “content” may consist of, See Requirement 2.2).
-
-    * 2.1.2.	If the user tries to introduce a topic that already exists, the user shall be notified and prevented from creating the duplicate topic, and shall be directed to the said topic page.
+    * 2.1.1.	 While introducing a topic, the user shall be allowed to contribute to the content of it. (to see what a “content” may consist of, See Requirement 2.2).
 
 * **2.2.	Any registered user shall be able to contribute content to a topic. Specific contributions of content to a topic shall be named “posts” and may take the shape of "comments" or "outside content".**
 
     * 2.2.1.	Comments shall be input consisting of a string with maximum length of 1000.
 
-    * 2.2.2.	 Outside content shall be links to other web sites, introduced by users.
+    * 2.2.2.	Outside content shall be links to other web sites, introduced by users.
 
     * 2.2.3.	Each posts shall pertain to a topic.
         
@@ -128,33 +126,23 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
     * 2.8.5.	Registered users shall be able to see their highest graded posts on their profile page so that the other users can see their top-rated contributions.
 
-* **2.9.	Registered users shall be able to react to posts with a list of emotions (which are Happy, Sad, Surprised, Angry).**
+* **2.9.	Registered users shall be able to react and rate to and topics and posts with a list of emotions (which are Like, Dislike, Happy, Sad, Surprised, Angry).**
 
-    * 2.9.1.	 Users shall be able to see how others reacted to the same post.
+    * 2.9.1.	 Users shall be able to see how others reacted to the same topic or post.
 
     * 2.9.2.	Registered users shall be able to undo their reaction to a post.
 
-* **2.10.	While navigating the application, the users shall be able to see topics as written inside circles, and circles connected to each other with arrows as described in Requirements 2.5.1 through 2.5.4. This view is called the "global view" of the application (See 1.4 Definitions).**
+* **2.10.	Users shall be able to see a selected topic and the topics most related to it in the screen named "in focus".**
 
-    * 2.10.1.   When a user clicks on any of the topics represented by circles, this topic shall become "in focus", that is, the circle encompassing the topic shall navigate to the center of the screen and shall be highlighted (see 1.4 Definitions).
-
-         * 2.10.1.1. When a topic is "in focus", more information regarding the topic (i.e. number of posts, number of posters, popular tags) shall be shown.
-
-         * 2.10.1.2. When a topic is "in focus", other topics that are related most closely to the current topic shall be presented around this topic, with arrows showing the most popular relationships among these topics.
-
-    * 2.10.2.   When a topic is "in focus", if the user clicks once more onto the topic, the views of the circles shall disappear, and the user shall be directed to the "discussion page" belonging to the topic.
-
-        * 2.10.2.1. In the "discussion page" of a topic, the user shall be able to see posts pertaining to the topic.
-
-        * 2.10.2.2. In the "discussion page" of a topic, the user shall be able to see posts belonging to other topics, yet indicated by the poster to be also related to the current topic, as described in Requirement 2.2.3.1.       
+    * 2.10.1    "In focus" screen shall contain detailed information about the selected topic, i.e. number of posts under it, popular tags.
 
 * **2.11.	Registered users shall be able to see recommended and popular topics, and posts from the users they follow in the home page.**
 
     * 2.11.1.   Registered users shall be able to see popular topics based on location.
 
-    * 2.11.2.	Non-registered users shall only see popular topics.
+    * 2.11.2.	 Non-registered users shall only see popular topics.
 
-    * 2.11.3.	Registered users shall be able to ask for more recommendations at any time.
+    * 2.11.3.	 Registered users shall be able to ask for more recommendations at any time.
 
 * **2.12.	Registered users shall be able to create a profile so that people can learn about the user and their contributions.**
 
@@ -181,6 +169,9 @@ Collaborative Concept Mapping and Discovery system shall be able available to an
 
     * 2.14.1.   When the user deletes her account, all of her posts shall be deleted from the system. 
 
+* **2.15.	Topic page shall contain the topic name, posts written under it and posts related to it.(For related posts, see 2.2.3.1)**
+
+    * 2.15.1    Topic page should indicate the rate of the topic and posts under it, timestamps and tags  of the posts and the topic.
 
 ####Non-functional Requirements
 
