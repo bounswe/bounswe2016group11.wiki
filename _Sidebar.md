@@ -22,7 +22,7 @@
 ###Meeting Minutes (Fall 2016)
 
 * [Meeting 10] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-1-Fall-2016
-* [Meeting 10] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-11
+* [Meeting 11] (https://github.com/bounswe/bounswe2016group11/wiki/Meeting-11)
 )
 
 ### Customer Meetings (Fall 2016)
