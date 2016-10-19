@@ -1,4 +1,5 @@
 ## Project Name ##
+**CoCoMap**
 Collaborative Concept Mapping and Discovery
 
 ## Project Description ##
