@@ -1,4 +1,3 @@
-![](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/1.1.png)
 
 **Below are the mockups for the Project CCMD. Please note that when present, the thick blue arrow is not a part of the mockups but is there to help the reader understand where the user clicked.**
 
