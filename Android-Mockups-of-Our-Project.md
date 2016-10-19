@@ -1,1 +1,87 @@
 ![](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/1.1.png)
+
+**Below are the mockups for the Project CCMD. Please note that when present, the thick blue arrow is not a part of the mockups but is there to help the reader understand where the user clicked.**
+
+# 1. Searching for a topic
+
+### 1.1. The user logs in and sees the home page.
+
+![Search](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/1.1.png)
+
+### 1.2. The user uses the bar on the bottom to type a topic she is interested in and clicks the 'search' button to initiate the search.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/1.2.png)
+
+### 1.3. The user is presented with the search results. The user chooses to visit the topic presented in the first search result.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/1.3.png)
+
+### 1.4. The user is directed to the topic that she clicked on.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/1.4.png)
+
+# 2. Navigating between and within topics
+
+### 2.1. The user is viewing the topic Women's Rights in the Workplace (it is in focus), some details regarding this topic is given. The user clicks on another topic, Feminisim.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/2.1.png)
+
+### 2.2. Now the topic Feminisim is in focus. Details regarding this topic is given. The user clicks on the topic Women's Rights in the Workplace to go back to it.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/2.2.png)
+
+### 2.3. The topic Women's Rights in the Workplace is back in focus. The user clicks on the topic again.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/2.3.png)
+
+### 2.4. The user is directed to the discussion page of the topic Women's Rights in the Workplace. After reviewing the discussion, the user clicks the zoom out button.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/2.4.png)
+
+### 2.5. The user is directed back to the global view, with the topic Women's Rights in the Workplace in focus.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/2.5.png)
+
+# 3. Posting in a topic
+
+### 3.1. The user is in the discussion page of the topic Women's Rights in the Workplace. The user clicks on the Post Under This Topic button.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/3.1.png)
+
+### 3.2. The user fills in the opened window with the content she desires. The user then clicks on Post to publish her post.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/3.2.png)
+
+### 3.3. The user's post is displayed at the bottom of the discussion.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/3.3.png)
+
+# 4. Adding a relationship
+
+### 4.1. Browsing on the web site, the user decides to add a relationship between the topics Parliament and Women's Rights in the Workforce. She clicks on the Add Relationship button on the top banner.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/4.1.png)
+
+### 4.2. The user is directed to the page where she can add a relationship. The user is presented with a form where she has to specify the two topics and the type of the relationship between them. After she does so, she clicks submit.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/4.2.png)
+
+### 4.3. The user is directed to the global view where she can see the new relationship added, as well as the two relevant topics.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/4.3.png)
+
+# 5. Creating a topic
+
+### 5.1. Browsing on the web site, the user decides to create a new topic: Quentin Tarantino. So the user clicks on the button Create Topic on the top banner.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/6.1.png)
+
+### 5.2. The user is directed to the topic creation page. The user specifies the name of the topic, some tags for the topic, the other topics it is related to and the type of relationships it has with these other topics. The user then clicks on the button Publish It to create the topic.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/6.2.png)
+
+### 5.3. The user is directed to the newly created topic, and those that it is related to.
+
+![link](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/androidMockups/6.3.png)
+
+
