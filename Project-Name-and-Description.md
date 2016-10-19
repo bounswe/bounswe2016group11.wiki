@@ -10,11 +10,11 @@ Users will be able to contribute information, ask questions, answer questions, r
 
  
 
-Semantic search, subject tracking, and recommendation (users and content) are critical functionality that enables people interested in a topic to contribute and expand their knowledge through collaborative content.
+Semantic search, subject switching, and recommendation are critical functionality that enables people interested in a topic to contribute and expand their knowledge through collaborative content.
 
  
 
-People, locations, and concepts are particularly important to get your mind around topics. So, they must be especially visible when presented. For locations, people should be able to see locations on the map.
+People, locations, and concepts are particularly important to get your mind around topics. So, they must be especially visible when presented. For locations, people should be able to see locations on the map, in the case that they would like.
 
  
 
