@@ -8,7 +8,7 @@
 
 ### Milestone Reports (Fall 2016)
 
-* [Milestone 8]()
+* [Milestone Report 8](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-8)
 
 ### Group 11 Members
 
