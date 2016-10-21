@@ -11,6 +11,10 @@ Welcome to the Wiki page of Project CoCoMap: Collaborative Concept Mapping and D
 
 ##Project Developments##
 
+**Development 9: Customer Presentation and Milestone Report**
+
+[Milestone Report 20.10.2016](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-8)
+
 **Development 8: Revising Requirements and Mockups**
 
 [Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)   
