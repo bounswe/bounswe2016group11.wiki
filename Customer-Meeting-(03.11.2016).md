@@ -561,7 +561,7 @@ Item 4: Taking advice from customers about Relationship functionality<o:p></o:p>
 
 <h4 style='line-height:150%'><span style='mso-fareast-font-family:"Times New Roman"'>Conclusions:<o:p></o:p></span></h4>
 
-<p class=MsoNormal style='line-height:150%'> We told our customers that we were a little bit behind according to our plan. Our customer, Suzan Üsküdarlı made a very important critic about our plan not being up-to-date. We should be revising our plan. We had some critics on how tasks in the plan should be splitted. According to these critics, task duration in a plan should be between 12 hours to 48 hours. And tasks should be easy to follow. Also, we had some advices from our customers about relationship functionality. According to these advices, relationships won't be created arbitrarily but they will be created only if they exist in some semantically linked online communities like Ontology, DBPedia, etc</p>
+<p class=MsoNormal style='line-height:150%'> We told our customers that we were a little bit behind according to our plan. Our customer, Suzan Üsküdarlı made a very important critic about our plan not being up-to-date. We should be revising our plan. We had some critics on how tasks in the plan should be splitted. According to these critics, task duration in a plan should be between 12 hours to 48 hours. And tasks should be easy to follow. Also, we had some advices from our customers about relationship functionality. According to these advices, relationships won't be created arbitrarily but they will be created only if they exist in some semantically linked online communities like Ontology, DBPedia, etc.</p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
