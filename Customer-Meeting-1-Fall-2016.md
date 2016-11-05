@@ -520,7 +520,7 @@ table.MsoTableGrid
   height:30.85pt'>
   <h3><span style='mso-fareast-font-family:"Times New Roman"'>Timekeeper: </span></h3><span
   class=SpellE><span style='mso-fareast-font-family:"Times New Roman";
-  font-weight:normal'>Melih</span></span><span style='mso-bookmark:MinuteTopicSection';font-weight:normal'> <span class=SpellE>Barsbey</span></span><span
+  font-weight:normal'>Özgür</span></span><span style='mso-bookmark:MinuteTopicSection';font-weight:normal'> <span class=SpellE>Akyazı</span></span><span
   style='mso-bookmark:MinuteTopicSection'><o:p></o:p></span>
   </td>
  
