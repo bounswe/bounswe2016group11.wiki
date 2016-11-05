@@ -11,6 +11,9 @@ Welcome to the Wiki page of Project CoCoMap: Collaborative Concept Mapping and D
 
 ##Project Developments##
 
+**Development 10: Internal Milestone (03.11.2016) - Implementation of Some Features on Web**
+[Internal Milestone Report (03.11.2016)](https://github.com/bounswe/bounswe2016group11/wiki/Internal-Milestone-1-(03.11.2016))
+
 **Development 9: Customer Presentation and Milestone Report**
 
 [Milestone Report 20.10.2016](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-8)
