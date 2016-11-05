@@ -46,6 +46,7 @@ Implementation of Some Features in Both Web and Android
 **How well the objectives were met**
 
 We could not meet the objective of constructing UIs on android. Other than that, all the objectives were met in a substantial rate.
+We managed to have better communication.
 
 
 ###Execution of plan###
