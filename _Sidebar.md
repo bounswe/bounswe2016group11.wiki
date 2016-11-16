@@ -61,7 +61,8 @@
 * [Customer Meeting 3](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-3)
 
 
-
+### Internal Instruction Files
+* [Deploying to EC2](https://github.com/bounswe/bounswe2016group11/wiki/Deploying-to-EC2-Instance)
 
 ### Documentation
 
