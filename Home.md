@@ -12,6 +12,7 @@ Welcome to the Wiki page of Project CoCoMap: Collaborative Concept Mapping and D
 ##Project Developments##
 
 **Development 11: Customer Presentation and Milestone Report**
+
 [Milestone Report 17.11.2016](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-9)
 
 **Development 10: Internal Milestone (03.11.2016) - Implementation of "Create Topic", "Topic Page" and "Add Post" Features on Web**
