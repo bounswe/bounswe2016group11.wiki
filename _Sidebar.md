@@ -31,6 +31,7 @@
 ### Customer Meetings (Fall 2016)
 * [Customer Meeting 1-(27.09.2016)](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-1-Fall-2016)
 * [Customer Meeting 2-(03.11.2016)](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-(03.11.2016))
+* [Customer Meeting 3-(23.11.2016)](https://github.com/bounswe/bounswe2016group11/wiki/Customer-Meeting-3-Fall-2016)
 
 ### Milestone Reports (Spring 2016)
 
