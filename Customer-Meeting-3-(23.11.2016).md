@@ -468,14 +468,14 @@ table.MsoTableGrid
      ID="807176084">
      <td width=700 valign=top style='width:20pt;padding:0in 0in 0in 0in;
      height:.25in'>
-     <p class=MeetingInformation>Date: Nov 3, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
+     <p class=MeetingInformation>Date: Nov 23, 2016<o:p></o:p><w:sdtPr></w:sdtPr></p>
      </td>
     </w:Sdt>
    </tr>
    <tr style='mso-yfti-irow:1;page-break-inside:avoid;height:.25in'>
     <td width=700 valign=top style='width:249.45pt;padding:0in 0in 0in 0in;
     height:.25in'>
-    <p class=MeetingInformation>Time: 14.00 &#8211; 15.00</p>
+    <p class=MeetingInformation>Time: 16.00 &#8211; 17.30</p>
     </td>
    </tr>
    <tr style='mso-yfti-irow:2;mso-yfti-lastrow:yes;page-break-inside:avoid;
