@@ -93,9 +93,10 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
-|1) The user clicks to a topic in "global page".|Hillary Clinton|The user is directed to the topic Hillary Clinton in focus.||||
-|2) The user clicks on the relevant part to add a relationship. ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Donald Trump and Barack Obama are suggested as a potential second referent.||||||
-|3)The user accepts the Barack Obama suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is \<Hillary Clinton\> \<competed before\> \<Barack Obama\>|The user is directed back to the topic Hillary Clinton in focus. The added relationship is visible on the screen by thicker arrow.||||
+|1) The user clicks to a topic in "global page".|competed before|The user is directed to the relationship "competed before" in focus.||||
+|2) The user clicks on the relationship. ||A page for adding relationship is opened, where the user can grade the relationship.||||||
+|3)The user upvotes the relationship.||||
+|4)The user navigates to the home page. The arrow is thicker now.||||
 
 
 **TEST CASE ID:** 6
@@ -150,7 +151,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |3) Guest user goes on typing keyword.|keyword "Jennifer Lee"|Autocomplete offers "Jennifer Lawrence". Below the Search Bar, a search results screen pops up. "Jennifer Lawrence", "Jennifer Aniston" and "Jennifer Lopez" are listed respectively on search results screen. In the search bar, "Jennifer Lee" appears.||||
 
 
-**TEST CASE ID:** 10
+**TEST CASE ID:** 9
 
 **Title:** A Registered User Searches for a Topic and Finds it.
 
@@ -168,7 +169,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |3) Registered user chooses "Jennifer Lopez" from the search results screen.||In the search bar, "Jennifer Lopez" appears.||||
 |4) Registered user clicks Search button.||A topic page associated with "Jennifer Lopez" will be loaded.||||
 
-**TEST CASE ID:** 11
+**TEST CASE ID:** 10
 
 **Title:** A Registered User Searches for a Topic and Fails to Find it.
 
@@ -185,40 +186,8 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |2) Registered user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Aniston". Below the Search Bar, a search results screen pops up. "Jennifer Aniston", "Jennifer Lawrence" and "Jennifer Lopez" are listed respectively on search results screen.||||
 |3) Registered user goes on typing keyword.|keyword "Jennifer Lee"|Autocomplete offers "Jennifer Aniston". Below the Search Bar, a search results screen pops up. "Jennifer Aniston", "Jennifer Lawrence" and "Jennifer Lopez" are listed respectively on search results screen. In the search bar, "Jennifer Lee" appears.||||
 
-**TEST CASE ID:** 12
 
-**Title:** Any User Searches for a Registered User.
-
-**Related Requirements:** 2.7
-
-**Preconditions:** Mary Smith and Mary Anthony(with preference not to be resulted) exist in User database.
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) Find Search bar on the current page.||||||
-|2) Type user name|user name "Mary"|A search result screen will pop up under Search bar and Mary Smith will be displayed.||||
-|3) Go on typing user name|user name "Mary Anthony"|No names will be visible on search results screen.||||
-|4) Click Search button.||A User Page associated with user "Mary Anthony" will be loaded.||||
-
-
-**TEST CASE ID:** 14
-
-**Title:** Searching posts in a topic by tag.
-
-**Related Requirements:** 2.6
-
-**Preconditions:** Topic "Jennifer Aniston" in the topic database, post1 tagged "//friends, //rachelgreene", post2 tagged "//bruce//almighty, //friends", post3 tagged "//beauty,//bradpitt" under "Jennifer Aniston"
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) Find Search Bar in the topic page.||||||
-|2) Type tag|tag "//friends"|A search result screen will pop up under Search bar and post1 and post2 will be displayed.||||
-|3) Click Search Button.||||||
-|4) View results.||A page which displays a list of posts will be displayed. Post1 and post2 will be in the list.||||
-
-**TEST CASE ID:** 15
+**TEST CASE ID:** 11
 
 **Title:** Home Screen Recommended Topics
 
@@ -234,7 +203,7 @@ The system has generated 5 user-related topics according the logs of the user, t
 | --- | --- | --- | --- | --- | --- |
 |1) Registered User opens the home screen||The recommended topics at the homepage are "How to clean the world?", "How to start change?", "The beginning of the world" and, "Common Anxiety?".||||
 
-**TEST CASE ID:** 16
+**TEST CASE ID:** 12
 
 **Title:** Home Screen Popular Topics
 
@@ -249,7 +218,7 @@ In that moment the most popular topics in database are "Child Protection" and "I
 |1) Registered User opens the home screen||The popular topics written in the home page are "Child Protection" and "Insecure Life"||||
 
 
-**TEST CASE ID:** 17
+**TEST CASE ID:** 13
 
 **Title:** Home Screen Recommended Posts
 
@@ -265,7 +234,7 @@ The users who are followed by this case's registered user has written some posts
 |1) Registered User opens the home screen||The recommended posts are in the main page and the topics are written in order, named  "What to do after meditation", "The most activist hacker groups" and "Russia's Ukraine Plan".||||
 
 
-**TEST CASE ID:** 18
+**TEST CASE ID:** 14
 
 **Title:** Home Screen Non-registered Popular Topics
 
@@ -279,24 +248,8 @@ In that moment the most popular topics are "Child Protection" and "Insecure Life
 | --- | --- | --- | --- | --- | --- |
 |1) User opens the home screen||The popular topics written in the home page are "Child Protection" and "Insecure Life". Also there is no recommended topics and posts to the non registered user.||||
 
-**TEST CASE ID:** 22
 
-**Title:** A Registered User Adds a Tag to a Post 
-
-**Related Requirements:** 2.3
-
-**Precondition 1:** System is up and running. The post 'Idk why I chose this area' exists.   
-**Precondition 2:** The post does not have the tag that will be added.   
-**Precondition 3:** User is logged in.
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) User finds the 'Enter Tags' input area.||||||
-|2) User types the tag to that area.|keyword: //bloodyengineering|||||
-|3) User clicks 'add tag'||The post is associated with the given tag name and shown under the post.||||
-
-**TEST CASE ID:** 23
+**TEST CASE ID:** 15
 
 **Title:** User Grades a Post Affirmatively.
 
@@ -311,7 +264,7 @@ In that moment the most popular topics are "Child Protection" and "Insecure Life
 |1) User finds Accuracy on the current page, under the 'I love Mcdonalds' post.||||||
 |2) User clicks 'up' button.|'up' grade|Green arrow is appeared under the post.|||
 
-**TEST CASE ID:** 24
+**TEST CASE ID:** 16
 
 **Title:** User Undoes the 'up' Grade on a Post.
 
@@ -327,22 +280,8 @@ In that moment the most popular topics are "Child Protection" and "Insecure Life
 |1) User finds Accuracy on the current page under the post 'OMG'.||||||
 |2) User clicks 'up' button.|'up' grade|The grade is removed from the post, green arrow under the post turns grey.|||
 
-**TEST CASE ID:** 25
 
-**Title:** User Adds an 'angry' reaction to a post.
-
-**Related Requirements:** 2.9
-
-**Precondition 1:** System is up and running. The post 'RTE is my love' exists.
-**Precondition 2:** The user is logged in.
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) User finds 'Reactions' under the post 'RTE is my love'.||||||
-|2) User clicks 'angry' reaction button.|'angry' reaction face|The angry face is added under post and the count of the angry reaction that is shown on the post is incremented.||||
-
-
-**TEST CASE ID:** 27
+**TEST CASE ID:** 17
 
 **Title:** A Registered User Deletes his/her post.
 
