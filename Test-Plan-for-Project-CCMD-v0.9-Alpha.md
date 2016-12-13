@@ -11,7 +11,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Title:** A Registered User Creates A New Topic
 
-**Related Requirements:** 2.1, 2.2
+**Related Requirements:** 2.1
 
 **Preconditions:**  
 **1)** The user is registered and logged in.  
@@ -30,7 +30,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Title:** A Registered User Creates A New Topic, Meanwhile Introducing a Relationship
 
-**Related Requirements:** 2.1, 2.2, 2.3, 2.4
+**Related Requirements:** 2.1, 2.3, 2.4
 
 **Preconditions:**  
 **1)** The user is registered and logged in.  
@@ -269,7 +269,7 @@ The users who are followed by this case's registered user has written some posts
 
 **Title:** Home Screen Non-registered Popular Topics
 
-**Related Requirements:** 2.10
+**Related Requirements:** 2.11
 
 **Preconditions:** A non-registered user has opened the homepage, system is up and running.  			
 In that moment the most popular topics are "Child Protection" and "Insecure Life".			
