@@ -158,23 +158,6 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |2) Guest user types keyword.|keyword "Jennifer"|Autocomplete offers "Jennifer Lawrence". Below the Search Bar, a search results screen pops up. "Jennifer Lawrence", "Jennifer Aniston" and "Jennifer Lopez are listed respectively on search results screen.||||
 |3) Guest user goes on typing keyword.|keyword "Jennifer Lee"|Autocomplete offers "Jennifer Lawrence". Below the Search Bar, a search results screen pops up. "Jennifer Lawrence", "Jennifer Aniston" and "Jennifer Lopez" are listed respectively on search results screen. In the search bar, "Jennifer Lee" appears.||||
 
-**TEST CASE ID:** 9
-
-**Title:** A Registered User Sets Her/His Search Preferences 
-
-**Related Requirements:** 2.6
-
-**Precondition 1:** System is up and running. Time of creation, latest posted, highest rated and location exist as preferences.
-
-**Precondition 2:** User is logged in the system.
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) Find navigation bar on the current page.||||||
-|2) Find Search Preferences Button and click it.||Search Preferences Page will be loaded. Time of creation, latest posted, highest rated and location options will be displayed with check boxes.||||
-|3) Check "latest posted"||||||
-|4) Click Save Button.||Home Page will be loaded.||||
 
 **TEST CASE ID:** 10
 
@@ -231,26 +214,6 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |3) Go on typing user name|user name "Mary Anthony"|No names will be visible on search results screen.||||
 |4) Click Search button.||A User Page associated with user "Mary Anthony" will be loaded.||||
 
-**TEST CASE ID:** 13
-
-**Title:** Searching posts in a topic by location.
-
-**Related Requirements:** 2.6
-
-**Preconditions:**System is up and running. Topic "Eurovision Song Contest" in the topic database, post1 with location "Sweden", post2 with location "Europe", post3 with location "Ericsson Globe,Stockholm" under "Eurovision Song Contest"
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) Find Search Bar in the topic page.||||||
-|2) Type location|location "Europe"|||||
-|3) Click Search Button.||||||
-|4) View results.||A page which displays a list of posts will be displayed. Post2 will be at the top. Post1 and Post3 will follow it respectively.||||
-|5) Return to topic page.||||||
-|6) Find Search Bar in the topic page.||||||
-|7) Type location|location "Sweden"||||
-|8) Click Search button.||||||
-|9) View results.||A page which displays a list of posts will be loaded. Post1 will be at the top. Post3 will follow it.||||
 
 **TEST CASE ID:** 14
 
@@ -330,22 +293,6 @@ In that moment the most popular topics are "Child Protection" and "Insecure Life
 |1) User opens the home screen||The popular topics written in the home page are "Child Protection" and "Insecure Life". Also there is no recommended topics and posts to the non registered user.||||
 
 
-**TEST CASE ID:** 19
-
-**Title:** Recommended Topics when log in
-
-**Related Requirements:** 2.11
-
-**Preconditions:** User opens the homepage, system is up and running.	
-
-There are recommended topics for the user whose names are ""How long should I sleep?"" and ""The Evolution"" , and, the recommended users to follow are ""atillat"" and, ""stephenhawkng"".		
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) Users logs in|User Credentials|The user redirected to homepage||||
-|2) The homescreen pop up||A list of recommendations pops in the screen and the topic recommendations are "How long should I sleep?" and "The Evolution". Also the list continues by the list of users to follow whose names are "atillat" and "stephenhawking". At the right side of the users, there will be a button to follow the corresponding user. Additionally, the names of the users and topics are links to the corresponding pages.||||
-
 **TEST CASE ID:** 20
 
 **Title:** A Registered User Posts a 'My Initial post! yay!' to a Topic.
@@ -359,15 +306,6 @@ There are recommended topics for the user whose names are ""How long should I sl
 |1) User finds the input area on the topic page.||||||
 |2) User enters text and click 'post'.|'My Initial post! yay!' |||||
 |3) User clicks 'post'.||The post is added to the current topic and shown in the topic page.||||
-
-**TEST CASE ID:** 21
-
-**Title:** A Registered User posts a Tweet to a Topic.
-
-**Related Requirements:** 2.2
-
-**Precondition 1:** System is up and running. The tweet that will be posted exists.   
-**Precondition 2:** User is logged in, and her account is linked with her Twitter.
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
@@ -439,21 +377,6 @@ There are recommended topics for the user whose names are ""How long should I sl
 |1) User finds 'Reactions' under the post 'RTE is my love'.||||||
 |2) User clicks 'angry' reaction button.|'angry' reaction face|The angry face is added under post and the count of the angry reaction that is shown on the post is incremented.||||
 
-**TEST CASE ID:** 26
-
-**Title:** User Undoes an 'angry' Reaction in a post.
-
-**Related Requirements:** 2.9
-
-**Precondition 1:** System is up and running. The post 'artık ödev yapmak istemiyorum' exists.   
-**Precondition 1:** The 'angry' emotion was added by the user.   
-**Precondition 1:** User logged in.
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) User finds 'Reactions'under the post.||||||
-|2) User clicks 'angry' reaction button.|'angry' reaction face|The angry face is removed from the post and the count of the angry reaction that is shown on the post is decremented||||
 
 **TEST CASE ID:** 27
 
@@ -470,37 +393,4 @@ There are recommended topics for the user whose names are ""How long should I sl
 |1) Registered user finds the post in the related topic page 'today' or the her own user profile page by clicking profile button.||||||
 |2) Registered user clicks 'more' under the post 'What a nice day!'.|more option|Options of the post are listed.||||
 |3) Registered user chooses 'delete' from the option list.|delete action|The post is removed from the related topic page and the user profile page.||||
-
-**TEST CASE ID:** 28
-
-**Title:** Deleting the account
-
-**Related Requirements:** 2.14
-
-**Preconditions:** System is up and running. The user is registered and logged in. 
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) User clicks to 'Settings' at the bottom left of the homepage.||Settings list is appeared with the options: Delete my account, Change the language||||
-|2) User chooses Delete my account||A pop-up window appears with the text "Do you approve permanently deleting your account?" and the options Yes and No||||
-|3) User clicks to Yes||User is redirected the guest user homepage, Sign up and Log in buttons can be seen at the top right.||||
-|4) User clicks Log in|user credentials|A pop-up window appears with the text "Error, please sign up first."||||
-
-**TEST CASE ID:** 29
-
-**Title:** Canceling the action related to deleting the account
-
-**Related Requirements:** 2.14
-
-**Preconditions:** System is up and running. The user is registered and logged in. 
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) User clicks to 'Settings' at the bottom left of the homepage.||Settings list is appeared with the options: Delete my account, Change the language||||
-|2) User chooses Delete my account||A pop-up window appears with the text "Do you approve permanently deleting your account?" and the options Yes and No||||
-|3) User clicks to No.||User is redirected to her profile.||||
-
-
 
