@@ -42,32 +42,23 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 |2) Registered user enters the topic name. | Topic name is "Donald Trump" |||||||
 |3) Registered user clicks on tags segment to provide tags for the topic.||Three semantically related tags are suggested, depending on the situation of the remote database at the moment, which are//2016Elections //RepublicanParty //Primaries ||||
 |4) Registered user clicks on the tag //2016Elections to add the tag.|2016Elections|The tag is added.||||
-|5) The user clicks on the relevant part to add a relationship ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Hillary Clinton is suggested as a potential second referent||||
-|6) The user accepts the Hillary Clinton suggestion and enters a relationship, and closes the add relationship window affirmatively | The relationship entered is \<Donald Trump\> \<may compete with\> \<Hillary Clinton\> | The user is directed back to the topic creation screen. The newly added relationship is visible on the screen under the part of relationships.||||
+|5) The user clicks on the relevant part to add a relationship ||Add Relationship segment is available in topic creation page where the user is asked for the type and the second referent of this relationship. Hillary Clinton is suggested as a potential second referent||||
+|6) The user accepts the Hillary Clinton suggestion and enters a relationship | The relationship entered is \<Donald Trump\> \<may compete with\> \<Hillary Clinton\> | The user is directed back to the topic creation screen. The newly added relationship is visible on the screen under the part of relationships.||||
 |7) The user leaves the check box for "Add Post" empty and clicks "OK" to finalize topic creation. ||The user is directed to the global view with the topic Donald Trump in focus. Close by, the topic Hillary Clinton is seen, with an arrow extending from Donald Trump to Hillary Clinton, on which it writes "may compete with".||||
 
 **TEST CASE ID:** 3
 
-**Title:** A Registered User Creates A New Topic with a Post Under It, Meanwhile Introducing a Relationship
+**Title:** A Registered User Posts a 'My Initial post! yay!' to a Topic.
 
-**Related Requirements:** 2.1, 2.2
+**Related Requirements:** 2.2
 
-**Preconditions:**  
-**1)** The user is registered and logged in.  
-**2)** Two topics (Hillary Clinton, Donald Trump) exist in the system.
+**Preconditions:**System is up and running. User is logged in.
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
-|1) The user clicks the related link to create a new topic.||Registered user is presented with the topic creation screen.||||
-|2) Registered user enters the topic name. | Topic name is "Barack Obama" |||||||
-|3) Registered user clicks on tags segment to provide tags for the topic.||Three semantically related tags are suggested, depending on the situation of the remote database at the moment, which are //Retirement //USA //Elections2016 ||||
-|4) The user ignores the suggestions and adds one tag by typing. | Enters "//ExPresidents". |The tag //ExPresidents is added.||||
-|5) The user clicks on the relevant part to add a relationship ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Donald Trump and Hillary Clinton is suggested as potential second referents||||
-|6) The user leaves the check box for "Add Post" empty and clicks "OK" to finalize topic creation ||The user is directed to the global view with the topic Hillary Clinton in focus (to see what "in focus" means, see the 1.4 Dictionary in the [Software Requirements Specification Document](https://github.com/bounswe/bounswe2016group11/wiki/Software-Requirements-Specification-Document)||||
-|7) The user accepts the Donald Trump suggestion and enters a relationship, and closes the add relationship window affirmatively.| The relationship entered is \<Donald Trump\> \<does not like\> \<Barack Obama\> | The user is directed back to the topic creation screen. The newly added relationship is visible on the screen.||||
-|8) The user fills in the check box for "Add Post" and clicks "OK" to finalize topic creation ||The user is directed to the discussion page of the newly created topic Barack Obama, with new post creation dialog box open.||||
-|9) The user fills in the post with text.| The text entered is: "I think Barack Obama is having great fun watching the 2016 election process!".|The user sees her post on top of the discussion page under the topic Barack Obama.||||
-
+|1) User finds the input area on the topic page.||||||
+|2) User enters text and click 'post'.|'My Initial post! yay!' |||||
+|3) User clicks 'post'.||The post is added to the current topic and shown in the topic page.||||
 
 
 **TEST CASE ID:** 4
@@ -85,8 +76,8 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) The user clicks to a topic in "global page".|Hillary Clinton|The user is directed to the topic Hillary Clinton in focus.||||
-|2) The user clicks on the relevant part to add a relationship. ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Donald Trump and Barack Obama are suggested as a potential second referent.||||||
-|3)The user accepts the Barack Obama suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is \<Hillary Clinton\> \<competed before\> \<Barack Obama\>|The user is directed back to the topic Hillary Clinton in focus. The newly added relationship is visible on the screen.||||
+|2) The user clicks on the relevant part to add a relationship. ||The user is directed to a page for adding relationship, where the participant is asked for the type and the second referent of this relationship. Donald Trump and Barack Obama are suggested as a potential second referent.||||||
+|3)The user accepts the Barack Obama suggestion and enters a relationship, and clicks the Add Relationship button.|The relationship entered is \<Hillary Clinton\> \<competed before\> \<Barack Obama\>|The user is directed back to the topic Hillary Clinton in focus. The newly added relationship is visible on the screen.||||
 
 **TEST CASE ID:** 5
 
@@ -122,8 +113,8 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) The user clicks to a topic in "global page".|Barack Obama|The user is directed to the topic Barack Obama in focus.||||
-|2) The user clicks on the relevant part to add a relationship. ||A mini pop up screen for adding relationship is opened, where the participant is asked for the type, direction, and the second referent of this relationship. Donald Trump and Hillary Clinton are suggested as a potential second referent.||||||
-|3)The user accepts the Donald Trump suggestion and enters a relationship, and closes the add relationship window affirmatively.|The relationship entered is \<Barack Obama\> \<was the man of\> \<Donald Trump\>|The user is directed back to the topic Barack Obama in focus. The newly added relationship is visible on the screen.||||
+|2) The user clicks on the relevant part to add a relationship. ||The user is directed to a page for adding relationship, where the participant is asked for the type and the second referent of this relationship. Donald Trump and Hillary Clinton are suggested as a potential second referent.||||||
+|3)The user accepts the Donald Trump suggestion and enters a relationship, and clicks the Add Relationship button.|The relationship entered is \<Barack Obama\> \<was the man of\> \<Donald Trump\>|The user is directed back to the topic Barack Obama in focus. The newly added relationship is visible on the screen.||||
 
 
 **TEST CASE ID:** 7
@@ -132,7 +123,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Related Requirements:** 2.6
 
-**Preconditions:** System is up and running. Topic with name "Jennifer Lopez" which has been searched 10 times before by any user, topic with name "Jennifer Lawrence" searched 15 times before by any user, topic with name "Jennifer Aniston" searched 14 times before by any user exist in topic database.
+**Preconditions:** System is up and running. Topic with name "Jennifer Lopez", topic with name "Jennifer Lawrence" , topic with name "Jennifer Aniston" exist in topic database.
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
@@ -149,7 +140,7 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Related Requirements:** 2.6
 
-**Preconditions:** System is up and running. Topic with name "Jennifer Lopez" which has been searched 10 times before by any user, topic with name "Jennifer Lawrence" searched 15 times before by any user, topic with name "Jennifer Aniston" searched 14 times before by any user exist in topic database.
+**Preconditions:** System is up and running. Topic with name "Jennifer Lopez", topic with name "Jennifer Lawrence", topic with name "Jennifer Aniston" exist in topic database.
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
@@ -165,11 +156,9 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Related Requirements:** 2.6
 
-**Precondition 1:** System is up and running. Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
+**Precondition 1:** System is up and running. Topic with name "Jennifer Lopez", topic with name "Jennifer Lawrence", topic with name "Jennifer Aniston" exist in topic database.
 
 **Precondition 2:** User is logged in.
-
-**Precondition 3:** Search Preference of user is "latest posted".
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
@@ -185,11 +174,9 @@ The reader of this document is invited to Project CCMD's GitHub account to obser
 
 **Related Requirements:** 2.6
 
-**Precondition 1:**System is up and running. Topic with name "Jennifer Lopez" latest posted in 02/03/2016, topic with name "Jennifer Lawrence" latest posted in 15/04/2016, topic with name "Jennifer Aniston" latest posted in 23/04/2016 exist in topic database.
+**Precondition 1:**System is up and running. Topic with name "Jennifer Lopez", topic with name "Jennifer Lawrence", topic with name "Jennifer Aniston"  exist in topic database.
 
 **Precondition 2:** User is logged in.
-
-**Precondition 3:** Search Preference of user is "latest posted".
 
 
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
@@ -291,29 +278,6 @@ In that moment the most popular topics are "Child Protection" and "Insecure Life
 | Steps | Data | Expected Result | Actual Result | P/F | Comments |
 | --- | --- | --- | --- | --- | --- |
 |1) User opens the home screen||The popular topics written in the home page are "Child Protection" and "Insecure Life". Also there is no recommended topics and posts to the non registered user.||||
-
-
-**TEST CASE ID:** 20
-
-**Title:** A Registered User Posts a 'My Initial post! yay!' to a Topic.
-
-**Related Requirements:** 2.2
-
-**Preconditions:**System is up and running. User is logged in.
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) User finds the input area on the topic page.||||||
-|2) User enters text and click 'post'.|'My Initial post! yay!' |||||
-|3) User clicks 'post'.||The post is added to the current topic and shown in the topic page.||||
-
-
-| Steps | Data | Expected Result | Actual Result | P/F | Comments |
-| --- | --- | --- | --- | --- | --- |
-|1) User clicks to 'Link' on the topic page."||A text area pops up.||
-|2) User types the link of the tweet to the area.|link: https://twitter.com/business/status/725055152114245632|||||
-|3) User clicks post.||The tweet is posted to the related topic and shown in the topic page as a post.||||
-
 
 **TEST CASE ID:** 22
 
