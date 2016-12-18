@@ -4,7 +4,7 @@ Here's a summary of what needs to be done in order to deploy the website:
 
 2. installations for ec2 instance:
     * sudo yum install git python35 python35-pip postgresql postgresql-server gcc python35-devel postgresql-devel
-    * sudo pip-3.5 install django djangorestframework psycopg2 requests django-allauth
+    * sudo pip-3.5 install django djangorestframework psycopg2 requests django-allauth djangorestframework-bulk
 
 3. set up psql server:
     * sudo service postgresql initdb
@@ -13,9 +13,10 @@ Here's a summary of what needs to be done in order to deploy the website:
     * psql
 
 4. psql commands:
-    * CREATE DATABASE cmpe451;
-    * CREATE USER devuser WITH PASSWORD 'xxxx';
-    * GRANT ALL PRIVILEGES ON DATABASE cmpe451 TO devuser;
+    * CREATE DATABASE cocomap;
+    * CREATE USER cocouser WITH PASSWORD 'xxxx';
+    * GRANT ALL PRIVILEGES ON DATABASE cocomap TO cocouser;
+    * ALTER USER cocouser CREATEDB;
 
 5. in /var/lib/pgsql9/data/pg_hba.conf
     * change METHOD to md5 for all settings
