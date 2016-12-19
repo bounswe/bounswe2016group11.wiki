@@ -2,6 +2,9 @@
 
 Welcome to the Wiki page of Project CoCoMap: Collaborative Concept Mapping and Discovery. We are aiming to build a crowdsourcing application to create a collaborative filtering of information/views from the knowledge of the people. Please go to our [project description page](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description) to learn more about our project.
 
+##User Manual##
+[User Manual](https://github.com/bounswe/bounswe2016group11/blob/master/from352/cocomap-collaborative-concept%20user%20manual.pdf)
+
 ##User Tests##
 [User Test Results](https://github.com/bounswe/bounswe2016group11/wiki/User-Tests)
 
