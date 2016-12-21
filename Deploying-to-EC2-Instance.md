@@ -4,7 +4,7 @@ Here's a summary of what needs to be done in order to deploy the website:
 
 2. installations for ec2 instance:
     * sudo yum install git python35 python35-pip postgresql postgresql-server gcc python35-devel postgresql-devel
-    * sudo pip-3.5 install django djangorestframework psycopg2 requests django-allauth djangorestframework-bulk
+    * sudo pip-3.5 install django djangorestframework psycopg2 requests django-allauth djangorestframework-bulk drfdocs
 
 3. set up psql server:
     * sudo service postgresql initdb
