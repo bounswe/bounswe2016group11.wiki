@@ -7,7 +7,7 @@
 * [Project Name and Description](https://github.com/bounswe/bounswe2016group11/wiki/Project-Name-and-Description)
 
 ### Milestone Reports (Fall 2016)
-
+* [Final Milestone Report (22.12.2016)](https://github.com/bounswe/bounswe2016group11/wiki/Final-Milestone-Report)
 * [Milestone Report 9 (17.11.2016)](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-9)
 * [Milestone Report 8 (20.10.2016)](https://github.com/bounswe/bounswe2016group11/wiki/Milestone-Report-8)
 * [Internal Milestone 1 (03.11.2016)](https://github.com/bounswe/bounswe2016group11/wiki/Internal-Milestone-1-(03.11.2016))
