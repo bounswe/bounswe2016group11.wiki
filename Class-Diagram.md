@@ -1,1 +1,1 @@
-![](https://github.com/bounswe/bounswe2016group11/blob/master/photos/ClassDgm2.png)
+![](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/ClassDgm2.png)
