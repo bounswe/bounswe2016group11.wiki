@@ -14,7 +14,7 @@
 * System returns the result to the user and shows the result.
 
 
-<img src="https://github.com/bounswe/bounswe2016group11/blob/master/photos/Search%20Diagram%20-%20New%20Page.png" height=250 />
+<img src="https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/Search%20Diagram%20-%20New%20Page.png" height=250 />
 
 ### Tagging Sequence Diagram 
 
@@ -33,7 +33,7 @@
 * User shares the post or topic.
 
 
-<img src="https://github.com/bounswe/bounswe2016group11/blob/master/photos/tagging%20sequence%20diagram.jpeg" height=250 />
+<img src="https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/tagging%20sequence%20diagram.jpeg" height=250 />
 ### Recommendation Sequence Diagram 
 
 **Actor:**  Registered User
@@ -52,4 +52,4 @@
 * System pops up recommended tags for the post or the topic.
 
 
-<img src="https://github.com/bounswe/bounswe2016group11/blob/master/photos/Recommendation%20Diagram%20-%20New%20Page.png" height=250 />
+<img src="https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/Recommendation%20Diagram%20-%20New%20Page.png" height=250 />
