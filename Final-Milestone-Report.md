@@ -1,5 +1,5 @@
 ###Final Milestone Report: 
-Adding Functionality of deleting and editing a post in the topic page, editing/writing user tests, making the user tests, writing Unit tests and documentation.
+Adding Functionality of deleting and editing a post in the topic page, editing/writing user tests, making the user tests, writing Unit tests and documentation. Also, finalizing the project development.
 
 ###Due Date:
 22.12.2016
@@ -43,7 +43,10 @@ Adding Functionality of deleting and editing a post in the topic page, editing/w
  
 
 ###Description of Deliverables###
-
+ * The application is prepared and it is ready for the user assessment. The meaningless content is removed
+ from the database and now there are topics, posts and relations related to "General Culture" concept.
+ One could find the online version of the web application in this link:
+ http://ec2-54-186-167-76.us-west-2.compute.amazonaws.com:8000/cocomapapp/
  * Making the tags semantic will provide better search results. So, when adding a wikidata entity as a tag to our system, their predefined properties are added to the tag as hidden tags. In order to find the common and useful properties of the entities wikidata is investigated detailed so the following ones are stored with the tag information in the database:
   - instance of (P31)
   - highest point (P610)
@@ -80,12 +83,12 @@ Adding Functionality of deleting and editing a post in the topic page, editing/w
 
 **How well the objectives were met**
 
-Almost all the functionalities are implemented and used actively by our system(mostly in the web application). The documentations are written carefully to guide the developers and the users correctly. There is still some specifications not implemented which is upvoting and downvoting a relation between 2 topics, even though the backend implementation is done. As a group, since the beginning of the implementation phase of the project, we have constant development, which is convenient because all the work did not stack until the last days of the milestone dates. The semantic tagging and searching features are satisfactory however, there are still possibilities to develop, like considering the name of the relationships in the search, to push the semantics one level further.
+Almost all the functionalities are implemented and used actively by our system(mostly in the web application). The documentations are written carefully to guide the developers and the users correctly. There is still some specifications not implemented which is upvoting and downvoting a relation between 2 topics, even though the backend implementation is done. As a group, since the beginning of the implementation phase of the project, we have constant development, which is convenient because all the work did not stack until the milestone dates. The semantic tagging and searching features are satisfactory however, there are still aspects to develop, like considering the name of the relationships in the search, to push the semantics one level further.
  
 ###Execution of plan###
 
-All the implementation and documentation has gone parallel with the project plan, even there are some extra features adding while they are not included in this milestone of the project.
+All the implementation and documentation has gone parallel with the project plan, however, there are some implementations which should have been done in the previous milestone. Even though we have fallen back when compared to the project plan, in the last milestone, those deficiencies are recovered in this one. As a result, almost all the requirements are implemented and present in the final deliverables.
 
 ###Alignments with customer###
 
-During all meetings with the customer, we have got feedbacks from them. We have tried to incorporate all the suggestions we have received, and there is no suggestion that is not taken action against. Consequently, those meetings are so useful because they make us able to see the progress we had, which affects the plans and execution of them, in next weeks.  
+During all meetings with the customer, we have got feedbacks from our customers. We have tried to incorporate all the suggestions we have received, and there is no suggestion that is not taken action against. Consequently, those meetings are so useful and informative, because they make us able to see the progress we had, which affects the plan and execution phases of the next weeks, milestones.
