@@ -31,7 +31,7 @@ _Prerequirement(includes)_: Enter reason
 
 **Alternatively, you can take a look at our diagram here:**
 
-![Use Case Diagram](https://github.com/bounswe/bounswe2016group11/blob/master/photos/UseCaseDiagram.jpeg)
+![Use Case Diagram](https://github.com/bounswe/bounswe2016group11/blob/master/from352/photos/UseCaseDiagram.jpeg)
 
 #**Use Case Scenarios**
 
